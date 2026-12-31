@@ -3,55 +3,89 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>2026–2027 學界田徑 D3A2 學生個人目標卡（19人）｜港澳信義會慕德中學</title>
+  <title>2026–2027 學界田徑 D3A2 賽程・目標卡・拎牌標準｜港澳信義會慕德中學</title>
   <style>
     :root {
-      --bg: #f3f6fa; --card: #ffffff; --surface: #f8fafc; --border: #dde4ee; --border-soft: #ecf0f6;
+      --bg: #f4f6f9; --card: #ffffff; --surface: #f8fafc; --border: #e2e8f0; --border-soft: #eef2f6;
       --fg: #0f172a; --muted: #526071; --primary: #1d4ed8; --primary-fg: #ffffff; --primary-tint: #eff6ff; --primary-border: #bfdbfe;
       --success: #15803d; --success-tint: #f0fdf4; --success-border: #bbf7d0;
       --warning: #b45309; --warning-tint: #fffbeb; --warning-border: #fde68a;
-      --error: #b91c1c; --error-tint: #fef2f2; --error-border: #fecaca;
-      --rail: #e2e8f0; --top8: #0284c7; --shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+      --rail: #e2e8f0; --top8: #0284c7; --shadow: 0 1px 4px rgba(15, 23, 42, 0.06);
     }
     html.dark {
       --bg: #0b1120; --card: #111827; --surface: #0f172a; --border: #243045; --border-soft: #1c2638;
-      --fg: #f1f5f9; --muted: #94a3b8; --primary: #60a5fa; --primary-fg: #0b1120; --primary-tint: rgba(96, 165, 250, 0.13); --primary-border: rgba(96, 165, 250, 0.35);
-      --success: #4ade80; --success-tint: rgba(74, 222, 128, 0.12); --success-border: rgba(74, 222, 128, 0.32);
-      --warning: #fbbf24; --warning-tint: rgba(251, 191, 36, 0.13); --warning-border: rgba(251, 191, 36, 0.35);
-      --error: #f87171; --error-tint: rgba(248, 113, 113, 0.13); --error-border: rgba(248, 113, 113, 0.35);
-      --rail: #263348; --top8: #38bdf8; --shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+      --fg: #f1f5f9; --muted: #94a3b8; --primary: #60a5fa; --primary-fg: #0b1120; --primary-tint: rgba(96, 165, 250, 0.12); --primary-border: rgba(96, 165, 250, 0.35);
+      --success: #4ade80; --success-tint: rgba(74, 222, 128, 0.12); --success-border: rgba(74, 222, 128, 0.3);
+      --warning: #fbbf24; --warning-tint: rgba(251, 191, 36, 0.13); --warning-border: rgba(251, 191, 36, 0.32);
+      --rail: #263348; --top8: #38bdf8; --shadow: 0 1px 4px rgba(0, 0, 0, 0.35);
     }
     * { box-sizing: border-box; }
     body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang HK", "Noto Sans TC", "Microsoft JhengHei", sans-serif; background: var(--bg); color: var(--fg); font-size: 14px; line-height: 1.5; -webkit-font-smoothing: antialiased; }
-    .wrap { max-width: 1080px; margin: 0 auto; padding: 16px; display: flex; flex-direction: column; gap: 16px; }
-    .toolbar { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 16px; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 12px; }
-    .row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
-    .grp { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+    .container { max-width: 1180px; margin: 0 auto; padding: 16px; display: flex; flex-direction: column; gap: 16px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 18px; box-shadow: var(--shadow); }
+    .flex { display: flex; } .flex-col { flex-direction: column; } .flex-wrap { flex-wrap: wrap; }
+    .items-center { align-items: center; } .items-start { align-items: flex-start; } .justify-between { justify-content: space-between; }
+    .gap-1 { gap: 6px; } .gap-2 { gap: 10px; } .gap-3 { gap: 14px; }
     .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-variant-numeric: tabular-nums; }
-    .muted { color: var(--muted); } .text-xs { font-size: 12px; } .bold { font-weight: 700; } .semibold { font-weight: 600; }
-    h1 { margin: 2px 0 0; font-size: 20px; line-height: 1.25; }
-    .btn { cursor: pointer; border: 1px solid var(--border); background: var(--card); color: var(--fg); border-radius: 8px; padding: 6px 12px; font-size: 12px; font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; transition: all 0.14s ease; }
-    .btn:hover { border-color: var(--primary); }
-    .btn-primary, .btn-active { background: var(--primary); color: var(--primary-fg); border-color: var(--primary); }
-    select, input[type="search"] { background: var(--surface); color: var(--fg); border: 1px solid var(--border); border-radius: 8px; padding: 6px 10px; font-size: 12px; outline: none; }
-    select:focus, input[type="search"]:focus { border-color: var(--primary); }
+    .muted { color: var(--muted); } .text-xs { font-size: 12px; } .text-sm { font-size: 13px; } .text-base { font-size: 15px; } .text-lg { font-size: 18px; } .text-xl { font-size: 22px; }
+    .bold { font-weight: 700; } .semibold { font-weight: 600; } .hidden { display: none !important; }
+    h1 { margin: 6px 0 4px; font-size: 21px; line-height: 1.25; } h2 { margin: 0 0 4px; font-size: 16px; } h3 { margin: 0 0 2px; font-size: 14px; } p { margin: 0; }
+
     .badge { display: inline-flex; align-items: center; padding: 2px 9px; border-radius: 999px; font-size: 12px; font-weight: 600; white-space: nowrap; border: 1px solid var(--border); }
     .b-primary { background: var(--primary-tint); color: var(--primary); border-color: var(--primary-border); }
     .b-success { background: var(--success-tint); color: var(--success); border-color: var(--success-border); }
     .b-warning { background: var(--warning-tint); color: var(--warning); border-color: var(--warning-border); }
-    .b-error { background: var(--error-tint); color: var(--error); border-color: var(--error-border); }
     .b-muted { background: var(--surface); color: var(--muted); }
-    .cards-stack { display: flex; flex-direction: column; gap: 18px; }
+
+    .kpi-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 12px; }
+    .kpi { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 11px 12px; }
+    .kpi-success { background: var(--success-tint); border-color: var(--success-border); }
+    .kpi-warning { background: var(--warning-tint); border-color: var(--warning-border); }
+    .kpi-primary { background: var(--primary-tint); border-color: var(--primary-border); }
+    .kpi-val { font-size: 19px; font-weight: 800; margin: 2px 0; }
+
+    /* 3 Main Tabs */
+    .tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+    .tab-btn {
+      cursor: pointer; border: 1.5px solid var(--border); background: var(--card); color: var(--fg);
+      border-radius: 12px; padding: 12px 14px; font-size: 14px; font-weight: 700; text-align: center;
+      transition: all 0.15s ease; box-shadow: var(--shadow);
+    }
+    .tab-btn:hover { border-color: var(--primary); }
+    .tab-btn.active { background: var(--primary); color: var(--primary-fg); border-color: var(--primary); }
+    .tab-sub { display: block; font-size: 11.5px; font-weight: 500; opacity: 0.85; margin-top: 2px; }
+
+    .btn { cursor: pointer; border: 1px solid var(--border); background: var(--card); color: var(--fg); border-radius: 8px; padding: 6px 12px; font-size: 12px; font-weight: 600; white-space: nowrap; transition: all 0.14s ease; display: inline-flex; align-items: center; gap: 4px; }
+    .btn:hover { border-color: var(--primary); }
+    .btn-primary, .btn-active { background: var(--primary); color: var(--primary-fg); border-color: var(--primary); }
+    select, input[type="search"], input[type="text"] { background: var(--surface); color: var(--fg); border: 1px solid var(--border); border-radius: 8px; padding: 6px 10px; font-size: 12px; outline: none; }
+    select:focus, input[type="search"]:focus, input[type="text"]:focus { border-color: var(--primary); }
+    input[type="range"] { width: 100%; accent-color: var(--primary); }
+
+    /* PAGE 1: SCHEDULE */
+    .sched-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 12px; }
+    .sched-col { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 9px; }
+    .sched-item {
+      background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 10px 11px;
+      display: flex; flex-direction: column; gap: 4px; transition: border-color 0.15s ease;
+    }
+    .sched-item:hover { border-color: var(--primary); }
+    .jump-chip {
+      cursor: pointer; background: var(--primary-tint); color: var(--primary); border: 1px solid var(--primary-border);
+      border-radius: 6px; padding: 2px 7px; font-size: 11px; font-weight: 600;
+    }
+    .jump-chip:hover { background: var(--primary); color: var(--primary-fg); }
+
+    /* PAGE 2: STUDENT TARGET CARDS */
+    .cards-stack { display: flex; flex-direction: column; gap: 16px; }
     .target-card { background: var(--card); border: 1.5px solid var(--border); border-radius: 16px; overflow: hidden; box-shadow: var(--shadow); }
     .card-top { padding: 14px 18px; border-bottom: 1px solid var(--border); background: var(--primary-tint); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
     .card-top.top-gold { background: var(--success-tint); }
     .card-top.top-hot { background: var(--warning-tint); }
-    .school-kicker { font-size: 12px; color: var(--muted); font-weight: 600; letter-spacing: 0.02em; }
-    .student-title { font-size: 21px; font-weight: 800; margin-top: 2px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; }
+    .school-kicker { font-size: 12px; color: var(--muted); font-weight: 600; }
+    .student-title { font-size: 20px; font-weight: 800; margin-top: 2px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; }
     .card-body { padding: 16px 18px; display: flex; flex-direction: column; gap: 14px; }
-    .event-box { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 13px 14px; display: flex; flex-direction: column; gap: 11px; }
-    .event-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
-    .event-name { font-size: 15px; font-weight: 800; }
+    .event-box { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 13px 14px; display: flex; flex-direction: column; gap: 10px; }
     .ladder { display: grid; grid-template-columns: repeat(3, 1fr); gap: 9px; }
     .step { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 10px 11px; display: flex; flex-direction: column; gap: 3px; }
     .step.step-core { background: var(--warning-tint); border: 1.5px solid var(--warning-border); }
@@ -63,78 +97,248 @@
     .ruler-rail { position: absolute; left: 0; right: 0; top: 10px; height: 8px; border-radius: 999px; background: var(--rail); overflow: hidden; }
     .ruler-medal { position: absolute; top: 0; bottom: 0; background: linear-gradient(90deg, rgba(245, 158, 11, 0.36), rgba(34, 197, 94, 0.42)); }
     .tick { position: absolute; width: 2px; border-radius: 1px; }
-    .pin { position: absolute; top: 6px; width: 16px; height: 16px; border-radius: 50%; transform: translateX(-50%); background: var(--primary); border: 2px solid var(--card); box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3); }
-    .pin-est { position: absolute; top: 6px; width: 16px; height: 16px; border-radius: 50%; transform: translateX(-50%); background: var(--card); border: 2.5px dashed var(--primary); box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2); }
+    .pin { position: absolute; top: 6px; width: 16px; height: 16px; border-radius: 50%; transform: translateX(-50%); background: var(--primary); border: 2px solid var(--card); box-shadow: 0 1px 4px rgba(0,0,0,0.3); }
+    .pin-est { position: absolute; top: 6px; width: 16px; height: 16px; border-radius: 50%; transform: translateX(-50%); background: var(--card); border: 2.5px dashed var(--primary); box-shadow: 0 1px 4px rgba(0,0,0,0.2); }
     .ruler-lbls { display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); }
     .tip-strip { background: var(--card); border: 1px dashed var(--border); border-radius: 9px; padding: 9px 11px; font-size: 12px; display: flex; flex-direction: column; gap: 4px; }
-    .alert-strip { background: var(--error-tint); border: 1px solid var(--error-border); color: var(--error); border-radius: 9px; padding: 8px 11px; font-size: 12px; font-weight: 600; }
     .sched-table { width: 100%; border-collapse: collapse; font-size: 12px; }
     .sched-table th, .sched-table td { padding: 6px 8px; border-bottom: 1px solid var(--border-soft); text-align: left; }
     .sched-table th { color: var(--muted); font-weight: 700; border-bottom: 1px solid var(--border); background: var(--surface); }
     .track-grid { display: grid; grid-template-columns: 1fr 1fr 1.6fr; gap: 10px; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; font-size: 12px; }
     .blank-line { border-bottom: 1px dashed var(--muted); height: 20px; margin-top: 4px; }
-    .coach-note { font-size: 12px; color: var(--fg); line-height: 1.5; }
+
+    /* PAGE 3: MEDAL STANDARDS & SPEED TABLE + SIMULATOR */
+    .table-wrap { overflow-x: auto; margin-top: 10px; }
+    table.std-table { width: 100%; border-collapse: collapse; font-size: 12px; min-width: 900px; }
+    table.std-table th, table.std-table td { padding: 9px 10px; border-bottom: 1px solid var(--border-soft); text-align: left; }
+    table.std-table th { color: var(--muted); font-weight: 700; border-bottom: 1px solid var(--border); }
+    .text-right { text-align: right; }
+    .col-bronze { background: var(--warning-tint); }
+    table.std-table tbody tr:hover { background: var(--surface); }
+    .link-btn { background: none; border: none; padding: 0; color: var(--fg); cursor: pointer; text-align: left; font: inherit; }
+    .link-btn:hover { text-decoration: underline; color: var(--primary); }
+
+    .sim-grid { display: grid; grid-template-columns: 5fr 7fr; gap: 14px; margin-top: 12px; }
+    .sim-box { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 15px; display: flex; flex-direction: column; gap: 12px; }
+    .sim-subgrid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .sim-card { background: var(--card); border: 1px solid var(--border); border-radius: 9px; padding: 11px; display: flex; flex-direction: column; gap: 5px; }
+
     .toast { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); background: var(--fg); color: var(--card); padding: 8px 16px; border-radius: 999px; font-size: 13px; font-weight: 600; z-index: 999; opacity: 0; pointer-events: none; transition: opacity 0.2s; }
     .toast.show { opacity: 1; }
-    @media (max-width: 720px) { .ladder, .track-grid { grid-template-columns: 1fr; } .wrap { padding: 10px; } .card-top, .card-body { padding: 12px 13px; } .student-title { font-size: 18px; } }
+
+    @media (max-width: 960px) {
+      .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+      .sched-grid, .sim-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 680px) {
+      .tabs { grid-template-columns: 1fr; gap: 6px; }
+      .tab-btn { padding: 10px 12px; text-align: left; }
+      .ladder, .track-grid, .sim-subgrid { grid-template-columns: 1fr; }
+      .container { padding: 10px; } .card { padding: 14px; } h1 { font-size: 18px; }
+    }
     @media print {
       .no-print { display: none !important; }
       body { background: #fff !important; color: #000 !important; font-size: 12px; }
-      .wrap { max-width: none; padding: 0; gap: 0; } .cards-stack { gap: 10px; }
-      .target-card { box-shadow: none !important; border: 1.5px solid #94a3b8 !important; break-inside: avoid; page-break-inside: avoid; }
-      body.print-one-per-page .target-card { break-after: page; page-break-after: always; margin-bottom: 0; }
+      .container { max-width: none; padding: 0; }
+      .card, .target-card, .sched-col { box-shadow: none !important; break-inside: avoid; page-break-inside: avoid; }
+      body.print-one-per-page .target-card { break-after: page; page-break-after: always; }
       body.print-one-per-page .target-card:last-child { break-after: auto; page-break-after: auto; }
       body.print-compact .card-top { padding: 8px 12px; } body.print-compact .card-body { padding: 10px 12px; gap: 8px; }
       body.print-compact .event-box { padding: 8px 10px; gap: 6px; } body.print-compact .step { padding: 6px 8px; }
-      body.print-compact .step-val { font-size: 14px; } body.print-compact .student-title { font-size: 16px; } body.print-compact .track-grid { padding: 6px 9px; }
+      body.print-compact .step-val { font-size: 14px; } body.print-compact .student-title { font-size: 16px; }
     }
   </style>
 </head>
 <body class="print-one-per-page">
-  <div class="wrap">
-    <header class="toolbar no-print">
-      <div class="row">
+  <div class="container">
+    <!-- Header -->
+    <header class="card no-print">
+      <div class="flex flex-wrap justify-between items-start gap-2">
         <div>
-          <div class="grp">
-            <a href="index.html" class="btn">← 返回全校分析儀表板</a>
+          <div class="flex flex-wrap gap-1">
             <span class="badge b-primary">港澳信義會慕德中學 QM</span>
-            <span class="badge b-success">已整合 XC PB &amp; 最新賽程</span>
+            <span class="badge b-muted">HKSSF D3A2 學界田徑 2026–2027</span>
+            <span class="badge b-muted">灣仔運動場｜1/18・1/21・1/26</span>
           </div>
-          <h1>🪪 學生個人目標卡（全校 19 位參賽同學）</h1>
+          <h1>學界田徑 D3A2 備戰指南｜賽程・個人目標卡・拎牌標準</h1>
+          <p class="muted text-sm">對標 2025–26（主基準）及 2024–25（兩屆參考）D3A2 官方全冊成績，並已結合 2026–27 越野跑隊最新 PB 數據。</p>
         </div>
-        <div class="grp">
-          <button id="btnPrint1" type="button" class="btn btn-active" onclick="setPrintMode('one')">📄 每頁 1 張</button>
-          <button id="btnPrint2" type="button" class="btn" onclick="setPrintMode('compact')">📑 精簡省紙版</button>
-          <button type="button" class="btn btn-primary" onclick="window.print()">🖨️ 列印 / 儲存 PDF</button>
-          <button type="button" class="btn" onclick="document.documentElement.classList.toggle('dark')" title="切換主題">🌓</button>
+        <div class="flex flex-wrap items-center gap-1">
+          <button type="button" class="btn" onclick="document.documentElement.classList.toggle('dark')" title="切換淺色/深色模式">🌓 主題</button>
+          <button type="button" class="btn btn-primary" onclick="window.print()" title="列印目前頁面或另存 PDF">🖨️ 列印 / PDF</button>
         </div>
       </div>
 
-      <div class="row" style="border-top: 1px solid var(--border-soft); padding-top: 10px;">
-        <div class="grp" style="flex: 1;">
-          <select id="studentSelect" onchange="selectStudent(this.value)" style="min-width: 220px; max-width: 100%;"></select>
-          <select id="tierFilter" onchange="render()">
+      <div class="kpi-grid">
+        <div class="kpi">
+          <div class="text-xs muted">實際報名規模</div>
+          <div class="kpi-val mono">19 人 <span class="text-xs muted" style="font-weight:400;">/ 24 項次</span></div>
+          <div class="text-xs muted">20 個組別單項｜5 人兼報雙項</div>
+        </div>
+        <div class="kpi kpi-success">
+          <div class="text-xs muted">穩金及獎牌區主力</div>
+          <div class="kpi-val mono" style="color:var(--success);">3 項 <span class="text-xs muted" style="font-weight:400;">2金穩膽 + 鍾瑋雯</span></div>
+          <div class="text-xs muted">陳錦燁、周迦南兩屆穩奪金</div>
+        </div>
+        <div class="kpi kpi-warning">
+          <div class="text-xs muted">衝牌關鍵＋越野黑馬</div>
+          <div class="kpi-val mono" style="color:var(--warning);">7 項 <span class="text-xs muted" style="font-weight:400;">差 ≤21cm/0.62s + XC</span></div>
+          <div class="text-xs muted">梁鎧駿 XC 3'35"/km 躍升爭牌黑馬</div>
+        </div>
+        <div class="kpi kpi-primary">
+          <div class="text-xs muted">合理奪牌預測</div>
+          <div class="kpi-val mono" style="color:var(--primary);">2 – 7 面 <span class="text-xs muted" style="font-weight:400;">18項前八/決賽實力</span></div>
+          <div class="text-xs muted">成鎮揚 1500m PB 4:59・4.6km 17:27</div>
+        </div>
+      </div>
+    </header>
+
+    <!-- 3-Page Navigation -->
+    <nav class="tabs no-print" aria-label="主要頁面">
+      <button type="button" class="tab-btn active" data-tab="schedule" onclick="switchTab('schedule')">
+        📅 1. 賽程焦點
+        <span class="tab-sub">1/18・1/21・1/26 三日比賽時間軸</span>
+      </button>
+      <button type="button" class="tab-btn" data-tab="cards" onclick="switchTab('cards')">
+        🪪 2. 學生個人目標卡
+        <span class="tab-sub">全校 19 位同學三級目標・攻略・列印</span>
+      </button>
+      <button type="button" class="tab-btn" data-tab="standards" onclick="switchTab('standards')">
+        📋 3. 拎牌標準速查及配速表
+        <span class="tab-sub">20 單項金銀銅門檻・圈速・達標模擬器</span>
+      </button>
+    </nav>
+
+    <!-- ==================== PAGE 1: 賽程焦點 ==================== -->
+    <section id="panel-schedule">
+      <div class="card">
+        <div class="flex flex-wrap justify-between items-center gap-2">
+          <div>
+            <h2>📅 三日賽程時間軸及奪牌焦點（灣仔運動場）</h2>
+            <p class="text-xs muted">點擊任何項目上的學生按鈕，即可直接跳轉至該同學的<strong style="color:var(--fg);">個人目標卡</strong>。留意：1月19–20日為本校陸運會，請兼項同學注意恢復。</p>
+          </div>
+          <div class="flex flex-wrap gap-1 no-print">
+            <button type="button" class="btn btn-active" data-sfilt="all" onclick="setSchedFilter('all')">全部項目</button>
+            <button type="button" class="btn" data-sfilt="medal" onclick="setSchedFilter('medal')">🥇 奪金／衝牌焦點</button>
+            <button type="button" class="btn" data-sfilt="final" onclick="setSchedFilter('final')">🏆 只看決賽</button>
+          </div>
+        </div>
+        <div id="scheduleContainer" class="sched-grid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 2: 學生個人目標卡 ==================== -->
+    <section id="panel-cards" class="hidden flex flex-col gap-3">
+      <div class="card no-print">
+        <div class="flex flex-wrap justify-between items-center gap-2" style="margin-bottom:10px;">
+          <div>
+            <h2>🪪 學生個人目標卡（全校 19 位參賽同學）</h2>
+            <p class="text-xs muted">每位同學整合「三級挑戰目標、奪牌進度尺、備戰攻略及個人賽程」，支援複製單人專屬連結及 A4 列印派發。</p>
+          </div>
+          <div class="flex flex-wrap gap-1">
+            <button id="btnPrint1" type="button" class="btn btn-active" onclick="setPrintMode('one')">📄 每頁 1 張</button>
+            <button id="btnPrint2" type="button" class="btn" onclick="setPrintMode('compact')">📑 精簡省紙版</button>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2" style="border-top:1px solid var(--border-soft); padding-top:10px;">
+          <select id="studentSelect" onchange="selectStudent(this.value)" style="min-width:220px; max-width:100%;"></select>
+          <select id="tierFilter" onchange="renderCards()">
             <option value="all">全部梯隊 (19人)</option>
             <option value="medal">🥇 獎牌＋衝牌主力 (10人)</option>
             <option value="top8">🎯 前八決賽圈 (5人)</option>
             <option value="other">📈 達標衝前八 (4人)</option>
           </select>
-          <select id="sortSelect" onchange="render()">
+          <select id="sortSelect" onchange="renderCards()">
             <option value="priority">排序：衝牌優先</option>
             <option value="no">排序：申請表編號 (1–19)</option>
             <option value="class">排序：班別學號</option>
           </select>
-          <input id="searchBox" type="search" placeholder="搜尋姓名或班別..." oninput="render()" style="min-width: 140px;" />
-        </div>
-        <div class="grp">
-          <button id="btnShowAll" type="button" class="btn" style="display:none;" onclick="selectStudent('all')">顯示全部 19 人</button>
-          <button id="btnCopySingle" type="button" class="btn btn-primary" style="display:none;" onclick="copyStudentLink(currentStudentId)">🔗 複製此學生專屬連結</button>
-          <span id="countLbl" class="text-xs muted mono">顯示 19 張目標卡</span>
+          <input id="searchBox" type="search" placeholder="搜尋姓名或班別..." oninput="renderCards()" style="min-width:140px; flex:1;" />
+          <button id="btnShowAll" type="button" class="btn hidden" onclick="selectStudent('all')">← 顯示全部 19 人</button>
+          <button id="btnCopySingle" type="button" class="btn btn-primary hidden" onclick="copyStudentLink(currentStudentId)">🔗 複製專屬連結</button>
+          <span id="countLbl" class="text-xs muted mono">顯示 19 / 19 張</span>
         </div>
       </div>
-    </header>
 
-    <main id="cardsRoot" class="cards-stack"></main>
+      <div id="cardsRoot" class="cards-stack"></div>
+    </section>
+
+    <!-- ==================== PAGE 3: 拎牌標準速查及配速表 ==================== -->
+    <section id="panel-standards" class="hidden flex flex-col gap-3">
+      <div class="card">
+        <div class="flex flex-wrap justify-between items-center gap-2">
+          <div>
+            <h2>📋 全參賽項目「拎牌標準速查及配速表」（20 個單項）</h2>
+            <p class="text-xs muted">黃底欄為<strong style="color:var(--fg);">「拎牌最低標準（🥉 銅牌線）」</strong>；中長跑項目自動附註奪牌目標之<strong style="color:var(--fg);">每 400m 圈速／每公里配速</strong>。點擊學生姓名可直接開啟其目標卡。</p>
+          </div>
+          <div class="flex gap-1 no-print">
+            <button type="button" class="btn btn-active" data-mat="all" onclick="setMatrixFilter('all')">全部 (20)</button>
+            <button type="button" class="btn" data-mat="field" onclick="setMatrixFilter('field')">田項 (9)</button>
+            <button type="button" class="btn" data-mat="track" onclick="setMatrixFilter('track')">徑項 (11)</button>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="std-table">
+            <thead>
+              <tr>
+                <th>組別及項目</th>
+                <th>我校代表及個人紀錄</th>
+                <th class="text-right">標準分</th>
+                <th class="text-right">前八 / 決賽線</th>
+                <th class="text-right col-bronze" style="color:var(--warning);">🥉 銅牌標準<br/><span class="muted" style="font-weight:400;">(25-26 / 24-25)</span></th>
+                <th class="text-right">🥈 銀牌<br/><span class="muted" style="font-weight:400;">(25-26)</span></th>
+                <th class="text-right">🥇 金牌<br/><span class="muted" style="font-weight:400;">(25-26 / 24-25)</span></th>
+                <th>奪牌速度／目標參考</th>
+              </tr>
+            </thead>
+            <tbody id="matrixBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Interactive Pace & Threshold Simulator -->
+      <div class="card no-print">
+        <h2>🎯 達標模擬及中長跑圈速計算器</h2>
+        <p class="text-xs muted">選擇任何學生及項目，拉動滑桿或輸入訓練測試成績，即時換算預計名次、奪牌結果與每 400m 圈速／每公里配速。</p>
+        <div class="sim-grid">
+          <div class="sim-box">
+            <div>
+              <label for="simSelect" class="text-xs semibold muted" style="display:block; margin-bottom:5px;">選擇參賽學生及項目</label>
+              <select id="simSelect" style="width:100%;" onchange="setupSimForItem(this.value)"></select>
+            </div>
+            <div>
+              <div class="flex justify-between items-center" style="margin-bottom:6px;">
+                <span class="text-xs muted">模擬成績</span>
+                <span id="simDisplayVal" class="text-xl bold mono" style="color:var(--primary);">--</span>
+              </div>
+              <input id="simRange" type="range" oninput="updateSimOutput(parseFloat(this.value))" />
+              <div class="flex justify-between text-xs muted mono">
+                <span id="simMinLbl"></span>
+                <span id="simMaxLbl"></span>
+              </div>
+            </div>
+            <div>
+              <label for="simManual" class="text-xs muted" style="display:block; margin-bottom:5px;">直接輸入成績（例：<span id="simFormatHint" class="mono">5:18.00</span>）</label>
+              <div class="flex gap-1">
+                <input id="simManual" type="text" class="mono" style="flex:1;" />
+                <button type="button" class="btn btn-primary" onclick="applyManualSim()">套用</button>
+              </div>
+            </div>
+            <div>
+              <div class="text-xs muted" style="margin-bottom:6px;">一鍵跳至標準線：</div>
+              <div id="simPresets" class="flex flex-wrap gap-1"></div>
+            </div>
+          </div>
+          <div id="simResultBox" class="sim-box"></div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="text-xs muted no-print" style="text-align:center; padding:4px 0;">
+      資料來源：HKSSF 2025–26 及 2024–25 D3A2 官方全冊成績、本校 2025–26 陸運會紀錄、QMSS XC PB (2026–27) 及已修訂參賽申請表
+    </footer>
   </div>
 
   <div id="toast" class="toast">已複製專屬連結！</div>
@@ -146,14 +350,17 @@
         tierGroup:'medal', topStyle:'top-gold', badgeStyle:'b-success', badgeTxt:'🥇 奪金主力',
         quote:'你的 12.06m 放在近兩屆 D3A2 都是冠軍級水準！首兩擲先穩拿有效成績，放膽挑戰個人新高！',
         events:[{
-          name:'男甲鉛球（5kg）', type:'field', pb:12.06, est:null, pbSrc:'25-26 校內第1名',
-          b25:{gold:11.50,silver:11.27,bronze:11.13,top8:9.60,std:8.50,n:32}, b24:{gold:10.74,bronze:10.48},
+          name:'男甲鉛球（5kg）', shortName:'鉛球', grade:'Boys A', gradeZh:'男甲', cat:'field', type:'field',
+          pb:12.06, est:null, pbSrc:'25-26 校內第1名',
+          b25:{gold:11.50,silver:11.27,bronze:11.13,top8:9.60,qual:null,std:8.50,n:32},
+          b24:{gold:10.74,silver:10.49,bronze:10.48,top8:9.87,qual:null,n:45},
+          safeMedal:'≥ 11.13m（奪金 ≥ 11.50m）',
           steps:[
-            {k:'階段 1｜穩進決賽', v:'≥ 11.13m', sub:'穩守三甲銅牌線', style:''},
-            {k:'階段 2｜核心奪金', v:'≥ 11.50m', sub:'超越 25-26 冠軍（現已超 +0.56m！）', style:'step-gold'},
-            {k:'階段 3｜突破個人', v:'≥ 12.30m', sub:'衝擊個人最佳紀錄', style:''}
+            {k:'階段 1｜穩守三甲', v:'≥ 11.13m', sub:'25-26 銅牌門檻', style:''},
+            {k:'階段 2｜核心奪金', v:'≥ 11.50m', sub:'超 25-26 冠軍（現已超 +0.56m！）', style:'step-gold'},
+            {k:'階段 3｜突破個人', v:'≥ 12.30m', sub:'刷新個人最佳紀錄', style:''}
           ],
-          tips:'首擲以 85% 力度確保不犯規並鎖定 11.5m+；確定領先後於第 4–6 擲全力加快推手節奏衝破 PB。'
+          tips:'首擲以 85% 力度確保不犯規並鎖定 11.5m+；確定領先後於第 4–6 擲全力加快最後推手節奏衝破 PB。'
         }],
         sched:[{date:'1/21 (四)', time:'13:00', event:'男甲鉛球', round:'決賽', leave:'學校假期（灣仔運動場）'}]
       },
@@ -163,8 +370,11 @@
         quote:'跳遠 6.50m 具備兩屆冠軍級絕對實力！1/21 早上緊接 100m 複賽，做好熱身與時間管理，跳遠金牌志在必得！',
         events:[
           {
-            name:'男乙跳遠（主攻奪金）', type:'field', pb:6.50, est:null, pbSrc:'25-26 校內第1名',
-            b25:{gold:5.68,silver:5.66,bronze:5.64,top8:5.13,std:4.60,n:38}, b24:{gold:6.45,bronze:5.84},
+            name:'男乙跳遠（主攻奪金）', shortName:'跳遠', grade:'Boys B', gradeZh:'男乙', cat:'field', type:'field',
+            pb:6.50, est:null, pbSrc:'25-26 校內第1名',
+            b25:{gold:5.68,silver:5.66,bronze:5.64,top8:5.13,qual:null,std:4.60,n:38},
+            b24:{gold:6.45,silver:6.30,bronze:5.84,top8:5.15,qual:null,n:52},
+            safeMedal:'≥ 5.85m（奪金 ≥ 6.45m）',
             steps:[
               {k:'階段 1｜鎖定獎牌', v:'≥ 5.85m', sub:'首跳保有效成績穩三甲', style:''},
               {k:'階段 2｜核心奪金', v:'≥ 6.45m', sub:'超兩屆冠軍（領先 25-26 +0.82m！）', style:'step-gold'},
@@ -173,8 +383,11 @@
             tips:'1/21 08:30 跳遠後緊接 09:25 100m 複賽，務必首兩跳準確踏板鎖定 6.2m+，預留時間報到。'
           },
           {
-            name:'男乙 100m', type:'sprint', pb:12.13, est:null, pbSrc:'25-26 校內第1名',
-            b25:{gold:11.48,silver:11.60,bronze:11.60,top8:12.28,std:13.50,n:48}, b24:{gold:11.56,bronze:11.74},
+            name:'男乙 100m', shortName:'100m', grade:'Boys B', gradeZh:'男乙', cat:'track', type:'sprint', distM:100,
+            pb:12.13, est:null, pbSrc:'25-26 校內第1名',
+            b25:{gold:11.48,silver:11.60,bronze:11.60,top8:12.28,qual:12.34,qualLbl:'複賽前8',std:13.50,n:48},
+            b24:{gold:11.56,silver:11.69,bronze:11.74,top8:12.45,qual:12.54,qualLbl:'複賽前8',n:55},
+            safeMedal:'≤ 11.60s – 11.74s（決賽 ≤ 12.34s）',
             steps:[
               {k:'階段 1｜晉級決賽', v:'≤ 12.34s', sub:'現 12.13s 穩晉決賽前八', style:''},
               {k:'階段 2｜衝擊前六', v:'≤ 11.95s', sub:'破 12 秒大關穩取高分', style:'step-core'},
@@ -186,23 +399,26 @@
         sched:[
           {date:'1/18 (一)', time:'12:15', event:'男乙 100m', round:'初賽', leave:'10:05 早退（第4–9堂請假）'},
           {date:'1/21 (四)', time:'08:30', event:'男乙跳遠', round:'決賽', leave:'學校假期（緊接 09:25 100m 複賽）'},
-          {date:'1/21 (四)', time:'09:25', event:'男乙 100m', round:'複賽', leave:'學校假期（留意雙項檢錄）'},
+          {date:'1/21 (四)', time:'09:25', event:'男乙 100m', round:'複賽', leave:'學校假期'},
           {date:'1/26 (二)', time:'10:15', event:'男乙 100m', round:'決賽', leave:'上午請假，13:40 回校'}
         ]
       },
       {
         id:'leung_hc', no:1, name:'梁鎧駿', cls:'2W', num:'27', grade:'Boys C', gradeZh:'男丙',
         tierGroup:'medal', topStyle:'top-hot', badgeStyle:'b-warning', badgeTxt:'🔥 衝牌爭金大黑馬（XC 3\'35"/km！）',
-        quote:'你在學界越野 4.2km 起伏賽道竟跑出 15:02.86（均速 3\'35"/km）！回到平地 400m 跑道比 1500m，你絕對擁有衝擊獎牌甚至奪金的實力！',
+        quote:'你在學界越野 4.2km 起伏賽道竟跑出 15:02.86（均速 3\'35"/km）！回到平地 400m 跑道比 1500m，絕對擁有衝擊獎牌甚至奪金的實力！',
         events:[{
-          name:'男丙 1500m', type:'distance', pb:null, est:308.0, pbDisplay:'XC 4.2km 15:02.86', pbSrc:'17/11/2026 學界越野（3\'35"/km｜男丙亞軍隊）',
-          b25:{gold:316.65,silver:318.09,bronze:318.68,top8:333.64,std:358.00,n:28}, b24:{gold:294.75,bronze:306.63},
+          name:'男丙 1500m', shortName:'1500m', grade:'Boys C', gradeZh:'男丙', cat:'track', type:'distance', distM:1500,
+          pb:null, est:308.0, pbDisplay:'XC 4.2km 15:02.86', pbSrc:'17/11/2026 學界越野（3\'35"/km｜男丙亞軍隊）',
+          b25:{gold:316.65,silver:318.09,bronze:318.68,top8:333.64,qual:345.18,qualLbl:'初賽前12',std:358.00,n:28},
+          b24:{gold:294.75,silver:301.81,bronze:306.63,top8:334.05,qual:340.79,qualLbl:'初賽前12',n:37},
+          safeMedal:'≤ 5:06 – 5:18（奪金 ≤ 5:16）',
           steps:[
             {k:'階段 1｜輕鬆晉決賽', v:'≤ 5:40.00', sub:'初賽前 12 晉級（每圈 1:30）', style:''},
             {k:'階段 2｜核心拎牌', v:'≤ 5:18.00', sub:'超 25-26 銅牌（每圈 1:24.8）', style:'step-core'},
             {k:'階段 3｜全力衝金', v:'≤ 5:06 – 5:16', sub:'超 25-26 金牌 (5:16.65)！', style:'step-gold'}
           ],
-          tips:'圈速攻略：1/18 初賽穩跑 5:30 內保留實力；1/21 決賽首 3 圈穩守每圈 1:22–1:24，最後 300m 發揮越野強勁耐力全力衝線爭金！'
+          tips:'圈速攻略：1/18 初賽穩跑 5:30 內保留實力；1/21 決賽首 3 圈穩守每圈 1:22–1:24，最後 300m 全力衝線爭金！'
         }],
         sched:[
           {date:'1/18 (一)', time:'15:00', event:'男丙 1500m', round:'初賽', leave:'12:30 早退（下午請假）'},
@@ -214,8 +430,11 @@
         tierGroup:'medal', topStyle:'top-hot', badgeStyle:'b-warning', badgeTxt:'🔥 衝牌關鍵（差 10cm！）',
         quote:'你的 7.30m 已是 4kg 實戰成績，距離學界銅牌只差短短 10 厘米！把滑步與最後推手連貫做好，獎牌近在咫尺！',
         events:[{
-          name:'女甲鉛球（4kg）', type:'field', pb:7.30, est:null, pbSrc:'25-26 校內女甲第2名（已是 4kg）',
-          b25:{gold:8.73,silver:7.68,bronze:7.40,top8:6.56,std:5.80,n:29}, b24:{gold:9.34,bronze:8.24},
+          name:'女甲鉛球（4kg）', shortName:'鉛球', grade:'Girls A', gradeZh:'女甲', cat:'field', type:'field',
+          pb:7.30, est:null, pbSrc:'25-26 校內女甲第2名（已是 4kg）',
+          b25:{gold:8.73,silver:7.68,bronze:7.40,top8:6.56,qual:null,std:5.80,n:29},
+          b24:{gold:9.34,silver:8.69,bronze:8.24,top8:7.18,qual:null,n:36},
+          safeMedal:'≥ 7.40m – 8.24m (4kg)',
           steps:[
             {k:'階段 1｜穩進前八', v:'≥ 6.56m', sub:'首三擲穩拿加投三擲資格', style:''},
             {k:'階段 2｜核心拎牌', v:'≥ 7.40m', sub:'25-26 銅牌線（只需 +10cm！）', style:'step-core'},
@@ -229,16 +448,18 @@
         id:'chung_wm', no:9, name:'鍾瑋雯', cls:'5P', num:'8', grade:'Girls A', gradeZh:'女甲',
         tierGroup:'medal', topStyle:'top-hot', badgeStyle:'b-warning', badgeTxt:'🥈 獎牌梯隊（適應 4kg）',
         quote:'去年女乙 8.00m 力量非常出色！升女甲改推 4kg 只要及早熟習球感，穩守 7.40m 以上就能與隊友聯手衝上頒獎台！',
-        alert:'器材重點提醒：女乙鉛球為 3kg，升女甲後須改推 4kg，請務必於賽前進行 4kg 正式實測適應！',
         events:[{
-          name:'女甲鉛球（4kg｜由 3kg 升組）', type:'field', pb:8.00, est:null, pbSrc:'25-26 校內女乙第1名 (3kg)',
-          b25:{gold:8.73,silver:7.68,bronze:7.40,top8:6.56,std:5.80,n:29}, b24:{gold:9.34,bronze:8.24},
+          name:'女甲鉛球（4kg｜由 3kg 升組）', shortName:'鉛球', grade:'Girls A', gradeZh:'女甲', cat:'field', type:'field',
+          pb:8.00, est:null, pbSrc:'25-26 校內女乙第1名 (3kg)',
+          b25:{gold:8.73,silver:7.68,bronze:7.40,top8:6.56,qual:null,std:5.80,n:29},
+          b24:{gold:9.34,silver:8.69,bronze:8.24,top8:7.18,qual:null,n:36},
+          safeMedal:'≥ 7.40m – 8.24m (4kg)',
           steps:[
             {k:'階段 1｜穩進前八', v:'≥ 6.56m', sub:'4kg 穩取加投資格', style:''},
             {k:'階段 2｜核心拎牌', v:'≥ 7.40m', sub:'4kg 守住 25-26 銅牌線！', style:'step-core'},
             {k:'階段 3｜衝擊銀／金', v:'≥ 7.68m', sub:'25-26 銀牌線（24-25 銅 8.24m）', style:''}
           ],
-          tips:'4kg 球較重，切忌純靠手臂推球；集中運用「蹬腿 → 轉髖 → 挺胸 → 撥指」全身動力鏈，出手要果斷抬高。'
+          tips:'升女甲須改推 4kg（較女乙 3kg 重 1kg），賽前務必以 4kg 實測；集中運用「蹬腿 → 轉髖 → 挺胸 → 撥指」全身發力。'
         }],
         sched:[{date:'1/18 (一)', time:'08:30', event:'女甲鉛球', round:'決賽', leave:'上午請假，13:40 回校'}]
       },
@@ -246,21 +467,26 @@
         id:'lai_hy', no:3, name:'黎鎧滺', cls:'4K', num:'5', grade:'Girls B', gradeZh:'女乙',
         tierGroup:'medal', topStyle:'top-hot', badgeStyle:'b-warning', badgeTxt:'🔥 1500m 差 0.62 秒拎牌！',
         quote:'1500m 距離銅牌只差 0.62 秒，而且你 4.2km 越野跑出 20:01 全校女子最速！1/26 雙賽日做好體能分配，頒獎台就在前方！',
-        alert:'體能分配提醒：1/26 早上 11:00 跑 800m 決賽，下午 13:30 跑 1500m 決賽（相隔 2.5 小時），賽間務必補水、伸展及輕鬆慢跑排酸。',
         events:[
           {
-            name:'女乙 1500m（直接決賽・主攻衝牌！）', type:'distance', pb:378.63, est:null, pbSrc:'16/1/2026 PB｜XC 4.2km 20:01 女隊最速',
-            b25:{gold:360.59,silver:361.24,bronze:378.01,top8:391.55,std:428.00,n:20}, b24:{gold:344.46,bronze:350.76},
+            name:'女乙 1500m（直接決賽・主攻衝牌！）', shortName:'1500m', grade:'Girls B', gradeZh:'女乙', cat:'track', type:'distance', distM:1500,
+            pb:378.63, est:null, pbSrc:'16/1/2026 PB｜XC 4.2km 20:01 女隊最速',
+            b25:{gold:360.59,silver:361.24,bronze:378.01,top8:391.55,qual:null,std:428.00,n:20},
+            b24:{gold:344.46,silver:346.79,bronze:350.76,top8:389.13,qual:null,n:27},
+            safeMedal:'≤ 6:18.00（保險 ≤ 6:05）',
             steps:[
               {k:'階段 1｜穩守前八', v:'≤ 6:31.55', sub:'每圈 400m 約 1:44', style:''},
               {k:'階段 2｜核心拎牌', v:'≤ 6:18.00', sub:'僅差 0.62 秒！（每圈 1:40.8）', style:'step-core'},
               {k:'階段 3｜穩牌衝銀', v:'≤ 6:05.00', sub:'每圈 1:37.3｜衝銀 6:01', style:''}
             ],
-            tips:'圈速攻略：首 300m 約 1:14 → 第 1 完整圈 1:40 → 第 2 圈 1:41 → 最後 400m 加速至 1:36 內，強勢破 6:12 搶牌！'
+            tips:'圈速攻略：首 300m 約 1:14 → 第 1 完整圈 1:40 → 第 2 圈 1:41 → 最後 400m 加速至 1:36 內！1/26 賽間（11:00→13:30）注意補水伸展排酸。'
           },
           {
-            name:'女乙 800m', type:'distance', pb:183.17, est:null, pbSrc:'16/1/2026 PB',
-            b25:{gold:170.29,silver:171.99,bronze:176.03,top8:183.82,std:202.00,n:29}, b24:{gold:158.55,bronze:161.79},
+            name:'女乙 800m', shortName:'800m', grade:'Girls B', gradeZh:'女乙', cat:'track', type:'distance', distM:800,
+            pb:183.17, est:null, pbSrc:'16/1/2026 PB',
+            b25:{gold:170.29,silver:171.99,bronze:176.03,top8:183.82,qual:189.98,qualLbl:'初賽前12',std:202.00,n:29},
+            b24:{gold:158.55,silver:160.66,bronze:161.79,top8:176.28,qual:185.64,qualLbl:'初賽前12',n:40},
+            safeMedal:'≤ 2:56.00（強屆 ≤ 2:42）',
             steps:[
               {k:'階段 1｜晉級決賽', v:'≤ 3:09.98', sub:'初賽前 12 晉級（現穩晉！）', style:''},
               {k:'階段 2｜破 3 分大關', v:'≤ 2:59.50', sub:'每圈 1:29.7｜穩奪前六高分', style:'step-core'},
@@ -280,8 +506,11 @@
         tierGroup:'medal', topStyle:'top-hot', badgeStyle:'b-warning', badgeTxt:'🔥 衝牌關鍵（差 21cm！）',
         quote:'你的 10.78m 放在 24–25 屆已經是金牌成績！距離 25–26 銅牌只差 21 厘米，推破 11 米大關就很有望站上領獎台甚至爭金！',
         events:[{
-          name:'男乙鉛球（4kg）', type:'field', pb:10.78, est:null, pbSrc:'25-26 校內第1名',
-          b25:{gold:11.27,silver:11.24,bronze:10.99,top8:9.69,std:8.80,n:34}, b24:{gold:10.65,bronze:10.62},
+          name:'男乙鉛球（4kg）', shortName:'鉛球', grade:'Boys B', gradeZh:'男乙', cat:'field', type:'field',
+          pb:10.78, est:null, pbSrc:'25-26 校內第1名',
+          b25:{gold:11.27,silver:11.24,bronze:10.99,top8:9.69,qual:null,std:8.80,n:34},
+          b24:{gold:10.65,silver:10.64,bronze:10.62,top8:9.63,qual:null,n:40},
+          safeMedal:'≥ 11.00m（奪金 ≥ 11.27m）',
           steps:[
             {k:'階段 1｜穩進前八', v:'≥ 9.69m', sub:'首擲輕鬆鎖定加投資格', style:''},
             {k:'階段 2｜核心拎牌', v:'≥ 11.00m', sub:'超 25-26 銅牌（只需 +22cm！）', style:'step-core'},
@@ -296,8 +525,11 @@
         tierGroup:'medal', topStyle:'top-hot', badgeStyle:'b-warning', badgeTxt:'🔥 衝牌關鍵（差 12cm！）',
         quote:'女乙跳遠 4.00m 距離銅牌線只有 12 厘米——只要起跳板踩準半隻腳掌，就能直接多賺 15–25 厘米衝上頒獎台！',
         events:[{
-          name:'女乙跳遠', type:'field', pb:4.00, est:null, pbSrc:'25-26 校內並列第1名',
-          b25:{gold:4.51,silver:4.31,bronze:4.12,top8:3.77,std:3.40,n:30}, b24:{gold:4.70,bronze:4.44},
+          name:'女乙跳遠', shortName:'跳遠', grade:'Girls B', gradeZh:'女乙', cat:'field', type:'field',
+          pb:4.00, est:null, pbSrc:'25-26 校內並列第1名',
+          b25:{gold:4.51,silver:4.31,bronze:4.12,top8:3.77,qual:null,std:3.40,n:30},
+          b24:{gold:4.70,silver:4.56,bronze:4.44,top8:3.92,qual:null,n:43},
+          safeMedal:'≥ 4.12m（穩牌 4.30–4.44m）',
           steps:[
             {k:'階段 1｜穩進前八', v:'≥ 3.77m', sub:'輕鬆取前八加跳三跳資格', style:''},
             {k:'階段 2｜核心拎牌', v:'≥ 4.12m', sub:'25-26 銅牌線（只需 +12cm！）', style:'step-core'},
@@ -312,8 +544,11 @@
         tierGroup:'medal', topStyle:'top-hot', badgeStyle:'b-warning', badgeTxt:'🔥 衝牌關鍵（差 10cm！）',
         quote:'連續兩屆 D3A2 男乙跳高銅牌線都精準落在 1.60m，參賽人數僅十餘人！把弧線助跑和挺髖過桿練順，1.60m 就在眼前！',
         events:[{
-          name:'男乙跳高', type:'field', pb:1.50, est:null, pbSrc:'25-26 校內第1名（兼越野隊 800m 2:31）',
-          b25:{gold:1.76,silver:1.63,bronze:1.60,top8:1.45,std:1.45,n:13}, b24:{gold:1.86,bronze:1.60},
+          name:'男乙跳高', shortName:'跳高', grade:'Boys B', gradeZh:'男乙', cat:'field', type:'field',
+          pb:1.50, est:null, pbSrc:'25-26 校內第1名（兼越野隊 800m 2:31）',
+          b25:{gold:1.76,silver:1.63,bronze:1.60,top8:1.45,qual:null,std:1.45,n:13},
+          b24:{gold:1.86,silver:1.70,bronze:1.60,top8:1.50,qual:null,n:19},
+          safeMedal:'≥ 1.60m（兩屆完全一致！）',
           steps:[
             {k:'階段 1｜穩守前八', v:'≥ 1.50m', sub:'力爭 1.45m / 1.50m 一跳過關', style:''},
             {k:'階段 2｜核心拎牌', v:'≥ 1.60m', sub:'兩屆穩定銅牌線（只需 +10cm！）', style:'step-core'},
@@ -329,18 +564,24 @@
         quote:'今年升上女乙（Girls B）出戰跳高及跳遠雙項！跳高 1.21m 距前八僅差 2cm、距 24–25 銅牌只差 4cm；跳遠亦穩達標準分，全力衝擊雙項前八及頒獎台！',
         events:[
           {
-            name:'女乙跳高（Girls B・主攻衝牌）', type:'field', pb:1.21, est:null, pbSrc:'25-26 校內女丙第1名（升女乙）',
-            b25:{gold:1.29,silver:1.29,bronze:1.29,top8:1.23,std:1.20,n:13}, b24:{gold:1.31,bronze:1.25},
+            name:'女乙跳高（Girls B・主攻衝牌）', shortName:'跳高', grade:'Girls B', gradeZh:'女乙', cat:'field', type:'field',
+            pb:1.21, est:null, pbSrc:'25-26 校內女丙第1名（升女乙）',
+            b25:{gold:1.29,silver:1.29,bronze:1.29,top8:1.23,qual:null,std:1.20,n:13},
+            b24:{gold:1.31,silver:1.28,bronze:1.25,top8:1.20,qual:null,n:12},
+            safeMedal:'≥ 1.25m – 1.29m（前八 ≥ 1.23m）',
             steps:[
               {k:'階段 1｜穩過標準分', v:'≥ 1.20m', sub:'現 1.21m 已穩達標（24-25 第5名）', style:''},
-              {k:'階段 2｜核心衝前八', v:'≥ 1.23 – 1.25m', sub:'僅差 2cm 進前八 / 差 4cm 達24-25銅！', style:'step-core'},
+              {k:'階段 2｜核心衝前八', v:'≥ 1.23 – 1.25m', sub:'差 2cm 進前八 / 差 4cm 達24-25銅！', style:'step-core'},
               {k:'階段 3｜衝擊頒獎台', v:'≥ 1.29m', sub:'25-26 金銀銅三甲同為 1.29m！', style:''}
             ],
             tips:'女乙跳高有效成績僅 12–13 人，極具高分及爭牌機會！低高度（1.17m、1.20m、1.23m）務必一跳過關佔盡試跳次數優勢！'
           },
           {
-            name:'女乙跳遠（Girls B）', type:'field', pb:3.60, est:null, pbSrc:'25-26 校內女丙第2名（升女乙）',
-            b25:{gold:4.51,silver:4.31,bronze:4.12,top8:3.77,std:3.40,n:30}, b24:{gold:4.70,bronze:4.44},
+            name:'女乙跳遠（Girls B）', shortName:'跳遠', grade:'Girls B', gradeZh:'女乙', cat:'field', type:'field',
+            pb:3.60, est:null, pbSrc:'25-26 校內女丙第2名（升女乙）',
+            b25:{gold:4.51,silver:4.31,bronze:4.12,top8:3.77,qual:null,std:3.40,n:30},
+            b24:{gold:4.70,silver:4.56,bronze:4.44,top8:3.92,qual:null,n:43},
+            safeMedal:'≥ 4.12m（前八 ≥ 3.77m）',
             steps:[
               {k:'階段 1｜穩取標準分', v:'≥ 3.40m', sub:'現 3.60m 輕鬆達女乙標準分', style:''},
               {k:'階段 2｜核心衝前八', v:'≥ 3.77m', sub:'僅差 17cm 即進前八加跳三跳！', style:'step-core'},
@@ -360,18 +601,24 @@
         quote:'大躍進！1500m 已突破 5 分鐘大關（4:59.00），近期 4.6km 更跑出 17:27（3\'48"/km）勇奪男甲全校最速！雙項全力衝擊決賽及 5000m 前八甚至三甲！',
         events:[
           {
-            name:'男甲 5000m（直接決賽・重點衝前八／牌！）', type:'distance', pb:null, est:1140.0, pbDisplay:'4.6km 17:27 (3\'48"/km)', pbSrc:'27/12/2026 4.6km 17:27｜XC 5.5km 24:17 男甲第一',
-            b25:{gold:1022.94,silver:1091.11,bronze:1095.23,top8:1127.54,std:1305.00,n:21}, b24:{gold:1081.97,bronze:1138.37},
+            name:'男甲 5000m（直接決賽・重點衝前八／牌！）', shortName:'5000m', grade:'Boys A', gradeZh:'男甲', cat:'track', type:'distance', distM:5000,
+            pb:null, est:1140.0, pbDisplay:'4.6km 17:27 (3\'48"/km)', pbSrc:'27/12/2026 4.6km 17:27｜XC 5.5km 24:17 男甲第一',
+            b25:{gold:1022.94,silver:1091.11,bronze:1095.23,top8:1127.54,qual:null,std:1305.00,n:21},
+            b24:{gold:1081.97,silver:1118.68,bronze:1138.37,top8:1194.18,qual:null,n:24},
+            safeMedal:'≤ 18:15 – 18:58（前八 ≤ 18:47）',
             steps:[
               {k:'階段 1｜穩奪標準分', v:'≤ 21:45', sub:'配速 4\'21"/km（現大幅領先！）', style:''},
-              {k:'階段 2｜核心衝前八', v:'≤ 18:47 – 19:00', sub:'配速 3\'45"–3\'48"/km（達 24-25 銅牌 18:58！）', style:'step-core'},
+              {k:'階段 2｜核心衝前八', v:'≤ 18:47 – 19:00', sub:'配速 3\'45"–3\'48"/km（達 24-25 銅 18:58！）', style:'step-core'},
               {k:'階段 3｜衝擊 25-26 銅', v:'≤ 18:15', sub:'配速 3\'39"/km（每圈 1:27.6）', style:''}
             ],
             tips:'圈速攻略（12.5 圈）：按 4.6km 17:27 的實戰配速（每圈 1:30–1:31）穩守前 8 圈，最後 4 圈全力加速即可衝進 18:45 搶前八高分！'
           },
           {
-            name:'男甲 1500m', type:'distance', pb:299.00, est:null, pbSrc:'16/1/2026 個人最佳 PB 4:59.00',
-            b25:{gold:258.02,silver:267.94,bronze:277.15,top8:286.13,std:330.00,n:36}, b24:{gold:281.91,bronze:286.26},
+            name:'男甲 1500m', shortName:'1500m', grade:'Boys A', gradeZh:'男甲', cat:'track', type:'distance', distM:1500,
+            pb:299.00, est:null, pbSrc:'16/1/2026 個人最佳 PB 4:59.00',
+            b25:{gold:258.02,silver:267.94,bronze:277.15,top8:286.13,qual:293.24,qualLbl:'初賽前12',std:330.00,n:36},
+            b24:{gold:281.91,silver:285.17,bronze:286.26,top8:298.48,qual:303.83,qualLbl:'初賽前12',n:45},
+            safeMedal:'≤ 4:37 – 4:46（晉決賽 ≤ 4:53）',
             steps:[
               {k:'階段 1｜穩奪標準分', v:'≤ 5:30.00', sub:'現 PB 4:59.00 領先標準 31 秒！', style:''},
               {k:'階段 2｜核心闖決賽', v:'≤ 4:53.00', sub:'僅差 25-26 決賽線 5.76s（24-25 初賽第7！）', style:'step-core'},
@@ -391,8 +638,11 @@
         tierGroup:'top8', topStyle:'', badgeStyle:'b-primary', badgeTxt:'🎯 決賽前八主力',
         quote:'你的 14.63s 放在近兩屆都能穩進女甲 100m 決賽！全力衝刺突破 14.3 秒搶前六高分，1/26 決賽見！',
         events:[{
-          name:'女甲 100m', type:'sprint', pb:14.63, est:null, pbSrc:'25-26 校內女乙第1名',
-          b25:{gold:13.03,silver:13.74,bronze:13.82,top8:14.56,std:15.70,n:27}, b24:{gold:13.45,bronze:14.06},
+          name:'女甲 100m', shortName:'100m', grade:'Girls A', gradeZh:'女甲', cat:'track', type:'sprint', distM:100,
+          pb:14.63, est:null, pbSrc:'25-26 校內女乙第1名',
+          b25:{gold:13.03,silver:13.74,bronze:13.82,top8:14.56,qual:14.79,qualLbl:'複賽前8',std:15.70,n:27},
+          b24:{gold:13.45,silver:14.05,bronze:14.06,top8:14.83,qual:15.08,qualLbl:'複賽前8',n:42},
+          safeMedal:'≤ 13.82s – 14.06s（決賽 ≤ 14.79s）',
           steps:[
             {k:'階段 1｜晉級決賽', v:'≤ 14.79s', sub:'現 14.63s 穩入複賽前 8', style:''},
             {k:'階段 2｜核心搶前六', v:'≤ 14.30s', sub:'穩進決賽前八得分（距第8僅 0.07s）', style:'step-core'},
@@ -411,8 +661,11 @@
         tierGroup:'top8', topStyle:'', badgeStyle:'b-primary', badgeTxt:'🎯 決賽前八主力',
         quote:'你的 31.99s 在 25–26 已足夠打入女甲 200m 決賽第 7 名！練好彎道加速與入直路銜接，力爭跑進 31 秒內搶高分！',
         events:[{
-          name:'女甲 200m', type:'sprint', pb:31.99, est:null, pbSrc:'25-26 校內女乙第1名（XC 4.2km 22:57）',
-          b25:{gold:27.60,silver:29.14,bronze:29.36,top8:32.02,std:34.00,n:20}, b24:{gold:27.77,bronze:28.73},
+          name:'女甲 200m', shortName:'200m', grade:'Girls A', gradeZh:'女甲', cat:'track', type:'sprint', distM:200,
+          pb:31.99, est:null, pbSrc:'25-26 校內女乙第1名（XC 4.2km 22:57）',
+          b25:{gold:27.60,silver:29.14,bronze:29.36,top8:32.02,qual:32.11,qualLbl:'初賽前8',std:34.00,n:20},
+          b24:{gold:27.77,silver:28.62,bronze:28.73,top8:30.96,qual:30.73,qualLbl:'複賽前8',n:31},
+          safeMedal:'≤ 28.73s – 29.36s（決賽 ≤ 32.11s）',
           steps:[
             {k:'階段 1｜穩取標準分', v:'≤ 34.00s', sub:'輕鬆為校取分', style:''},
             {k:'階段 2｜核心晉決賽', v:'≤ 31.00s', sub:'穩跨 32.11s 晉級線爭前六', style:'step-core'},
@@ -431,8 +684,11 @@
         tierGroup:'top8', topStyle:'', badgeStyle:'b-primary', badgeTxt:'🎯 決賽前八主力',
         quote:'女甲 800m 參賽人數精簡，你的 3:09.06 兩屆都能穩入決賽並為校得分！向 3 分鐘大關進發，力搶前六！',
         events:[{
-          name:'女甲 800m', type:'distance', pb:189.06, est:null, pbSrc:'16/1/2026 PB｜XC 4.2km 22:08',
-          b25:{gold:171.55,silver:173.21,bronze:175.65,top8:202.61,std:202.00,n:13}, b24:{gold:166.16,bronze:173.74},
+          name:'女甲 800m', shortName:'800m', grade:'Girls A', gradeZh:'女甲', cat:'track', type:'distance', distM:800,
+          pb:189.06, est:null, pbSrc:'16/1/2026 PB｜XC 4.2km 22:08',
+          b25:{gold:171.55,silver:173.21,bronze:175.65,top8:202.61,qual:221.50,qualLbl:'初賽前12',std:202.00,n:13},
+          b24:{gold:166.16,silver:172.58,bronze:173.74,top8:180.77,qual:189.22,qualLbl:'初賽前12',n:23},
+          safeMedal:'≤ 2:53.74 – 2:55.65（每圈 ~1:27）',
           steps:[
             {k:'階段 1｜晉級決賽', v:'≤ 3:09.22', sub:'現 3:09.06 兩屆皆晉決賽', style:''},
             {k:'階段 2｜核心破 3 分', v:'≤ 3:00.00', sub:'每圈 1:30｜穩取前六高分', style:'step-core'},
@@ -450,8 +706,11 @@
         tierGroup:'top8', topStyle:'', badgeStyle:'b-primary', badgeTxt:'🎯 前八得分主力',
         quote:'女甲鐵餅維持 1kg 不用適應增重，15.55m 在 25–26 已能打入前八加投三擲！把旋轉與出手平面做好，向 18 米以上邁進！',
         events:[{
-          name:'女甲鐵餅（1kg｜重量不變）', type:'field', pb:15.55, est:null, pbSrc:'25-26 校內女乙第1名 (1kg)',
-          b25:{gold:19.48,silver:19.20,bronze:18.84,top8:15.34,std:14.50,n:23}, b24:{gold:23.72,bronze:23.65},
+          name:'女甲鐵餅（1kg｜重量不變）', shortName:'鐵餅', grade:'Girls A', gradeZh:'女甲', cat:'field', type:'field',
+          pb:15.55, est:null, pbSrc:'25-26 校內女乙第1名 (1kg)',
+          b25:{gold:19.48,silver:19.20,bronze:18.84,top8:15.34,qual:null,std:14.50,n:23},
+          b24:{gold:23.72,silver:23.66,bronze:23.65,top8:21.48,qual:null,n:29},
+          safeMedal:'≥ 18.84m（前八 ≥ 15.34m）',
           steps:[
             {k:'階段 1｜穩進前八', v:'≥ 15.34m', sub:'現 15.55m 穩取前八加投三擲', style:''},
             {k:'階段 2｜核心突破', v:'≥ 17.50m', sub:'力爭前五為校搶高分', style:'step-core'},
@@ -466,8 +725,11 @@
         tierGroup:'other', topStyle:'top-hot', badgeStyle:'b-warning', badgeTxt:'⚡ 差 0.30 秒殺入決賽！',
         quote:'中二跑出 1:05.02 只差 0.30 秒即入決賽，而且你 4.2km 越野跑出 16:27（3\'55"/km）耐力超強！今年目標強勢直闖決賽！',
         events:[{
-          name:'男丙 400m', type:'distance', pb:65.02, est:null, pbSrc:'16/1/2026 PB｜XC 4.2km 16:27.86 (3\'55"/km)',
-          b25:{gold:58.78,silver:59.20,bronze:59.83,top8:64.92,std:72.00,n:39}, b24:{gold:59.94,bronze:60.48},
+          name:'男丙 400m', shortName:'400m', grade:'Boys C', gradeZh:'男丙', cat:'track', type:'distance', distM:400,
+          pb:65.02, est:null, pbSrc:'16/1/2026 PB｜XC 4.2km 16:27.86 (3\'55"/km)',
+          b25:{gold:58.78,silver:59.20,bronze:59.83,top8:64.92,qual:64.72,qualLbl:'複賽前8',std:72.00,n:39},
+          b24:{gold:59.94,silver:60.46,bronze:60.48,top8:65.15,qual:65.06,qualLbl:'複賽前8',n:47},
+          safeMedal:'≤ 59.83s – 1:00.48（決賽 ≤ 1:04.72）',
           steps:[
             {k:'階段 1｜穩進複賽', v:'≤ 1:09.10', sub:'現 1:05.02 輕鬆達標晉複賽', style:''},
             {k:'階段 2｜核心入決賽', v:'≤ 1:04.50', sub:'只差 0.30 秒進決賽前八！', style:'step-core'},
@@ -487,8 +749,11 @@
         quote:'12 月底 4.6km 跑出 17:43（3\'51"/km）狀態火熱！5000m 大幅超越標準分並直衝前八，1500m 亦有力衝破 5 分鐘大關！',
         events:[
           {
-            name:'男甲 5000m（直接決賽・重點衝前八！）', type:'distance', pb:null, est:1158.0, pbDisplay:'4.6km 17:43 (3\'51"/km)', pbSrc:'27/12/2026 4.6km 17:43｜XC 5.5km 25:51',
-            b25:{gold:1022.94,silver:1091.11,bronze:1095.23,top8:1127.54,std:1305.00,n:21}, b24:{gold:1081.97,bronze:1138.37},
+            name:'男甲 5000m（直接決賽・重點衝前八！）', shortName:'5000m', grade:'Boys A', gradeZh:'男甲', cat:'track', type:'distance', distM:5000,
+            pb:null, est:1158.0, pbDisplay:'4.6km 17:43 (3\'51"/km)', pbSrc:'27/12/2026 4.6km 17:43｜XC 5.5km 25:51',
+            b25:{gold:1022.94,silver:1091.11,bronze:1095.23,top8:1127.54,qual:null,std:1305.00,n:21},
+            b24:{gold:1081.97,silver:1118.68,bronze:1138.37,top8:1194.18,qual:null,n:24},
+            safeMedal:'≤ 18:15 – 18:58（前八 ≤ 18:47）',
             steps:[
               {k:'階段 1｜穩奪標準分', v:'≤ 21:45', sub:'配速 4\'21"/km（現大幅領先逾 2 分鐘！）', style:''},
               {k:'階段 2｜核心衝前八', v:'≤ 19:00 – 19:20', sub:'配速 3\'48"–3\'52"/km（24-25 第 4 名！）', style:'step-core'},
@@ -497,8 +762,11 @@
             tips:'僅 21–24 人直接決賽！與隊友成鎮揚首 3km 互相領跑穩守 1:32/圈，末 2km 逐個超車衝擊前八！'
           },
           {
-            name:'男甲 1500m', type:'distance', pb:311.01, est:null, pbSrc:'16/1/2026 PB 5:11.01',
-            b25:{gold:258.02,silver:267.94,bronze:277.15,top8:286.13,std:330.00,n:36}, b24:{gold:281.91,bronze:286.26},
+            name:'男甲 1500m', shortName:'1500m', grade:'Boys A', gradeZh:'男甲', cat:'track', type:'distance', distM:1500,
+            pb:311.01, est:null, pbSrc:'16/1/2026 PB 5:11.01',
+            b25:{gold:258.02,silver:267.94,bronze:277.15,top8:286.13,qual:293.24,qualLbl:'初賽前12',std:330.00,n:36},
+            b24:{gold:281.91,silver:285.17,bronze:286.26,top8:298.48,qual:303.83,qualLbl:'初賽前12',n:45},
+            safeMedal:'≤ 4:37 – 4:46（晉決賽 ≤ 4:53）',
             steps:[
               {k:'階段 1｜穩取標準分', v:'≤ 5:30.00', sub:'現 5:11 輕鬆達標', style:''},
               {k:'階段 2｜核心破 5 分', v:'≤ 4:58.00', sub:'每圈 1:19.5｜衝擊前 12 決賽線', style:'step-core'},
@@ -518,8 +786,11 @@
         tierGroup:'other', topStyle:'', badgeStyle:'b-primary', badgeTxt:'🎯 越野女將衝前八（XC 21:29）',
         quote:'女甲 1500m 只有 15–19 人直接決賽！結合你 4.2km 越野 21:29 的耐力及 400m 速度，穩奪標準分並全力衝擊 6:44 前八線！',
         events:[{
-          name:'女甲 1500m（直接決賽）', type:'distance', pb:null, est:405.0, pbDisplay:'XC 4.2km 21:29 (5\'07"/km)', pbSrc:'17/11/2026 4.2km 21:29｜400m 1:20.67',
-          b25:{gold:360.85,silver:360.93,bronze:382.33,top8:404.52,std:428.00,n:15}, b24:{gold:364.02,bronze:370.25},
+          name:'女甲 1500m（直接決賽）', shortName:'1500m', grade:'Girls A', gradeZh:'女甲', cat:'track', type:'distance', distM:1500,
+          pb:null, est:405.0, pbDisplay:'XC 4.2km 21:29 (5\'07"/km)', pbSrc:'17/11/2026 4.2km 21:29｜400m 1:20.67',
+          b25:{gold:360.85,silver:360.93,bronze:382.33,top8:404.52,qual:null,std:428.00,n:15},
+          b24:{gold:364.02,silver:365.09,bronze:370.25,top8:396.88,qual:null,n:19},
+          safeMedal:'≤ 6:10 – 6:22（前八 ≤ 6:44）',
           steps:[
             {k:'階段 1｜穩奪標準分', v:'≤ 7:08.00', sub:'每圈 1:54（越野實力穩達標！）', style:''},
             {k:'階段 2｜核心搶前八', v:'≤ 6:44.00', sub:'每圈 1:47.7｜搶進前八為校得分', style:'step-core'},
@@ -533,28 +804,134 @@
         id:'wong_tw', no:5, name:'黃梓煒', cls:'4K', num:'27', grade:'Boys A', gradeZh:'男甲',
         tierGroup:'other', topStyle:'', badgeStyle:'b-muted', badgeTxt:'📈 男甲達標衝前八（1.5kg）',
         quote:'已確認參戰男甲（Boys A）鐵餅（1/26 08:30）！校內 22.77m 發力基礎良好，提早熟習 1.5kg 鐵餅後穩守標準分並向 25 米前八線進發！',
-        alert:'器材重點提醒：男乙鐵餅為 1.0kg，升男甲後須改擲 1.5kg，請務必於賽前以 1.5kg 正式實測適應！',
         events:[{
-          name:'男甲鐵餅（1.5kg｜由 1.0kg 升組）', type:'field', pb:22.77, est:null, pbSrc:'25-26 校內男乙第1名 (1.0kg)',
-          b25:{gold:33.50,silver:30.75,bronze:30.31,top8:24.80,std:18.50,n:35}, b24:{gold:36.01,bronze:29.95},
+          name:'男甲鐵餅（1.5kg｜由 1.0kg 升組）', shortName:'鐵餅', grade:'Boys A', gradeZh:'男甲', cat:'field', type:'field',
+          pb:22.77, est:null, pbSrc:'25-26 校內男乙第1名 (1.0kg)',
+          b25:{gold:33.50,silver:30.75,bronze:30.31,top8:24.80,qual:null,std:18.50,n:35},
+          b24:{gold:36.01,silver:30.99,bronze:29.95,top8:25.53,qual:null,n:46},
+          safeMedal:'≥ 30.00m – 30.31m（前八 ≥ 24.80m）',
           steps:[
             {k:'階段 1｜穩取標準分', v:'≥ 18.50m', sub:'1.5kg 首要目標為校取分', style:''},
             {k:'階段 2｜核心衝前八', v:'≥ 24.80m', sub:'25-26 第 8 名加投線', style:'step-core'},
             {k:'階段 3｜挑戰 30 米', v:'≥ 30.31m', sub:'25-26 銅牌線', style:''}
           ],
-          tips:'1.5kg 鐵餅慣性較大，強化核心扭轉與最後左腳支撐煞停；先以穩健節奏保住 18.5m+ 標準分再全力放開擲。'
+          tips:'升男甲須改擲 1.5kg 鐵餅（較男乙 1.0kg 重），賽前請以 1.5kg 實戰練習；強化核心扭轉與最後左腳支撐煞停。'
         }],
         sched:[{date:'1/26 (二)', time:'08:30', event:'男甲鐵餅', round:'決賽', leave:'上午請假，13:40 回校'}]
       }
     ];
 
+    const SCHEDULE_DAYS = [
+      {
+        dayTitle: 'Day 1｜2027年1月18日 (星期一)', subtitle: '校內陸運會前一日 / Day E',
+        items: [
+          { time:'08:30', student:'鍾瑋雯 (5P)', ids:['chung_wm'], event:'Girls A 鉛球', round:'決賽', tag:'b-warning', tagTxt:'🏅 獎牌戰', note:'4kg 實戰｜拎牌 ≥7.40m' },
+          { time:'08:30', student:'朱慧欣 (5T)', ids:['zhu_wy'], event:'Girls A 鉛球', round:'決賽', tag:'b-warning', tagTxt:'🔥 衝牌決賽', note:'現 7.30m (4kg)｜僅差銅牌 10cm' },
+          { time:'09:30', student:'李卓謙 (2T)', ids:['li_ch'], event:'Boys C 400m', round:'初賽', tag:'b-muted', tagTxt:'常規', note:'晉複賽線 ~1:09.10（XC強底）' },
+          { time:'12:15', student:'周迦南・楊梓靖', ids:['chau_kn','yeung_tj'], event:'男乙 / 女甲 100m', round:'初賽', tag:'b-muted', tagTxt:'常規', note:'兩位均具決賽實力' },
+          { time:'13:45', student:'林誠躍 (4T)', ids:['lam_sy'], event:'Boys B 鉛球', round:'決賽', tag:'b-warning', tagTxt:'🔥 衝牌決賽', note:'現 10.78m｜推過 11.00m 穩三甲' },
+          { time:'14:30', student:'袁穎蕎 (5T)', ids:['yuen_wk'], event:'Girls A 200m', round:'初賽', tag:'b-muted', tagTxt:'常規', note:'晉級線 ≤32.11s（現 31.99s）' },
+          { time:'15:00', student:'梁鎧駿 (2W)', ids:['leung_hc'], event:'Boys C 1500m', round:'初賽', tag:'b-warning', tagTxt:'🔥 黑馬首戰', note:'XC 3\'35"/km｜輕鬆衝決賽 (≤5:45)' },
+          { time:'15:00', student:'成鎮揚・張學能', ids:['shing_cy','cheung_hn'], event:'Boys A 1500m', round:'初賽', tag:'b-primary', tagTxt:'🎯 衝決賽', note:'成 PB 4:59 逼近決賽 4:53｜張衝破 5 分' }
+        ]
+      },
+      {
+        dayTitle: 'Day 2｜2027年1月21日 (星期四)', subtitle: '學校假期（緊接 1/19–20 校內陸運會）',
+        items: [
+          { time:'08:30', student:'周迦南 (4P)', ids:['chau_kn'], event:'Boys B 跳遠', round:'決賽', tag:'b-success', tagTxt:'🥇 奪金焦點', note:'現 6.50m｜兩屆冠軍級實力' },
+          { time:'08:30', student:'溫雪晴 (3K)', ids:['wan_sc'], event:'Girls B 跳高', round:'決賽', tag:'b-warning', tagTxt:'🔥 衝前八/牌', note:'前八 1.23m（差 2cm）/ 銅 1.29m' },
+          { time:'08:30', student:'洪靜盈 (5W)', ids:['hung_cy'], event:'Girls A 鐵餅', round:'決賽', tag:'b-muted', tagTxt:'常規', note:'現 15.55m 爭前八得分（1kg）' },
+          { time:'08:45', student:'李卓謙 (2T)', ids:['li_ch'], event:'Boys C 400m', round:'複賽', tag:'b-warning', tagTxt:'🔥 衝決賽', note:'決賽線 ≤1:04.72（僅差 0.30s）' },
+          { time:'09:25', student:'周迦南・楊梓靖', ids:['chau_kn','yeung_tj'], event:'男乙 / 女甲 100m', round:'複賽', tag:'b-primary', tagTxt:'🎯 衝決賽', note:'周緊接跳遠留意檢錄｜兩位穩爭決賽' },
+          { time:'09:45', student:'黎鎧滺・王欣恩', ids:['lai_hy','wong_hy'], event:'女乙 / 女甲 800m', round:'初賽', tag:'b-muted', tagTxt:'常規', note:'兩位均有望晉級前 12 決賽' },
+          { time:'13:00', student:'陳錦燁 (5W)', ids:['chan_ky'], event:'Boys A 鉛球', round:'決賽', tag:'b-success', tagTxt:'🥇 奪金焦點', note:'現 12.06m｜兩屆穩奪金牌' },
+          { time:'13:15', student:'袁穎蕎 (5T)', ids:['yuen_wk'], event:'Girls A 200m', round:'複賽', tag:'b-muted', tagTxt:'常規', note:'如初賽晉級即戰複賽' },
+          { time:'13:30', student:'梁鎧駿 (2W)', ids:['leung_hc'], event:'Boys C 1500m', round:'決賽', tag:'b-warning', tagTxt:'🔥 衝牌爭金', note:'XC 推算 5:00–5:15｜銅 5:18 / 金 5:16' },
+          { time:'13:30', student:'成鎮揚・張學能', ids:['shing_cy','cheung_hn'], event:'Boys A 1500m', round:'決賽', tag:'b-primary', tagTxt:'🎯 決賽戰', note:'如初賽晉級即衝前八 (≤4:46)' }
+        ]
+      },
+      {
+        dayTitle: 'Day 3｜2027年1月26日 (星期二)', subtitle: 'Day B（決賽日・全場焦點）',
+        items: [
+          { time:'08:30', student:'孫培毅 (4K)', ids:['sun_py'], event:'Boys B 跳高', round:'決賽', tag:'b-warning', tagTxt:'🔥 衝牌決賽', note:'現 1.50m｜跳過 1.60m 即奪牌' },
+          { time:'08:30', student:'陳伂瀅・溫雪晴', ids:['chan_py','wan_sc'], event:'Girls B 跳遠', round:'決賽', tag:'b-warning', tagTxt:'🔥 衝牌/前八', note:'陳 4.00m 差銅 12cm｜溫 3.60m 差前八 17cm' },
+          { time:'08:30', student:'黃梓煒 (4K)', ids:['wong_tw'], event:'Boys A 鐵餅', round:'決賽', tag:'b-muted', tagTxt:'1.5kg', note:'標準分 18.50m｜前八 24.80m' },
+          { time:'09:45', student:'李卓謙 (2T)', ids:['li_ch'], event:'Boys C 400m', round:'決賽', tag:'b-muted', tagTxt:'常規', note:'如晉級爭前八；奪牌 ≤59.83s' },
+          { time:'10:15', student:'周迦南・楊梓靖', ids:['chau_kn','yeung_tj'], event:'男乙 / 女甲 100m', round:'決賽', tag:'b-primary', tagTxt:'🎯 雙決賽', note:'兩位齊爭前八高分' },
+          { time:'10:30', student:'成鎮揚・張學能', ids:['shing_cy','cheung_hn'], event:'Boys A 5000m', round:'決賽', tag:'b-primary', tagTxt:'🎯 衝前八', note:'4.6km 17:27 / 17:43｜前八 ≤18:47–19:54' },
+          { time:'11:00', student:'黎鎧滺・王欣恩', ids:['lai_hy','wong_hy'], event:'女乙 / 女甲 800m', round:'決賽', tag:'b-muted', tagTxt:'常規', note:'奪牌 ≤2:56；黎須預留體能跑 1500m' },
+          { time:'11:45', student:'袁穎蕎 (5T)', ids:['yuen_wk'], event:'Girls A 200m', round:'決賽', tag:'b-muted', tagTxt:'常規', note:'如晉級爭前八高分' },
+          { time:'13:30', student:'黎鎧滺 (4K)', ids:['lai_hy'], event:'Girls B 1500m', round:'決賽', tag:'b-warning', tagTxt:'🔥 衝牌決賽', note:'現 6:18.63｜僅差銅牌 0.62 秒' },
+          { time:'13:30', student:'楊安茹 (5P)', ids:['yeung_ar'], event:'Girls A 1500m', round:'決賽', tag:'b-primary', tagTxt:'🎯 衝前八', note:'XC 21:29｜前八 ≤6:44｜奪牌 ≤6:22' }
+        ]
+      }
+    ];
+
+    // Flatten 24 student-event entries for Table & Simulator
+    const ENTRIES = [];
+    STUDENTS.forEach(s => {
+      s.events.forEach((ev, idx) => {
+        ENTRIES.push({
+          eid: `${s.id}_${idx}`,
+          sid: s.id,
+          student: s.name,
+          cls: `${s.cls} ${s.num}`,
+          grade: ev.grade,
+          gradeZh: ev.gradeZh,
+          event: ev.shortName,
+          fullName: ev.name,
+          cat: ev.cat,
+          type: ev.type,
+          distM: ev.distM || null,
+          pb: ev.pb,
+          est: ev.est,
+          pbDisplay: ev.pbDisplay || null,
+          b25: ev.b25,
+          b24: ev.b24,
+          safeMedal: ev.safeMedal
+        });
+      });
+    });
+
+    let currentTab = 'cards';
+    let currentSchedFilter = 'all';
     let currentStudentId = 'all';
+    let currentMatrixFilter = 'all';
+    let currentSimId = ENTRIES[3].eid; // Default to 梁鎧駿 1500m
+
     function fmtMark(v, t) {
       if (v === null || v === undefined || isNaN(v)) return '尚無場地紀錄';
       if (t === 'field') return v.toFixed(2) + 'm';
       if (t === 'sprint' || v < 60) return v.toFixed(2) + 's';
       const m = Math.floor(v / 60), s = v - m * 60;
       return `${m}:${s < 10 ? '0' : ''}${s.toFixed(2)}`;
+    }
+    function fmtPaceShort(sec) {
+      const m = Math.floor(sec / 60), s = Math.round(sec - m * 60);
+      if (s === 60) return `${m+1}:00`;
+      return `${m}:${s < 10 ? '0' : ''}${s}`;
+    }
+    function displayPB(ev) {
+      if (ev.pb !== null) return fmtMark(ev.pb, ev.type);
+      return ev.pbDisplay || '待實測';
+    }
+    function fmtDiff(pb, target, t) {
+      if (pb === null) return { text: '見越野推算', achieved: false };
+      if (t === 'field') {
+        const d = pb - target;
+        return d >= 0 ? { text: `超越 +${d.toFixed(2)}m`, achieved: true } : { text: `差 ${Math.abs(d).toFixed(2)}m`, achieved: false };
+      }
+      const d = target - pb;
+      return d >= 0 ? { text: `快 ${d.toFixed(2)}s`, achieved: true } : { text: `慢 ${Math.abs(d).toFixed(2)}s`, achieved: false };
+    }
+    function parseManualTime(str, type) {
+      const s = str.trim().replace(/[ms秒]/gi, '');
+      if (type === 'distance' && s.includes(':')) {
+        const p = s.split(':');
+        if (p.length !== 2) return NaN;
+        return parseFloat(p[0]) * 60 + parseFloat(p[1]);
+      }
+      return parseFloat(s);
     }
     function computeRuler(ev) {
       const b = ev.b25, mark = ev.pb !== null ? ev.pb : ev.est;
@@ -571,52 +948,110 @@
       const pct = v => Math.max(3, Math.min(97, ((lV - v) / (lV - rV)) * 100));
       return { std: pct(b.std), top8: pct(b.top8), bronze: pct(b.bronze), gold: pct(b.gold), pb: ev.pb !== null ? pct(ev.pb) : null, est: (ev.pb === null && ev.est) ? pct(ev.est) : null };
     }
+
+    // ==================== NAVIGATION ====================
+    function switchTab(id) {
+      currentTab = id;
+      ['schedule','cards','standards'].forEach(t => {
+        document.getElementById('panel-' + t).classList.toggle('hidden', t !== id);
+        document.querySelector(`[data-tab="${t}"]`).classList.toggle('active', t === id);
+      });
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function jumpToStudent(sid) {
+      switchTab('cards');
+      selectStudent(sid);
+    }
+
+    // ==================== PAGE 1: SCHEDULE ====================
+    function setSchedFilter(f) {
+      currentSchedFilter = f;
+      document.querySelectorAll('[data-sfilt]').forEach(b => b.classList.toggle('btn-active', b.getAttribute('data-sfilt') === f));
+      renderSchedule();
+    }
+
+    function renderSchedule() {
+      document.getElementById('scheduleContainer').innerHTML = SCHEDULE_DAYS.map(d => {
+        const items = d.items.filter(it => {
+          if (currentSchedFilter === 'medal') return it.tag === 'b-success' || it.tag === 'b-warning';
+          if (currentSchedFilter === 'final') return it.round === '決賽';
+          return true;
+        });
+        return `
+          <div class="sched-col">
+            <div style="border-bottom:1px solid var(--border); padding-bottom:8px;">
+              <h3>${d.dayTitle}</h3>
+              <div class="text-xs muted">${d.subtitle}</div>
+            </div>
+            ${items.length ? items.map(it => `
+              <div class="sched-item text-xs">
+                <div class="flex justify-between items-center gap-1">
+                  <span class="mono bold" style="color:var(--primary); font-size:13px;">${it.time}</span>
+                  <span class="badge ${it.tag}">${it.tagTxt}</span>
+                </div>
+                <div class="semibold" style="font-size:13px;">${it.student}｜${it.event}（${it.round}）</div>
+                <div class="muted">${it.note}</div>
+                <div class="flex flex-wrap gap-1" style="margin-top:4px;">
+                  ${it.ids.map(sid => {
+                    const st = STUDENTS.find(x => x.id === sid);
+                    return `<button type="button" class="jump-chip" onclick="jumpToStudent('${sid}')">🪪 ${st.name} 目標卡 →</button>`;
+                  }).join('')}
+                </div>
+              </div>
+            `).join('') : `<div class="muted text-xs" style="padding:12px 0; text-align:center;">當日無符合篩選之項目</div>`}
+          </div>
+        `;
+      }).join('');
+    }
+
+    // ==================== PAGE 2: STUDENT TARGET CARDS ====================
     function initSelect() {
       const sel = document.getElementById('studentSelect');
       sel.innerHTML = `<option value="all">顯示全部 19 位同學（總覽／批量列印）</option>` +
-        STUDENTS.map(s => `<option value="${s.id}">#${s.no} ${s.name} (${s.cls} ${s.num}) — ${s.gradeZh} ${s.events.map(e => e.name.split('（')[0].replace(s.gradeZh,'')).join(' / ')}</option>`).join('');
-      const params = new URLSearchParams(window.location.search);
-      const reqId = params.get('s') || (window.location.hash ? window.location.hash.slice(1) : '');
-      if (reqId && STUDENTS.some(s => s.id === reqId)) { currentStudentId = reqId; sel.value = reqId; }
-      updateSingleControls();
+        STUDENTS.map(s => `<option value="${s.id}">#${s.no} ${s.name} (${s.cls} ${s.num}) — ${s.gradeZh} ${s.events.map(e => e.shortName).join(' / ')}</option>`).join('');
     }
+
     function selectStudent(id) {
       currentStudentId = id;
       document.getElementById('studentSelect').value = id;
+      const single = id !== 'all';
+      document.getElementById('btnShowAll').classList.toggle('hidden', !single);
+      document.getElementById('btnCopySingle').classList.toggle('hidden', !single);
+      document.getElementById('tierFilter').classList.toggle('hidden', single);
+      document.getElementById('sortSelect').classList.toggle('hidden', single);
+      document.getElementById('searchBox').classList.toggle('hidden', single);
       try {
         const url = new URL(window.location.href);
         if (id === 'all') { url.searchParams.delete('s'); url.hash = ''; } else { url.searchParams.set('s', id); }
         window.history.replaceState({}, '', url);
       } catch (e) {}
-      updateSingleControls(); render();
+      renderCards();
     }
-    function updateSingleControls() {
-      const single = currentStudentId !== 'all';
-      document.getElementById('btnShowAll').style.display = single ? 'inline-flex' : 'none';
-      document.getElementById('btnCopySingle').style.display = single ? 'inline-flex' : 'none';
-      document.getElementById('tierFilter').style.display = single ? 'none' : '';
-      document.getElementById('sortSelect').style.display = single ? 'none' : '';
-      document.getElementById('searchBox').style.display = single ? 'none' : '';
-    }
+
     function setPrintMode(mode) {
       document.body.classList.toggle('print-one-per-page', mode === 'one');
       document.body.classList.toggle('print-compact', mode === 'compact');
       document.getElementById('btnPrint1').classList.toggle('btn-active', mode === 'one');
       document.getElementById('btnPrint2').classList.toggle('btn-active', mode === 'compact');
     }
+
     function showToast(msg) {
       const t = document.getElementById('toast');
       t.textContent = msg; t.classList.add('show');
       setTimeout(() => t.classList.remove('show'), 2200);
     }
+
     function copyStudentLink(id) {
       const target = window.location.href.split('?')[0].split('#')[0] + '?s=' + id;
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(target).then(() => showToast('已複製學生專屬連結！')).catch(() => showToast(target));
       } else { showToast(target); }
     }
+
     function printSingleCard(id) { selectStudent(id); setTimeout(() => window.print(), 120); }
-    function render() {
+
+    function renderCards() {
       let list = [...STUDENTS];
       if (currentStudentId !== 'all') { list = list.filter(s => s.id === currentStudentId); }
       else {
@@ -627,9 +1062,9 @@
         if (sortBy === 'no') list.sort((a, b) => a.no - b.no);
         else if (sortBy === 'class') list.sort((a, b) => `${a.cls}-${a.num.padStart(2,'0')}`.localeCompare(`${b.cls}-${b.num.padStart(2,'0')}`));
       }
-      document.getElementById('countLbl').textContent = `顯示 ${list.length} / 19 張目標卡`;
+      document.getElementById('countLbl').textContent = `顯示 ${list.length} / 19 張`;
       const root = document.getElementById('cardsRoot');
-      if (!list.length) { root.innerHTML = `<div class="toolbar" style="text-align:center; padding:36px;"><span class="muted">找不到符合條件的同學</span></div>`; return; }
+      if (!list.length) { root.innerHTML = `<div class="card muted" style="text-align:center; padding:32px;">找不到符合條件的同學</div>`; return; }
       root.innerHTML = list.map(s => `
         <article class="target-card">
           <div class="card-top ${s.topStyle}">
@@ -642,21 +1077,20 @@
                 <span class="badge ${s.badgeStyle}">${s.badgeTxt}</span>
               </div>
             </div>
-            <div class="grp no-print">
+            <div class="flex flex-wrap gap-1 no-print">
               ${currentStudentId === 'all' ? `<button type="button" class="btn" onclick="selectStudent('${s.id}')">🔍 單獨檢視</button>` : ''}
               <button type="button" class="btn" onclick="copyStudentLink('${s.id}')">🔗 專屬連結</button>
               <button type="button" class="btn btn-primary" onclick="printSingleCard('${s.id}')">🖨️ 列印此卡</button>
             </div>
           </div>
           <div class="card-body">
-            ${s.alert ? `<div class="alert-strip">⚠️ ${s.alert}</div>` : ''}
             ${s.events.map(ev => {
               const pos = computeRuler(ev);
               const pbTxt = ev.pb !== null ? fmtMark(ev.pb, ev.type) : (ev.pbDisplay || '待實測');
               return `
                 <div class="event-box">
-                  <div class="event-head">
-                    <div class="event-name">🏅 ${ev.name}</div>
+                  <div class="flex flex-wrap justify-between items-center gap-2">
+                    <div class="text-base bold">🏅 ${ev.name}</div>
                     <div class="text-xs muted">個人紀錄：<strong class="mono" style="color:var(--fg); font-size:13px;">${pbTxt}</strong>（${ev.pbSrc}）</div>
                   </div>
                   <div class="ladder">
@@ -669,7 +1103,7 @@
                       <div class="tick" style="left:${pos.top8}%; top:7px; height:14px; background:var(--top8);"></div>
                       <div class="tick" style="left:${pos.bronze}%; top:5px; height:18px; background:var(--warning);"></div>
                       <div class="tick" style="left:${pos.gold}%; top:5px; height:18px; background:var(--success);"></div>
-                      ${pos.pb !== null ? `<div class="pin" style="left:${pos.pb}%;" title="正式紀錄 ${fmtMark(ev.pb, ev.type)}"></div>` : ''}
+                      ${pos.pb !== null ? `<div class="pin" style="left:${pos.pb}%;" title="正式成績 ${fmtMark(ev.pb, ev.type)}"></div>` : ''}
                       ${pos.est !== null ? `<div class="pin-est" style="left:${pos.est}%;" title="越野換算推算 ~${fmtMark(ev.est, ev.type)}"></div>` : ''}
                     </div>
                     <div class="ruler-lbls mono">
@@ -687,7 +1121,7 @@
               `;
             }).join('')}
             <div>
-              <div class="text-xs bold muted" style="margin-bottom:6px;">📅 個人比賽時間表（地點：灣仔運動場｜請提前 45–60 分鐘到場熱身及檢錄）</div>
+              <div class="text-xs bold muted" style="margin-bottom:6px;">📅 個人比賽時間表（灣仔運動場｜請提前 45–60 分鐘到場熱身及檢錄）</div>
               <table class="sched-table">
                 <thead><tr><th>日期</th><th>時間</th><th>項目及輪次</th><th>學校請假／行程備註</th></tr></thead>
                 <tbody>${s.sched.map(r => `<tr><td class="mono bold" style="white-space:nowrap;">${r.date}</td><td class="mono" style="white-space:nowrap;">${r.time}</td><td class="semibold">${r.event}（${r.round}）</td><td class="muted">${r.leave}</td></tr>`).join('')}</tbody>
@@ -696,13 +1130,176 @@
             <div class="track-grid">
               <div><div class="bold muted">賽前校內測試成績</div><div class="blank-line"></div></div>
               <div><div class="bold muted">學界實戰成績／名次</div><div class="blank-line"></div></div>
-              <div><div class="bold muted">💬 教練寄語</div><div class="coach-note" style="margin-top:3px;">${s.quote}</div></div>
+              <div><div class="bold muted">💬 教練寄語</div><div style="margin-top:3px;">${s.quote}</div></div>
             </div>
           </div>
         </article>
       `).join('');
     }
-    initSelect(); render();
+
+    // ==================== PAGE 3: STANDARDS & SPEED TABLE + SIMULATOR ====================
+    function setMatrixFilter(f) {
+      currentMatrixFilter = f;
+      document.querySelectorAll('[data-mat]').forEach(b => b.classList.toggle('btn-active', b.getAttribute('data-mat') === f));
+      renderMatrix();
+    }
+
+    function paceNoteForEvent(ev) {
+      if (ev.cat !== 'track' || !ev.distM) return ev.safeMedal;
+      if (ev.distM >= 800) {
+        const lap400 = ev.b25.bronze / (ev.distM / 400);
+        const perKm = ev.b25.bronze / (ev.distM / 1000);
+        return `<div>${ev.safeMedal}</div><div class="muted mono">銅牌均速：每圈 400m <strong>${fmtPaceShort(lap400)}</strong>｜<strong>${fmtPaceShort(perKm)}/km</strong></div>`;
+      }
+      if (ev.distM === 400) {
+        return `<div>${ev.safeMedal}</div><div class="muted mono">銅牌半程：每 200m <strong>${(ev.b25.bronze/2).toFixed(2)}s</strong></div>`;
+      }
+      return ev.safeMedal;
+    }
+
+    function renderMatrix() {
+      const map = new Map();
+      ENTRIES.forEach(en => {
+        const k = `${en.grade}|${en.event}`;
+        if (!map.has(k)) map.set(k, { ...en, athletes: [en] });
+        else map.get(k).athletes.push(en);
+      });
+      const list = Array.from(map.values()).filter(e => currentMatrixFilter === 'all' || e.cat === currentMatrixFilter);
+      document.getElementById('matrixBody').innerHTML = list.map(ev => {
+        const op = ev.type === 'field' ? '≥' : '≤';
+        return `
+          <tr>
+            <td><div class="bold">${ev.gradeZh} ${ev.event}</div><div class="muted">${ev.grade} (${ev.b25.n}人)</div></td>
+            <td>${ev.athletes.map(a => `<div><button type="button" class="link-btn" onclick="jumpToStudent('${a.sid}')"><strong>${a.student}</strong> <span class="mono muted">(${displayPB(a)})</span></button></div>`).join('')}</td>
+            <td class="text-right mono muted">${fmtMark(ev.b25.std, ev.type)}</td>
+            <td class="text-right mono"><div>${fmtMark(ev.b25.top8, ev.type)}</div>${ev.b25.qual ? `<div class="muted">${ev.b25.qualLbl} ${fmtMark(ev.b25.qual, ev.type)}</div>` : ''}</td>
+            <td class="text-right mono col-bronze"><div class="bold text-sm" style="color:var(--warning);">${op} ${fmtMark(ev.b25.bronze, ev.type)}</div><div class="muted">24-25: ${fmtMark(ev.b24.bronze, ev.type)}</div></td>
+            <td class="text-right mono">${fmtMark(ev.b25.silver, ev.type)}</td>
+            <td class="text-right mono"><div class="semibold" style="color:var(--success);">${fmtMark(ev.b25.gold, ev.type)}</div><div class="muted">24-25: ${fmtMark(ev.b24.gold, ev.type)}</div></td>
+            <td>${paceNoteForEvent(ev)}</td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    function initSimulator() {
+      const sel = document.getElementById('simSelect');
+      sel.innerHTML = ENTRIES.map(en => `<option value="${en.eid}">${en.student} (${en.cls}) — ${en.gradeZh} ${en.event}｜${displayPB(en)}</option>`).join('');
+      sel.value = currentSimId;
+      setupSimForItem(currentSimId);
+    }
+    function setupSimForItem(eid) {
+      currentSimId = eid;
+      const it = ENTRIES.find(d => d.eid === eid);
+      const vals = [it.b25.std, it.b25.gold, it.b24.gold, it.b25.bronze, it.b24.bronze];
+      if (it.pb !== null) vals.push(it.pb);
+      if (it.est !== null) vals.push(it.est);
+      const rng = document.getElementById('simRange');
+      let minV, maxV, step;
+      if (it.type === 'field') {
+        minV = Math.max(0.5, Math.min(...vals) * 0.90);
+        maxV = Math.max(...vals) * 1.10;
+        step = it.event === '跳高' ? 0.01 : 0.05;
+      } else {
+        minV = Math.min(...vals) * 0.92;
+        maxV = Math.max(...vals) * 1.08;
+        step = it.distM >= 1500 ? 0.5 : (it.distM >= 400 ? 0.1 : 0.02);
+      }
+      rng.min = minV.toFixed(2); rng.max = maxV.toFixed(2); rng.step = step;
+      const startVal = it.pb !== null ? it.pb : (it.est !== null ? it.est : it.b25.bronze);
+      rng.value = startVal;
+      document.getElementById('simMinLbl').textContent = fmtMark(minV, it.type) + (it.type === 'field' ? ' (較低)' : ' (較快)');
+      document.getElementById('simMaxLbl').textContent = fmtMark(maxV, it.type) + (it.type === 'field' ? ' (較高)' : ' (較慢)');
+      document.getElementById('simFormatHint').textContent = fmtMark(it.b25.bronze, it.type).replace(/[ms]/g, '');
+
+      const presets = [];
+      if (it.pb !== null) presets.push({ l:`PB (${fmtMark(it.pb, it.type)})`, v:it.pb });
+      else if (it.est !== null) presets.push({ l:`越野推算 (~${fmtMark(it.est, it.type)})`, v:it.est });
+      presets.push({ l:'標準分', v:it.b25.std }, { l:'前八', v:it.b25.top8 }, { l:'🥉 銅牌', v:it.b25.bronze }, { l:'🥈 銀牌', v:it.b25.silver }, { l:'🥇 金牌', v:it.b25.gold });
+      document.getElementById('simPresets').innerHTML = presets.map(p => `<button type="button" class="btn" onclick="setSimVal(${p.v})">${p.l}</button>`).join('');
+      updateSimOutput(startVal);
+    }
+    function setSimVal(v) { document.getElementById('simRange').value = v; updateSimOutput(v); }
+    function applyManualSim() {
+      const it = ENTRIES.find(d => d.eid === currentSimId);
+      const v = parseManualTime(document.getElementById('simManual').value, it.type);
+      if (isNaN(v) || v <= 0) return;
+      const r = document.getElementById('simRange');
+      if (v < parseFloat(r.min)) r.min = v;
+      if (v > parseFloat(r.max)) r.max = v;
+      r.value = v; updateSimOutput(v);
+    }
+    function evalMark(v, b, t, std) {
+      const ok = (a, c) => t === 'field' ? a >= c : a <= c;
+      if (ok(v, b.gold)) return { cls:'b-success', txt:'🥇 預計奪得金牌！' };
+      if (ok(v, b.silver)) return { cls:'b-success', txt:'🥈 預計奪得銀牌！' };
+      if (ok(v, b.bronze)) return { cls:'b-warning', txt:'🥉 預計奪得銅牌！' };
+      if (ok(v, b.top8)) return { cls:'b-primary', txt:'🎯 前八得分（約第 4–8 名）' };
+      if (b.qual && ok(v, b.qual)) return { cls:'b-primary', txt:`🎫 晉級決賽（達${b.qualLbl}線）` };
+      if (std && ok(v, std)) return { cls:'b-muted', txt:'✅ 達標準分（取 1 分）' };
+      return { cls:'b-muted', txt:'📈 未達標準分' };
+    }
+    function updateSimOutput(v) {
+      const it = ENTRIES.find(d => d.eid === currentSimId);
+      const fm = fmtMark(v, it.type);
+      document.getElementById('simDisplayVal').textContent = fm;
+      document.getElementById('simManual').value = fm.replace(/[ms]/g, '');
+      const r25 = evalMark(v, it.b25, it.type, it.b25.std);
+      const r24 = evalMark(v, it.b24, it.type, it.b25.std);
+      const db = fmtDiff(v, it.b25.bronze, it.type), dg = fmtDiff(v, it.b25.gold, it.type);
+
+      let extra = '';
+      if (it.cat === 'track' && it.distM >= 800) {
+        const l4 = v / (it.distM / 400), pk = v / (it.distM / 1000);
+        extra = `<div class="sim-subgrid"><div class="sim-card"><span class="text-xs muted">平均每圈 400m 圈速</span><span class="text-base bold mono">${fmtMark(l4, 'distance')} / 400m</span></div><div class="sim-card"><span class="text-xs muted">平均每公里配速</span><span class="text-base bold mono">${fmtMark(pk, 'distance')} / km</span></div></div>`;
+      } else if (it.cat === 'track' && it.distM === 400) {
+        extra = `<div class="sim-card"><span class="text-xs muted">400m 平均每 200m 分段</span><span class="text-base bold mono">${(v/2).toFixed(2)}s / 200m</span></div>`;
+      }
+
+      document.getElementById('simResultBox').innerHTML = `
+        <div class="flex flex-wrap justify-between items-center gap-2" style="border-bottom:1px solid var(--border); padding-bottom:10px;">
+          <div><div class="text-xs muted">${it.student} (${it.cls})｜${it.gradeZh} ${it.event}</div><div class="text-lg bold">${r25.txt}</div></div>
+          <button type="button" class="btn" onclick="jumpToStudent('${it.sid}')">🪪 查看個人目標卡 →</button>
+        </div>
+        <div class="sim-subgrid text-xs">
+          <div class="sim-card">
+            <div class="bold">2025–26 D3A2（主基準）</div>
+            <div class="flex justify-between"><span class="muted">距 🥉 銅牌 (${fmtMark(it.b25.bronze, it.type)})</span><strong class="mono">${db.text}</strong></div>
+            <div class="flex justify-between"><span class="muted">距 🥇 金牌 (${fmtMark(it.b25.gold, it.type)})</span><strong class="mono">${dg.text}</strong></div>
+            <div class="flex justify-between"><span class="muted">前八 / 標準分</span><span class="mono">${fmtMark(it.b25.top8, it.type)} / ${fmtMark(it.b25.std, it.type)}</span></div>
+          </div>
+          <div class="sim-card">
+            <div class="bold">2024–25 D3A2（穩定度參考）</div>
+            <div class="semibold">${r24.txt}</div>
+            <div class="flex justify-between"><span class="muted">24-25 🥉 銅牌</span><span class="mono">${fmtMark(it.b24.bronze, it.type)}</span></div>
+            <div class="flex justify-between"><span class="muted">24-25 🥇 金牌</span><span class="mono">${fmtMark(it.b24.gold, it.type)}</span></div>
+          </div>
+        </div>
+        ${extra}
+      `;
+    }
+
+    // Boot
+    initSelect();
+    renderSchedule();
+    renderCards();
+    renderMatrix();
+    initSimulator();
+
+    // Support direct ?s=<student_id> links -> auto-open Page 2 (Student Target Cards)
+    (function checkUrlParams() {
+      const params = new URLSearchParams(window.location.search);
+      const reqId = params.get('s') || (window.location.hash ? window.location.hash.slice(1) : '');
+      const reqTab = params.get('tab');
+      if (reqId && STUDENTS.some(s => s.id === reqId)) {
+        switchTab('cards');
+        selectStudent(reqId);
+      } else if (reqTab && ['schedule','cards','standards'].includes(reqTab)) {
+        switchTab(reqTab);
+      } else {
+        switchTab('cards');
+      }
+    })();
   </script>
 </body>
 </html>
