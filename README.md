@@ -1,6 +1,7 @@
 # 2026–2027 學界田徑 D3A2 參賽分析及奪牌門檻｜港澳信義會慕德中學 (QMSS)
 
-🌐 **線上互動網頁**：https://ths-learning.github.io/qmss-athletics-d3a2-2627/
+🌐 **線上互動網頁（全校分析儀表板）**：https://ths-learning.github.io/qmss-athletics-d3a2-2627/  
+🪪 **學生個人目標卡（全校 19 人，支援單人連結及 A4 批量列印）**：https://ths-learning.github.io/qmss-athletics-d3a2-2627/cards.html
 
 ## 內容概覽
 - **賽事**：2026–2027 HKSSF 中學校際田徑比賽 Division Three (Area 2)（灣仔運動場｜2027年1月18日、1月21日、1月26日）
