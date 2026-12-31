@@ -6,242 +6,105 @@
   <title>2026–2027 學界田徑 D3A2 學生個人目標卡（19人）｜港澳信義會慕德中學</title>
   <style>
     :root {
-      --bg: #f3f6fa;
-      --card: #ffffff;
-      --surface: #f8fafc;
-      --border: #dde4ee;
-      --border-soft: #ecf0f6;
-      --fg: #0f172a;
-      --muted: #526071;
-      --primary: #1d4ed8;
-      --primary-fg: #ffffff;
-      --primary-tint: #eff6ff;
-      --primary-border: #bfdbfe;
-      --success: #15803d;
-      --success-tint: #f0fdf4;
-      --success-border: #bbf7d0;
-      --warning: #b45309;
-      --warning-tint: #fffbeb;
-      --warning-border: #fde68a;
-      --error: #b91c1c;
-      --error-tint: #fef2f2;
-      --error-border: #fecaca;
-      --rail: #e2e8f0;
-      --top8: #0284c7;
-      --shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+      --bg: #f3f6fa; --card: #ffffff; --surface: #f8fafc; --border: #dde4ee; --border-soft: #ecf0f6;
+      --fg: #0f172a; --muted: #526071; --primary: #1d4ed8; --primary-fg: #ffffff; --primary-tint: #eff6ff; --primary-border: #bfdbfe;
+      --success: #15803d; --success-tint: #f0fdf4; --success-border: #bbf7d0;
+      --warning: #b45309; --warning-tint: #fffbeb; --warning-border: #fde68a;
+      --error: #b91c1c; --error-tint: #fef2f2; --error-border: #fecaca;
+      --rail: #e2e8f0; --top8: #0284c7; --shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
     }
     html.dark {
-      --bg: #0b1120;
-      --card: #111827;
-      --surface: #0f172a;
-      --border: #243045;
-      --border-soft: #1c2638;
-      --fg: #f1f5f9;
-      --muted: #94a3b8;
-      --primary: #60a5fa;
-      --primary-fg: #0b1120;
-      --primary-tint: rgba(96, 165, 250, 0.13);
-      --primary-border: rgba(96, 165, 250, 0.35);
-      --success: #4ade80;
-      --success-tint: rgba(74, 222, 128, 0.12);
-      --success-border: rgba(74, 222, 128, 0.32);
-      --warning: #fbbf24;
-      --warning-tint: rgba(251, 191, 36, 0.13);
-      --warning-border: rgba(251, 191, 36, 0.35);
-      --error: #f87171;
-      --error-tint: rgba(248, 113, 113, 0.13);
-      --error-border: rgba(248, 113, 113, 0.35);
-      --rail: #263348;
-      --top8: #38bdf8;
-      --shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+      --bg: #0b1120; --card: #111827; --surface: #0f172a; --border: #243045; --border-soft: #1c2638;
+      --fg: #f1f5f9; --muted: #94a3b8; --primary: #60a5fa; --primary-fg: #0b1120; --primary-tint: rgba(96, 165, 250, 0.13); --primary-border: rgba(96, 165, 250, 0.35);
+      --success: #4ade80; --success-tint: rgba(74, 222, 128, 0.12); --success-border: rgba(74, 222, 128, 0.32);
+      --warning: #fbbf24; --warning-tint: rgba(251, 191, 36, 0.13); --warning-border: rgba(251, 191, 36, 0.35);
+      --error: #f87171; --error-tint: rgba(248, 113, 113, 0.13); --error-border: rgba(248, 113, 113, 0.35);
+      --rail: #263348; --top8: #38bdf8; --shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
     }
     * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang HK", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
-      background: var(--bg);
-      color: var(--fg);
-      font-size: 14px;
-      line-height: 1.5;
-      -webkit-font-smoothing: antialiased;
-    }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang HK", "Noto Sans TC", "Microsoft JhengHei", sans-serif; background: var(--bg); color: var(--fg); font-size: 14px; line-height: 1.5; -webkit-font-smoothing: antialiased; }
     .wrap { max-width: 1080px; margin: 0 auto; padding: 16px; display: flex; flex-direction: column; gap: 16px; }
-    .toolbar {
-      background: var(--card); border: 1px solid var(--border); border-radius: 14px;
-      padding: 16px; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 12px;
-    }
+    .toolbar { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 16px; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 12px; }
     .row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
     .grp { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
     .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-variant-numeric: tabular-nums; }
-    .muted { color: var(--muted); }
-    .text-xs { font-size: 12px; }
-    .text-sm { font-size: 13px; }
-    .bold { font-weight: 700; }
-    .semibold { font-weight: 600; }
+    .muted { color: var(--muted); } .text-xs { font-size: 12px; } .bold { font-weight: 700; } .semibold { font-weight: 600; }
     h1 { margin: 2px 0 0; font-size: 20px; line-height: 1.25; }
-
-    .btn {
-      cursor: pointer; border: 1px solid var(--border); background: var(--card); color: var(--fg);
-      border-radius: 8px; padding: 6px 12px; font-size: 12px; font-weight: 600; text-decoration: none;
-      display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; transition: all 0.14s ease;
-    }
+    .btn { cursor: pointer; border: 1px solid var(--border); background: var(--card); color: var(--fg); border-radius: 8px; padding: 6px 12px; font-size: 12px; font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; transition: all 0.14s ease; }
     .btn:hover { border-color: var(--primary); }
     .btn-primary, .btn-active { background: var(--primary); color: var(--primary-fg); border-color: var(--primary); }
-    select, input[type="search"] {
-      background: var(--surface); color: var(--fg); border: 1px solid var(--border);
-      border-radius: 8px; padding: 6px 10px; font-size: 12px; outline: none;
-    }
+    select, input[type="search"] { background: var(--surface); color: var(--fg); border: 1px solid var(--border); border-radius: 8px; padding: 6px 10px; font-size: 12px; outline: none; }
     select:focus, input[type="search"]:focus { border-color: var(--primary); }
-
-    .badge {
-      display: inline-flex; align-items: center; padding: 2px 9px; border-radius: 999px;
-      font-size: 12px; font-weight: 600; white-space: nowrap; border: 1px solid var(--border);
-    }
+    .badge { display: inline-flex; align-items: center; padding: 2px 9px; border-radius: 999px; font-size: 12px; font-weight: 600; white-space: nowrap; border: 1px solid var(--border); }
     .b-primary { background: var(--primary-tint); color: var(--primary); border-color: var(--primary-border); }
     .b-success { background: var(--success-tint); color: var(--success); border-color: var(--success-border); }
     .b-warning { background: var(--warning-tint); color: var(--warning); border-color: var(--warning-border); }
     .b-error { background: var(--error-tint); color: var(--error); border-color: var(--error-border); }
     .b-muted { background: var(--surface); color: var(--muted); }
-
-    /* Cards list */
     .cards-stack { display: flex; flex-direction: column; gap: 18px; }
-    .target-card {
-      background: var(--card); border: 1.5px solid var(--border); border-radius: 16px;
-      overflow: hidden; box-shadow: var(--shadow);
-    }
-    .card-top {
-      padding: 14px 18px;
-      border-bottom: 1px solid var(--border);
-      background: var(--primary-tint);
-      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
-    }
+    .target-card { background: var(--card); border: 1.5px solid var(--border); border-radius: 16px; overflow: hidden; box-shadow: var(--shadow); }
+    .card-top { padding: 14px 18px; border-bottom: 1px solid var(--border); background: var(--primary-tint); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
     .card-top.top-gold { background: var(--success-tint); }
     .card-top.top-hot { background: var(--warning-tint); }
     .school-kicker { font-size: 12px; color: var(--muted); font-weight: 600; letter-spacing: 0.02em; }
     .student-title { font-size: 21px; font-weight: 800; margin-top: 2px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; }
     .card-body { padding: 16px 18px; display: flex; flex-direction: column; gap: 14px; }
-
-    /* Event sub-panel */
-    .event-box {
-      background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
-      padding: 13px 14px; display: flex; flex-direction: column; gap: 11px;
-    }
+    .event-box { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 13px 14px; display: flex; flex-direction: column; gap: 11px; }
     .event-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
     .event-name { font-size: 15px; font-weight: 800; }
-
-    /* 3-Step Ladder */
     .ladder { display: grid; grid-template-columns: repeat(3, 1fr); gap: 9px; }
-    .step {
-      background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 10px 11px;
-      display: flex; flex-direction: column; gap: 3px;
-    }
-    .step.step-core {
-      background: var(--warning-tint); border: 1.5px solid var(--warning-border);
-    }
-    .step.step-gold {
-      background: var(--success-tint); border: 1.5px solid var(--success-border);
-    }
+    .step { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 10px 11px; display: flex; flex-direction: column; gap: 3px; }
+    .step.step-core { background: var(--warning-tint); border: 1.5px solid var(--warning-border); }
+    .step.step-gold { background: var(--success-tint); border: 1.5px solid var(--success-border); }
     .step-kicker { font-size: 12px; color: var(--muted); font-weight: 600; }
     .step-val { font-size: 17px; font-weight: 800; line-height: 1.2; }
     .step-sub { font-size: 12px; color: var(--muted); }
-
-    /* Ruler */
     .ruler-wrap { position: relative; height: 26px; user-select: none; }
     .ruler-rail { position: absolute; left: 0; right: 0; top: 10px; height: 8px; border-radius: 999px; background: var(--rail); overflow: hidden; }
     .ruler-medal { position: absolute; top: 0; bottom: 0; background: linear-gradient(90deg, rgba(245, 158, 11, 0.36), rgba(34, 197, 94, 0.42)); }
     .tick { position: absolute; width: 2px; border-radius: 1px; }
-    .pin {
-      position: absolute; top: 6px; width: 16px; height: 16px; border-radius: 50%;
-      transform: translateX(-50%); background: var(--primary); border: 2px solid var(--card);
-      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3);
-    }
+    .pin { position: absolute; top: 6px; width: 16px; height: 16px; border-radius: 50%; transform: translateX(-50%); background: var(--primary); border: 2px solid var(--card); box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3); }
+    .pin-est { position: absolute; top: 6px; width: 16px; height: 16px; border-radius: 50%; transform: translateX(-50%); background: var(--card); border: 2.5px dashed var(--primary); box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2); }
     .ruler-lbls { display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); }
-
-    /* Tips & Pacing */
-    .tip-strip {
-      background: var(--card); border: 1px dashed var(--border); border-radius: 9px;
-      padding: 9px 11px; font-size: 12px; display: flex; flex-direction: column; gap: 4px;
-    }
-    .alert-strip {
-      background: var(--error-tint); border: 1px solid var(--error-border); color: var(--error);
-      border-radius: 9px; padding: 8px 11px; font-size: 12px; font-weight: 600;
-    }
-
-    /* Schedule Table inside card */
+    .tip-strip { background: var(--card); border: 1px dashed var(--border); border-radius: 9px; padding: 9px 11px; font-size: 12px; display: flex; flex-direction: column; gap: 4px; }
+    .alert-strip { background: var(--error-tint); border: 1px solid var(--error-border); color: var(--error); border-radius: 9px; padding: 8px 11px; font-size: 12px; font-weight: 600; }
     .sched-table { width: 100%; border-collapse: collapse; font-size: 12px; }
     .sched-table th, .sched-table td { padding: 6px 8px; border-bottom: 1px solid var(--border-soft); text-align: left; }
     .sched-table th { color: var(--muted); font-weight: 700; border-bottom: 1px solid var(--border); background: var(--surface); }
-
-    /* Signoff / tracking footer */
-    .track-grid {
-      display: grid; grid-template-columns: 1fr 1fr 1.6fr; gap: 10px;
-      background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; font-size: 12px;
-    }
+    .track-grid { display: grid; grid-template-columns: 1fr 1fr 1.6fr; gap: 10px; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; font-size: 12px; }
     .blank-line { border-bottom: 1px dashed var(--muted); height: 20px; margin-top: 4px; }
     .coach-note { font-size: 12px; color: var(--fg); line-height: 1.5; }
-
-    .toast {
-      position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%);
-      background: var(--fg); color: var(--card); padding: 8px 16px; border-radius: 999px;
-      font-size: 13px; font-weight: 600; z-index: 999; opacity: 0; pointer-events: none; transition: opacity 0.2s;
-    }
+    .toast { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); background: var(--fg); color: var(--card); padding: 8px 16px; border-radius: 999px; font-size: 13px; font-weight: 600; z-index: 999; opacity: 0; pointer-events: none; transition: opacity 0.2s; }
     .toast.show { opacity: 1; }
-
-    @media (max-width: 720px) {
-      .ladder { grid-template-columns: 1fr; }
-      .track-grid { grid-template-columns: 1fr; }
-      .wrap { padding: 10px; }
-      .card-top, .card-body { padding: 12px 13px; }
-      .student-title { font-size: 18px; }
-    }
-
-    /* Print Modes */
+    @media (max-width: 720px) { .ladder, .track-grid { grid-template-columns: 1fr; } .wrap { padding: 10px; } .card-top, .card-body { padding: 12px 13px; } .student-title { font-size: 18px; } }
     @media print {
       .no-print { display: none !important; }
       body { background: #fff !important; color: #000 !important; font-size: 12px; }
-      .wrap { max-width: none; padding: 0; gap: 0; }
-      .cards-stack { gap: 10px; }
-      .target-card {
-        box-shadow: none !important;
-        border: 1.5px solid #94a3b8 !important;
-        break-inside: avoid;
-        page-break-inside: avoid;
-      }
-      body.print-one-per-page .target-card {
-        break-after: page;
-        page-break-after: always;
-        margin-bottom: 0;
-      }
-      body.print-one-per-page .target-card:last-child {
-        break-after: auto;
-        page-break-after: auto;
-      }
-      body.print-compact .card-top { padding: 8px 12px; }
-      body.print-compact .card-body { padding: 10px 12px; gap: 8px; }
-      body.print-compact .event-box { padding: 8px 10px; gap: 6px; }
-      body.print-compact .step { padding: 6px 8px; }
-      body.print-compact .step-val { font-size: 14px; }
-      body.print-compact .student-title { font-size: 16px; }
-      body.print-compact .track-grid { padding: 6px 9px; }
+      .wrap { max-width: none; padding: 0; gap: 0; } .cards-stack { gap: 10px; }
+      .target-card { box-shadow: none !important; border: 1.5px solid #94a3b8 !important; break-inside: avoid; page-break-inside: avoid; }
+      body.print-one-per-page .target-card { break-after: page; page-break-after: always; margin-bottom: 0; }
+      body.print-one-per-page .target-card:last-child { break-after: auto; page-break-after: auto; }
+      body.print-compact .card-top { padding: 8px 12px; } body.print-compact .card-body { padding: 10px 12px; gap: 8px; }
+      body.print-compact .event-box { padding: 8px 10px; gap: 6px; } body.print-compact .step { padding: 6px 8px; }
+      body.print-compact .step-val { font-size: 14px; } body.print-compact .student-title { font-size: 16px; } body.print-compact .track-grid { padding: 6px 9px; }
     }
   </style>
 </head>
 <body class="print-one-per-page">
   <div class="wrap">
-    <!-- Toolbar -->
     <header class="toolbar no-print">
       <div class="row">
         <div>
           <div class="grp">
             <a href="index.html" class="btn">← 返回全校分析儀表板</a>
             <span class="badge b-primary">港澳信義會慕德中學 QM</span>
-            <span class="badge b-muted">2026–2027 學界田徑 D3A2</span>
+            <span class="badge b-success">已整合 XC PB &amp; 最新賽程</span>
           </div>
           <h1>🪪 學生個人目標卡（全校 19 位參賽同學）</h1>
         </div>
         <div class="grp">
-          <button id="btnPrint1" type="button" class="btn btn-active" onclick="setPrintMode('one')" title="每張 A4 列印 1 位同學（適合直接派發）">📄 每頁 1 張</button>
-          <button id="btnPrint2" type="button" class="btn" onclick="setPrintMode('compact')" title="精簡排版（較省紙）">📑 精簡省紙版</button>
+          <button id="btnPrint1" type="button" class="btn btn-active" onclick="setPrintMode('one')">📄 每頁 1 張</button>
+          <button id="btnPrint2" type="button" class="btn" onclick="setPrintMode('compact')">📑 精簡省紙版</button>
           <button type="button" class="btn btn-primary" onclick="window.print()">🖨️ 列印 / 儲存 PDF</button>
           <button type="button" class="btn" onclick="document.documentElement.classList.toggle('dark')" title="切換主題">🌓</button>
         </div>
@@ -252,9 +115,9 @@
           <select id="studentSelect" onchange="selectStudent(this.value)" style="min-width: 220px; max-width: 100%;"></select>
           <select id="tierFilter" onchange="render()">
             <option value="all">全部梯隊 (19人)</option>
-            <option value="medal">🥇 獎牌＋衝牌主力 (9人)</option>
-            <option value="top8">🎯 前八決賽圈 (4人)</option>
-            <option value="other">📈 達標／越野黑馬 (6人)</option>
+            <option value="medal">🥇 獎牌＋衝牌主力 (10人)</option>
+            <option value="top8">🎯 前八決賽圈 (5人)</option>
+            <option value="other">📈 達標衝前八 (4人)</option>
           </select>
           <select id="sortSelect" onchange="render()">
             <option value="priority">排序：衝牌優先</option>
@@ -271,7 +134,6 @@
       </div>
     </header>
 
-    <!-- Cards Container -->
     <main id="cardsRoot" class="cards-stack"></main>
   </div>
 
@@ -280,536 +142,454 @@
   <script>
     const STUDENTS = [
       {
-        id: 'chan_ky', no: 15, name: '陳錦燁', cls: '5W', num: '13', grade: 'Boys A', gradeZh: '男甲',
-        tierGroup: 'medal', topStyle: 'top-gold', badgeStyle: 'b-success', badgeTxt: '🥇 奪金主力',
-        quote: '你的 12.06m 放在近兩屆 D3A2 都是冠軍級水準！首兩擲先穩拿有效成績，放膽挑戰個人新高！',
-        events: [
-          {
-            name: '男甲鉛球（5kg）', type: 'field', pb: 12.06, pbSrc: '25-26 校內第1名',
-            b25: { gold: 11.50, silver: 11.27, bronze: 11.13, top8: 9.60, std: 8.50, n: 32 },
-            b24: { gold: 10.74, bronze: 10.48 },
-            steps: [
-              { k: '階段 1｜穩進決賽', v: '≥ 11.13m', sub: '穩守三甲銅牌線', style: '' },
-              { k: '階段 2｜核心奪金', v: '≥ 11.50m', sub: '超越 25-26 冠軍（現已超 +0.56m！）', style: 'step-gold' },
-              { k: '階段 3｜突破個人', v: '≥ 12.30m', sub: '衝擊個人最佳紀錄', style: '' }
-            ],
-            tips: '實戰重點：首擲以 85% 力度確保不犯規並鎖定 11.5m+；確定領先後於第 4–6 擲全力加快最後推手節奏衝破 PB。'
-          }
-        ],
-        sched: [
-          { date: '1/21 (四)', time: '13:00', event: '男甲鉛球', round: '決賽', leave: '學校假期（自行／集合前往灣仔運動場）' }
-        ]
+        id:'chan_ky', no:15, name:'陳錦燁', cls:'5W', num:'13', grade:'Boys A', gradeZh:'男甲',
+        tierGroup:'medal', topStyle:'top-gold', badgeStyle:'b-success', badgeTxt:'🥇 奪金主力',
+        quote:'你的 12.06m 放在近兩屆 D3A2 都是冠軍級水準！首兩擲先穩拿有效成績，放膽挑戰個人新高！',
+        events:[{
+          name:'男甲鉛球（5kg）', type:'field', pb:12.06, est:null, pbSrc:'25-26 校內第1名',
+          b25:{gold:11.50,silver:11.27,bronze:11.13,top8:9.60,std:8.50,n:32}, b24:{gold:10.74,bronze:10.48},
+          steps:[
+            {k:'階段 1｜穩進決賽', v:'≥ 11.13m', sub:'穩守三甲銅牌線', style:''},
+            {k:'階段 2｜核心奪金', v:'≥ 11.50m', sub:'超越 25-26 冠軍（現已超 +0.56m！）', style:'step-gold'},
+            {k:'階段 3｜突破個人', v:'≥ 12.30m', sub:'衝擊個人最佳紀錄', style:''}
+          ],
+          tips:'首擲以 85% 力度確保不犯規並鎖定 11.5m+；確定領先後於第 4–6 擲全力加快推手節奏衝破 PB。'
+        }],
+        sched:[{date:'1/21 (四)', time:'13:00', event:'男甲鉛球', round:'決賽', leave:'學校假期（灣仔運動場）'}]
       },
       {
-        id: 'chau_kn', no: 7, name: '周迦南', cls: '4P', num: '16', grade: 'Boys B', gradeZh: '男乙',
-        tierGroup: 'medal', topStyle: 'top-gold', badgeStyle: 'b-success', badgeTxt: '🥇 跳遠奪金＋100m雙線',
-        quote: '跳遠 6.50m 具備兩屆冠軍級絕對實力！1/21 早上緊接 100m 複賽，做好熱身與時間管理，跳遠金牌志在必得！',
-        events: [
+        id:'chau_kn', no:7, name:'周迦南', cls:'4P', num:'16', grade:'Boys B', gradeZh:'男乙',
+        tierGroup:'medal', topStyle:'top-gold', badgeStyle:'b-success', badgeTxt:'🥇 跳遠奪金＋100m雙線',
+        quote:'跳遠 6.50m 具備兩屆冠軍級絕對實力！1/21 早上緊接 100m 複賽，做好熱身與時間管理，跳遠金牌志在必得！',
+        events:[
           {
-            name: '男乙跳遠（主攻奪金）', type: 'field', pb: 6.50, pbSrc: '25-26 校內第1名',
-            b25: { gold: 5.68, silver: 5.66, bronze: 5.64, top8: 5.13, std: 4.60, n: 38 },
-            b24: { gold: 6.45, bronze: 5.84 },
-            steps: [
-              { k: '階段 1｜鎖定獎牌', v: '≥ 5.85m', sub: '首跳先保有效成績穩三甲', style: '' },
-              { k: '階段 2｜核心奪金', v: '≥ 6.45m', sub: '超兩屆冠軍（現領先 25-26 +0.82m！）', style: 'step-gold' },
-              { k: '階段 3｜精英突破', v: '≥ 6.60m', sub: '衝擊學界精英賽水準', style: '' }
+            name:'男乙跳遠（主攻奪金）', type:'field', pb:6.50, est:null, pbSrc:'25-26 校內第1名',
+            b25:{gold:5.68,silver:5.66,bronze:5.64,top8:5.13,std:4.60,n:38}, b24:{gold:6.45,bronze:5.84},
+            steps:[
+              {k:'階段 1｜鎖定獎牌', v:'≥ 5.85m', sub:'首跳保有效成績穩三甲', style:''},
+              {k:'階段 2｜核心奪金', v:'≥ 6.45m', sub:'超兩屆冠軍（領先 25-26 +0.82m！）', style:'step-gold'},
+              {k:'階段 3｜精英突破', v:'≥ 6.60m', sub:'衝擊學界精英賽水準', style:''}
             ],
-            tips: '實戰重點：1/21 08:30 跳遠後緊接 09:25 100m 複賽，務必首兩跳準確踏板鎖定 6.2m+，預留時間向跑道檢錄報到。'
+            tips:'1/21 08:30 跳遠後緊接 09:25 100m 複賽，務必首兩跳準確踏板鎖定 6.2m+，預留時間報到。'
           },
           {
-            name: '男乙 100m', type: 'sprint', pb: 12.13, pbSrc: '25-26 校內第1名',
-            b25: { gold: 11.48, silver: 11.60, bronze: 11.60, top8: 12.28, qual: 12.34, std: 13.50, n: 48 },
-            b24: { gold: 11.56, bronze: 11.74 },
-            steps: [
-              { k: '階段 1｜晉級決賽', v: '≤ 12.34s', sub: '現 12.13s 穩晉決賽前八', style: '' },
-              { k: '階段 2｜衝擊前六', v: '≤ 11.95s', sub: '破 12 秒大關穩取高分', style: 'step-core' },
-              { k: '階段 3｜挑戰頒獎台', v: '≤ 11.60s', sub: '25-26 銅牌線（差 0.53s）', style: '' }
+            name:'男乙 100m', type:'sprint', pb:12.13, est:null, pbSrc:'25-26 校內第1名',
+            b25:{gold:11.48,silver:11.60,bronze:11.60,top8:12.28,std:13.50,n:48}, b24:{gold:11.56,bronze:11.74},
+            steps:[
+              {k:'階段 1｜晉級決賽', v:'≤ 12.34s', sub:'現 12.13s 穩晉決賽前八', style:''},
+              {k:'階段 2｜衝擊前六', v:'≤ 11.95s', sub:'破 12 秒大關穩取高分', style:'step-core'},
+              {k:'階段 3｜挑戰頒獎台', v:'≤ 11.60s', sub:'25-26 銅牌線（差 0.53s）', style:''}
             ],
-            tips: '實戰重點：初賽及複賽保持放鬆流暢晉級即可，避免過度消耗影響跳遠；決賽全力強化前 30m 起跑加速。'
+            tips:'初複賽放鬆流暢晉級保留體能給跳遠；決賽全力強化前 30m 起跑加速。'
           }
         ],
-        sched: [
-          { date: '1/18 (一)', time: '12:15', event: '男乙 100m', round: '初賽', leave: '10:05 早退（第4–9堂請假）' },
-          { date: '1/21 (四)', time: '08:30', event: '男乙跳遠', round: '決賽', leave: '學校假期（⚠️ 緊接 09:25 100m 複賽）' },
-          { date: '1/21 (四)', time: '09:25', event: '男乙 100m', round: '複賽', leave: '學校假期（請留意田徑雙項檢錄）' },
-          { date: '1/26 (二)', time: '10:15', event: '男乙 100m', round: '決賽', leave: '上午請假，13:40 回校' }
+        sched:[
+          {date:'1/18 (一)', time:'12:15', event:'男乙 100m', round:'初賽', leave:'10:05 早退（第4–9堂請假）'},
+          {date:'1/21 (四)', time:'08:30', event:'男乙跳遠', round:'決賽', leave:'學校假期（緊接 09:25 100m 複賽）'},
+          {date:'1/21 (四)', time:'09:25', event:'男乙 100m', round:'複賽', leave:'學校假期（留意雙項檢錄）'},
+          {date:'1/26 (二)', time:'10:15', event:'男乙 100m', round:'決賽', leave:'上午請假，13:40 回校'}
         ]
       },
       {
-        id: 'zhu_wy', no: 12, name: '朱慧欣', cls: '5T', num: '3', grade: 'Girls A', gradeZh: '女甲',
-        tierGroup: 'medal', topStyle: 'top-hot', badgeStyle: 'b-warning', badgeTxt: '🔥 衝牌關鍵（差 10cm！）',
-        quote: '你的 7.30m 已是 4kg 實戰成績，距離學界銅牌只差短短 10 厘米！把滑步與最後推手連貫做好，獎牌近在咫尺！',
-        events: [
-          {
-            name: '女甲鉛球（4kg）', type: 'field', pb: 7.30, pbSrc: '25-26 校內女甲第2名（已是 4kg）',
-            b25: { gold: 8.73, silver: 7.68, bronze: 7.40, top8: 6.56, std: 5.80, n: 29 },
-            b24: { gold: 9.34, bronze: 8.24 },
-            steps: [
-              { k: '階段 1｜穩進前八', v: '≥ 6.56m', sub: '首三擲穩拿前八加投三擲', style: '' },
-              { k: '階段 2｜核心拎牌', v: '≥ 7.40m', sub: '25-26 銅牌線（只需 +10cm！）', style: 'step-core' },
-              { k: '階段 3｜衝擊銀牌', v: '≥ 7.68m', sub: '25-26 銀牌線（只需 +38cm）', style: '' }
-            ],
-            tips: '實戰重點：無須適應增重是最大優勢！加強 40° 黃金出手仰角與下肢蹬轉發力，每一厘米都是獎牌關鍵。'
-          }
-        ],
-        sched: [
-          { date: '1/18 (一)', time: '08:30', event: '女甲鉛球', round: '決賽', leave: '上午請假，13:40 回校' }
+        id:'leung_hc', no:1, name:'梁鎧駿', cls:'2W', num:'27', grade:'Boys C', gradeZh:'男丙',
+        tierGroup:'medal', topStyle:'top-hot', badgeStyle:'b-warning', badgeTxt:'🔥 衝牌爭金大黑馬（XC 3\'35"/km！）',
+        quote:'你在學界越野 4.2km 起伏賽道竟跑出 15:02.86（均速 3\'35"/km）！回到平地 400m 跑道比 1500m，你絕對擁有衝擊獎牌甚至奪金的實力！',
+        events:[{
+          name:'男丙 1500m', type:'distance', pb:null, est:308.0, pbDisplay:'XC 4.2km 15:02.86', pbSrc:'17/11/2026 學界越野（3\'35"/km｜男丙亞軍隊）',
+          b25:{gold:316.65,silver:318.09,bronze:318.68,top8:333.64,std:358.00,n:28}, b24:{gold:294.75,bronze:306.63},
+          steps:[
+            {k:'階段 1｜輕鬆晉決賽', v:'≤ 5:40.00', sub:'初賽前 12 晉級（每圈 1:30）', style:''},
+            {k:'階段 2｜核心拎牌', v:'≤ 5:18.00', sub:'超 25-26 銅牌（每圈 1:24.8）', style:'step-core'},
+            {k:'階段 3｜全力衝金', v:'≤ 5:06 – 5:16', sub:'超 25-26 金牌 (5:16.65)！', style:'step-gold'}
+          ],
+          tips:'圈速攻略：1/18 初賽穩跑 5:30 內保留實力；1/21 決賽首 3 圈穩守每圈 1:22–1:24，最後 300m 發揮越野強勁耐力全力衝線爭金！'
+        }],
+        sched:[
+          {date:'1/18 (一)', time:'15:00', event:'男丙 1500m', round:'初賽', leave:'12:30 早退（下午請假）'},
+          {date:'1/21 (四)', time:'13:30', event:'男丙 1500m', round:'決賽（晉級）', leave:'學校假期（🔥 衝牌焦點！）'}
         ]
       },
       {
-        id: 'chung_wm', no: 9, name: '鍾瑋雯', cls: '5P', num: '8', grade: 'Girls A', gradeZh: '女甲',
-        tierGroup: 'medal', topStyle: 'top-hot', badgeStyle: 'b-warning', badgeTxt: '🥈 獎牌梯隊（適應 4kg）',
-        quote: '去年女乙 8.00m 力量非常出色！升女甲改推 4kg 只要及早熟習球感，穩守 7.40m 以上就能與隊友聯手衝上頒獎台！',
-        alert: '器材重點提醒：女乙鉛球為 3kg，升女甲後須改推 4kg，請務必於賽前進行 4kg 正式實測適應！',
-        events: [
-          {
-            name: '女甲鉛球（4kg｜由 3kg 升組）', type: 'field', pb: 8.00, pbSrc: '25-26 校內女乙第1名 (3kg)',
-            b25: { gold: 8.73, silver: 7.68, bronze: 7.40, top8: 6.56, std: 5.80, n: 29 },
-            b24: { gold: 9.34, bronze: 8.24 },
-            steps: [
-              { k: '階段 1｜穩進前八', v: '≥ 6.56m', sub: '4kg 穩取前八加投資格', style: '' },
-              { k: '階段 2｜核心拎牌', v: '≥ 7.40m', sub: '4kg 守住 25-26 銅牌線！', style: 'step-core' },
-              { k: '階段 3｜衝擊銀／金', v: '≥ 7.68m', sub: '25-26 銀牌線（24-25 銅牌 8.24m）', style: '' }
-            ],
-            tips: '實戰重點：4kg 球較重，切忌純靠手臂推球；集中運用「蹬腿 → 轉髖 → 挺胸 → 撥指」全身動力鏈，出手要果斷抬高。'
-          }
-        ],
-        sched: [
-          { date: '1/18 (一)', time: '08:30', event: '女甲鉛球', round: '決賽', leave: '上午請假，13:40 回校' }
-        ]
+        id:'zhu_wy', no:12, name:'朱慧欣', cls:'5T', num:'3', grade:'Girls A', gradeZh:'女甲',
+        tierGroup:'medal', topStyle:'top-hot', badgeStyle:'b-warning', badgeTxt:'🔥 衝牌關鍵（差 10cm！）',
+        quote:'你的 7.30m 已是 4kg 實戰成績，距離學界銅牌只差短短 10 厘米！把滑步與最後推手連貫做好，獎牌近在咫尺！',
+        events:[{
+          name:'女甲鉛球（4kg）', type:'field', pb:7.30, est:null, pbSrc:'25-26 校內女甲第2名（已是 4kg）',
+          b25:{gold:8.73,silver:7.68,bronze:7.40,top8:6.56,std:5.80,n:29}, b24:{gold:9.34,bronze:8.24},
+          steps:[
+            {k:'階段 1｜穩進前八', v:'≥ 6.56m', sub:'首三擲穩拿加投三擲資格', style:''},
+            {k:'階段 2｜核心拎牌', v:'≥ 7.40m', sub:'25-26 銅牌線（只需 +10cm！）', style:'step-core'},
+            {k:'階段 3｜衝擊銀牌', v:'≥ 7.68m', sub:'25-26 銀牌線（只需 +38cm）', style:''}
+          ],
+          tips:'無須適應增重是最大優勢！加強 40° 黃金出手仰角與下肢蹬轉發力，每一厘米都是獎牌關鍵。'
+        }],
+        sched:[{date:'1/18 (一)', time:'08:30', event:'女甲鉛球', round:'決賽', leave:'上午請假，13:40 回校'}]
       },
       {
-        id: 'lai_hy', no: 3, name: '黎鎧滺', cls: '4K', num: '5', grade: 'Girls B', gradeZh: '女乙',
-        tierGroup: 'medal', topStyle: 'top-hot', badgeStyle: 'b-warning', badgeTxt: '🔥 1500m 差 0.62 秒拎牌！',
-        quote: '1500m 距離銅牌只差 0.62 秒——就是最後直路咬緊牙關的一步！1/26 雙賽日做好體能分配，頒獎台就在前方！',
-        alert: '體能分配提醒：1/26 早上 11:00 跑 800m 決賽，下午 13:30 跑 1500m 決賽（相隔 2.5 小時），賽間務必補水、伸展及輕鬆慢跑排酸。',
-        events: [
+        id:'chung_wm', no:9, name:'鍾瑋雯', cls:'5P', num:'8', grade:'Girls A', gradeZh:'女甲',
+        tierGroup:'medal', topStyle:'top-hot', badgeStyle:'b-warning', badgeTxt:'🥈 獎牌梯隊（適應 4kg）',
+        quote:'去年女乙 8.00m 力量非常出色！升女甲改推 4kg 只要及早熟習球感，穩守 7.40m 以上就能與隊友聯手衝上頒獎台！',
+        alert:'器材重點提醒：女乙鉛球為 3kg，升女甲後須改推 4kg，請務必於賽前進行 4kg 正式實測適應！',
+        events:[{
+          name:'女甲鉛球（4kg｜由 3kg 升組）', type:'field', pb:8.00, est:null, pbSrc:'25-26 校內女乙第1名 (3kg)',
+          b25:{gold:8.73,silver:7.68,bronze:7.40,top8:6.56,std:5.80,n:29}, b24:{gold:9.34,bronze:8.24},
+          steps:[
+            {k:'階段 1｜穩進前八', v:'≥ 6.56m', sub:'4kg 穩取加投資格', style:''},
+            {k:'階段 2｜核心拎牌', v:'≥ 7.40m', sub:'4kg 守住 25-26 銅牌線！', style:'step-core'},
+            {k:'階段 3｜衝擊銀／金', v:'≥ 7.68m', sub:'25-26 銀牌線（24-25 銅 8.24m）', style:''}
+          ],
+          tips:'4kg 球較重，切忌純靠手臂推球；集中運用「蹬腿 → 轉髖 → 挺胸 → 撥指」全身動力鏈，出手要果斷抬高。'
+        }],
+        sched:[{date:'1/18 (一)', time:'08:30', event:'女甲鉛球', round:'決賽', leave:'上午請假，13:40 回校'}]
+      },
+      {
+        id:'lai_hy', no:3, name:'黎鎧滺', cls:'4K', num:'5', grade:'Girls B', gradeZh:'女乙',
+        tierGroup:'medal', topStyle:'top-hot', badgeStyle:'b-warning', badgeTxt:'🔥 1500m 差 0.62 秒拎牌！',
+        quote:'1500m 距離銅牌只差 0.62 秒，而且你 4.2km 越野跑出 20:01 全校女子最速！1/26 雙賽日做好體能分配，頒獎台就在前方！',
+        alert:'體能分配提醒：1/26 早上 11:00 跑 800m 決賽，下午 13:30 跑 1500m 決賽（相隔 2.5 小時），賽間務必補水、伸展及輕鬆慢跑排酸。',
+        events:[
           {
-            name: '女乙 1500m（直接決賽・主攻衝牌！）', type: 'distance', pb: 378.63, pbSrc: '25-26 校內第1名',
-            b25: { gold: 360.59, silver: 361.24, bronze: 378.01, top8: 391.55, std: 428.00, n: 20 },
-            b24: { gold: 344.46, bronze: 350.76 },
-            steps: [
-              { k: '階段 1｜穩守前八', v: '≤ 6:31.55', sub: '每圈 400m 約 1:44', style: '' },
-              { k: '階段 2｜核心拎牌', v: '≤ 6:18.00', sub: '僅差 0.62 秒！（每圈 1:40.8）', style: 'step-core' },
-              { k: '階段 3｜穩牌衝銀', v: '≤ 6:05.00', sub: '每圈 1:37.3｜衝銀 6:01', style: '' }
+            name:'女乙 1500m（直接決賽・主攻衝牌！）', type:'distance', pb:378.63, est:null, pbSrc:'16/1/2026 PB｜XC 4.2km 20:01 女隊最速',
+            b25:{gold:360.59,silver:361.24,bronze:378.01,top8:391.55,std:428.00,n:20}, b24:{gold:344.46,bronze:350.76},
+            steps:[
+              {k:'階段 1｜穩守前八', v:'≤ 6:31.55', sub:'每圈 400m 約 1:44', style:''},
+              {k:'階段 2｜核心拎牌', v:'≤ 6:18.00', sub:'僅差 0.62 秒！（每圈 1:40.8）', style:'step-core'},
+              {k:'階段 3｜穩牌衝銀', v:'≤ 6:05.00', sub:'每圈 1:37.3｜衝銀 6:01', style:''}
             ],
-            tips: '圈速攻略（3.75 圈）：首 300m 約 1:14 → 第 1 完整圈 1:40 → 第 2 圈 1:41 → 最後 400m 加速至 1:36 內，即可強勢破 6:12 搶牌！'
+            tips:'圈速攻略：首 300m 約 1:14 → 第 1 完整圈 1:40 → 第 2 圈 1:41 → 最後 400m 加速至 1:36 內，強勢破 6:12 搶牌！'
           },
           {
-            name: '女乙 800m', type: 'distance', pb: 183.17, pbSrc: '25-26 校內第1名',
-            b25: { gold: 170.29, silver: 171.99, bronze: 176.03, top8: 183.82, qual: 189.98, std: 202.00, n: 29 },
-            b24: { gold: 158.55, bronze: 161.79 },
-            steps: [
-              { k: '階段 1｜晉級決賽', v: '≤ 3:09.98', sub: '初賽前 12 晉級（現穩晉！）', style: '' },
-              { k: '階段 2｜破 3 分大關', v: '≤ 2:59.50', sub: '每圈 1:29.7｜穩奪前六高分', style: 'step-core' },
-              { k: '階段 3｜挑戰銅牌', v: '≤ 2:56.00', sub: '25-26 銅牌線（每圈 1:28）', style: '' }
+            name:'女乙 800m', type:'distance', pb:183.17, est:null, pbSrc:'16/1/2026 PB',
+            b25:{gold:170.29,silver:171.99,bronze:176.03,top8:183.82,std:202.00,n:29}, b24:{gold:158.55,bronze:161.79},
+            steps:[
+              {k:'階段 1｜晉級決賽', v:'≤ 3:09.98', sub:'初賽前 12 晉級（現穩晉！）', style:''},
+              {k:'階段 2｜破 3 分大關', v:'≤ 2:59.50', sub:'每圈 1:29.7｜穩奪前六高分', style:'step-core'},
+              {k:'階段 3｜挑戰銅牌', v:'≤ 2:56.00', sub:'25-26 銅牌線（每圈 1:28）', style:''}
             ],
-            tips: '實戰重點：1/21 初賽以 3:04 節奏輕鬆晉級即可；1/26 決賽爭取前六得分並為下午 1500m 保留衝刺體力。'
+            tips:'1/21 初賽以 3:04 節奏輕鬆晉級；1/26 決賽爭取前六並為下午 1500m 保留衝刺體力。'
           }
         ],
-        sched: [
-          { date: '1/21 (四)', time: '09:45', event: '女乙 800m', round: '初賽', leave: '學校假期' },
-          { date: '1/26 (二)', time: '11:00', event: '女乙 800m', round: '決賽', leave: '全日請假' },
-          { date: '1/26 (二)', time: '13:30', event: '女乙 1500m', round: '決賽', leave: '全日請假（🔥 重點衝牌！）' }
+        sched:[
+          {date:'1/21 (四)', time:'09:45', event:'女乙 800m', round:'初賽', leave:'學校假期'},
+          {date:'1/26 (二)', time:'11:00', event:'女乙 800m', round:'決賽', leave:'全日請假'},
+          {date:'1/26 (二)', time:'13:30', event:'女乙 1500m', round:'決賽', leave:'全日請假（🔥 重點衝牌！）'}
         ]
       },
       {
-        id: 'lam_sy', no: 8, name: '林誠躍', cls: '4T', num: '26', grade: 'Boys B', gradeZh: '男乙',
-        tierGroup: 'medal', topStyle: 'top-hot', badgeStyle: 'b-warning', badgeTxt: '🔥 衝牌關鍵（差 21cm！）',
-        quote: '你的 10.78m 放在 24–25 屆已經是金牌成績！距離 25–26 銅牌只差 21 厘米，推破 11 米大關就很有望站上領獎台甚至爭金！',
-        events: [
-          {
-            name: '男乙鉛球（4kg）', type: 'field', pb: 10.78, pbSrc: '25-26 校內第1名',
-            b25: { gold: 11.27, silver: 11.24, bronze: 10.99, top8: 9.69, std: 8.80, n: 34 },
-            b24: { gold: 10.65, bronze: 10.62 },
-            steps: [
-              { k: '階段 1｜穩進前八', v: '≥ 9.69m', sub: '首擲輕鬆鎖定加投資格', style: '' },
-              { k: '階段 2｜核心拎牌', v: '≥ 11.00m', sub: '超 25-26 銅牌（只需 +22cm！）', style: 'step-core' },
-              { k: '階段 3｜全力衝金', v: '≥ 11.27m', sub: '25-26 金牌線（距金僅 +49cm！）', style: '' }
-            ],
-            tips: '實戰重點：25-26 第 1–4 名全擠在 10.97m–11.27m（差距僅 30cm），穩定心態、加快滑步後最後推手爆發力即可殺出重圍！'
-          }
-        ],
-        sched: [
-          { date: '1/18 (一)', time: '13:45', event: '男乙鉛球', round: '決賽', leave: '10:05 早退（第4–9堂請假）' }
-        ]
+        id:'lam_sy', no:8, name:'林誠躍', cls:'4T', num:'26', grade:'Boys B', gradeZh:'男乙',
+        tierGroup:'medal', topStyle:'top-hot', badgeStyle:'b-warning', badgeTxt:'🔥 衝牌關鍵（差 21cm！）',
+        quote:'你的 10.78m 放在 24–25 屆已經是金牌成績！距離 25–26 銅牌只差 21 厘米，推破 11 米大關就很有望站上領獎台甚至爭金！',
+        events:[{
+          name:'男乙鉛球（4kg）', type:'field', pb:10.78, est:null, pbSrc:'25-26 校內第1名',
+          b25:{gold:11.27,silver:11.24,bronze:10.99,top8:9.69,std:8.80,n:34}, b24:{gold:10.65,bronze:10.62},
+          steps:[
+            {k:'階段 1｜穩進前八', v:'≥ 9.69m', sub:'首擲輕鬆鎖定加投資格', style:''},
+            {k:'階段 2｜核心拎牌', v:'≥ 11.00m', sub:'超 25-26 銅牌（只需 +22cm！）', style:'step-core'},
+            {k:'階段 3｜全力衝金', v:'≥ 11.27m', sub:'25-26 金牌線（距金僅 +49cm！）', style:''}
+          ],
+          tips:'25-26 第 1–4 名全擠在 10.97m–11.27m（差距僅 30cm），穩定心態、加快滑步後最後推手爆發即可殺出重圍！'
+        }],
+        sched:[{date:'1/18 (一)', time:'13:45', event:'男乙鉛球', round:'決賽', leave:'10:05 早退（第4–9堂請假）'}]
       },
       {
-        id: 'chan_py', no: 6, name: '陳伂瀅', cls: '4P', num: '1', grade: 'Girls B', gradeZh: '女乙',
-        tierGroup: 'medal', topStyle: 'top-hot', badgeStyle: 'b-warning', badgeTxt: '🔥 衝牌關鍵（差 12cm！）',
-        quote: '女乙跳遠 4.00m 距離銅牌線只有 12 厘米——只要起跳板踩準半隻腳掌，就能直接多賺 15–25 厘米衝上頒獎台！',
-        events: [
-          {
-            name: '女乙跳遠', type: 'field', pb: 4.00, pbSrc: '25-26 校內並列第1名',
-            b25: { gold: 4.51, silver: 4.31, bronze: 4.12, top8: 3.77, std: 3.40, n: 30 },
-            b24: { gold: 4.70, bronze: 4.44 },
-            steps: [
-              { k: '階段 1｜穩進前八', v: '≥ 3.77m', sub: '輕鬆取前八加跳三跳資格', style: '' },
-              { k: '階段 2｜核心拎牌', v: '≥ 4.12m', sub: '25-26 銅牌線（只需 +12cm！）', style: 'step-core' },
-              { k: '階段 3｜穩奪銀／銅', v: '≥ 4.31m', sub: '25-26 銀牌線（24-25 銅 4.44m）', style: '' }
-            ],
-            tips: '實戰重點：賽前用捲尺精準量度助跑步點（避免踏板前留空 15–20cm）；起跳最後一步「小步快頻」向上擺臂、落地前收腿前伸。'
-          }
-        ],
-        sched: [
-          { date: '1/26 (二)', time: '08:30', event: '女乙跳遠', round: '決賽', leave: '上午請假，13:40 回校' }
-        ]
+        id:'chan_py', no:6, name:'陳伂瀅', cls:'4P', num:'1', grade:'Girls B', gradeZh:'女乙',
+        tierGroup:'medal', topStyle:'top-hot', badgeStyle:'b-warning', badgeTxt:'🔥 衝牌關鍵（差 12cm！）',
+        quote:'女乙跳遠 4.00m 距離銅牌線只有 12 厘米——只要起跳板踩準半隻腳掌，就能直接多賺 15–25 厘米衝上頒獎台！',
+        events:[{
+          name:'女乙跳遠', type:'field', pb:4.00, est:null, pbSrc:'25-26 校內並列第1名',
+          b25:{gold:4.51,silver:4.31,bronze:4.12,top8:3.77,std:3.40,n:30}, b24:{gold:4.70,bronze:4.44},
+          steps:[
+            {k:'階段 1｜穩進前八', v:'≥ 3.77m', sub:'輕鬆取前八加跳三跳資格', style:''},
+            {k:'階段 2｜核心拎牌', v:'≥ 4.12m', sub:'25-26 銅牌線（只需 +12cm！）', style:'step-core'},
+            {k:'階段 3｜穩奪銀／銅', v:'≥ 4.31m', sub:'25-26 銀牌線（24-25 銅 4.44m）', style:''}
+          ],
+          tips:'賽前用捲尺精準量度助跑步點避免板前留空；起跳最後一步「小步快頻」向上擺臂、落地前收腿前伸。'
+        }],
+        sched:[{date:'1/26 (二)', time:'08:30', event:'女乙跳遠', round:'決賽', leave:'上午請假，13:40 回校（與溫雪晴同場）'}]
       },
       {
-        id: 'sun_py', no: 4, name: '孫培毅', cls: '4K', num: '23', grade: 'Boys B', gradeZh: '男乙',
-        tierGroup: 'medal', topStyle: 'top-hot', badgeStyle: 'b-warning', badgeTxt: '🔥 衝牌關鍵（差 10cm！）',
-        quote: '連續兩屆 D3A2 男乙跳高銅牌線都精準落在 1.60m，且參賽人數僅十餘人！把弧線助跑和過桿挺髖練順，1.60m 就在眼前！',
-        events: [
-          {
-            name: '男乙跳高', type: 'field', pb: 1.50, pbSrc: '25-26 校內第1名',
-            b25: { gold: 1.76, silver: 1.63, bronze: 1.60, top8: 1.45, std: 1.45, n: 13 },
-            b24: { gold: 1.86, bronze: 1.60 },
-            steps: [
-              { k: '階段 1｜穩守前八', v: '≥ 1.50m', sub: '力爭 1.45m / 1.50m 一跳過關', style: '' },
-              { k: '階段 2｜核心拎牌', v: '≥ 1.60m', sub: '兩屆穩定銅牌線（只需 +10cm！）', style: 'step-core' },
-              { k: '階段 3｜衝擊銀牌', v: '≥ 1.63m', sub: '25-26 銀牌線（僅高 3cm）', style: '' }
-            ],
-            tips: '實戰重點：跳高同高度會比試跳次數！1.45m、1.50m、1.55m 盡量一次過關；過桿時抬頭挺髖、迅速收小腿避碰桿。'
-          }
-        ],
-        sched: [
-          { date: '1/26 (二)', time: '08:30', event: '男乙跳高', round: '決賽', leave: '上午請假，13:40 回校' }
-        ]
+        id:'sun_py', no:4, name:'孫培毅', cls:'4K', num:'23', grade:'Boys B', gradeZh:'男乙',
+        tierGroup:'medal', topStyle:'top-hot', badgeStyle:'b-warning', badgeTxt:'🔥 衝牌關鍵（差 10cm！）',
+        quote:'連續兩屆 D3A2 男乙跳高銅牌線都精準落在 1.60m，參賽人數僅十餘人！把弧線助跑和挺髖過桿練順，1.60m 就在眼前！',
+        events:[{
+          name:'男乙跳高', type:'field', pb:1.50, est:null, pbSrc:'25-26 校內第1名（兼越野隊 800m 2:31）',
+          b25:{gold:1.76,silver:1.63,bronze:1.60,top8:1.45,std:1.45,n:13}, b24:{gold:1.86,bronze:1.60},
+          steps:[
+            {k:'階段 1｜穩守前八', v:'≥ 1.50m', sub:'力爭 1.45m / 1.50m 一跳過關', style:''},
+            {k:'階段 2｜核心拎牌', v:'≥ 1.60m', sub:'兩屆穩定銅牌線（只需 +10cm！）', style:'step-core'},
+            {k:'階段 3｜衝擊銀牌', v:'≥ 1.63m', sub:'25-26 銀牌線（僅高 3cm）', style:''}
+          ],
+          tips:'1.45m、1.50m、1.55m 盡量一次過關以佔試跳次數優勢；過桿時抬頭挺髖、迅速收小腿避碰桿。'
+        }],
+        sched:[{date:'1/26 (二)', time:'08:30', event:'男乙跳高', round:'決賽', leave:'上午請假，13:40 回校'}]
       },
       {
-        id: 'wan_sc', no: 2, name: '溫雪晴', cls: '3K', num: '16', grade: 'Girls C', gradeZh: '女丙',
-        tierGroup: 'medal', topStyle: 'top-hot', badgeStyle: 'b-warning', badgeTxt: '🥉 跳高壓線奪牌＋跳遠衝前八',
-        quote: '跳高 1.21m 已平 25–26 女丙銅牌門檻！兼報跳高與跳遠雙項，保持穩定發揮與起跳自信，有力為校奪牌及取分！',
-        alert: '賽程核實提醒：跳高比賽日期及組別（女丙 1/18 08:30 vs 女乙 1/21 08:30）正待老師最終核實確認，請留意最新通知！',
-        events: [
+        id:'wan_sc', no:2, name:'溫雪晴', cls:'3K', num:'16', grade:'Girls B', gradeZh:'女乙',
+        tierGroup:'medal', topStyle:'top-hot', badgeStyle:'b-warning', badgeTxt:'🔥 升女乙雙項（跳高差前八2cm）',
+        quote:'今年升上女乙（Girls B）出戰跳高及跳遠雙項！跳高 1.21m 距前八僅差 2cm、距 24–25 銅牌只差 4cm；跳遠亦穩達標準分，全力衝擊雙項前八及頒獎台！',
+        events:[
           {
-            name: '女丙跳高（主攻奪牌）', type: 'field', pb: 1.21, pbSrc: '25-26 校內女丙第1名',
-            b25: { gold: 1.29, silver: 1.27, bronze: 1.21, top8: 1.17, std: 1.15, n: 12 },
-            b24: { gold: 1.38, bronze: 1.35 },
-            steps: [
-              { k: '階段 1｜穩守前八', v: '≥ 1.17m', sub: '起跳高度一跳過關佔優', style: '' },
-              { k: '階段 2｜核心穩牌', v: '≥ 1.25m', sub: '超 25-26 銅牌 (1.21m) 穩奪牌', style: 'step-core' },
-              { k: '階段 3｜衝銀／衝金', v: '≥ 1.27m', sub: '25-26 銀牌 1.27m / 金牌 1.29m', style: '' }
+            name:'女乙跳高（Girls B・主攻衝牌）', type:'field', pb:1.21, est:null, pbSrc:'25-26 校內女丙第1名（升女乙）',
+            b25:{gold:1.29,silver:1.29,bronze:1.29,top8:1.23,std:1.20,n:13}, b24:{gold:1.31,bronze:1.25},
+            steps:[
+              {k:'階段 1｜穩過標準分', v:'≥ 1.20m', sub:'現 1.21m 已穩達標（24-25 第5名）', style:''},
+              {k:'階段 2｜核心衝前八', v:'≥ 1.23 – 1.25m', sub:'僅差 2cm 進前八 / 差 4cm 達24-25銅！', style:'step-core'},
+              {k:'階段 3｜衝擊頒獎台', v:'≥ 1.29m', sub:'25-26 金銀銅三甲同為 1.29m！', style:''}
             ],
-            tips: '實戰重點：女丙跳高僅約 12–19 人參賽，穩定一跳過關極易搶佔頒獎台！（註：若最終確認組別為女乙，銅牌線為 1.29m）'
+            tips:'女乙跳高有效成績僅 12–13 人，極具高分及爭牌機會！低高度（1.17m、1.20m、1.23m）務必一跳過關佔盡試跳次數優勢！'
           },
           {
-            name: '女丙跳遠', type: 'field', pb: 3.60, pbSrc: '25-26 校內女丙第2名',
-            b25: { gold: 4.40, silver: 4.29, bronze: 4.27, top8: 3.83, std: 3.10, n: 36 },
-            b24: { gold: 4.89, bronze: 4.30 },
-            steps: [
-              { k: '階段 1｜穩取標準分', v: '≥ 3.10m', sub: '現 3.60m 輕鬆達標', style: '' },
-              { k: '階段 2｜核心衝前八', v: '≥ 3.83m', sub: '僅差 23cm 即進前八得分！', style: 'step-core' },
-              { k: '階段 3｜突破 4 米', v: '≥ 4.00m', sub: '向銅牌線 4.27m 邁進', style: '' }
+            name:'女乙跳遠（Girls B）', type:'field', pb:3.60, est:null, pbSrc:'25-26 校內女丙第2名（升女乙）',
+            b25:{gold:4.51,silver:4.31,bronze:4.12,top8:3.77,std:3.40,n:30}, b24:{gold:4.70,bronze:4.44},
+            steps:[
+              {k:'階段 1｜穩取標準分', v:'≥ 3.40m', sub:'現 3.60m 輕鬆達女乙標準分', style:''},
+              {k:'階段 2｜核心衝前八', v:'≥ 3.77m', sub:'僅差 17cm 即進前八加跳三跳！', style:'step-core'},
+              {k:'階段 3｜突破 4 米', v:'≥ 4.12m', sub:'25-26 銅牌線（與陳伂瀅並肩作戰）', style:''}
             ],
-            tips: '實戰重點：助跑加快最後 4 步節奏並精準踩板，跳過 3.85m 即可進入前八名並獲額外三跳機會！'
+            tips:'助跑加快最後 4 步節奏並精準踩板，跳過 3.80m 即可打入前八為校得分！'
           }
         ],
-        sched: [
-          { date: '待確認 (1/18 或 1/21)', time: '08:30', event: '跳高', round: '決賽', leave: '⚠️ 待老師核實女丙(1/18)或女乙(1/21)' },
-          { date: '1/21 (四)', time: '13:00', event: '女丙跳遠', round: '決賽', leave: '學校假期' }
+        sched:[
+          {date:'1/21 (四)', time:'08:30', event:'女乙跳高', round:'決賽', leave:'學校假期'},
+          {date:'1/26 (二)', time:'08:30', event:'女乙跳遠', round:'決賽', leave:'上午請假，13:40 回校（與陳伂瀅同場）'}
         ]
       },
       {
-        id: 'yeung_tj', no: 19, name: '楊梓靖', cls: '5T', num: '17', grade: 'Girls A', gradeZh: '女甲',
-        tierGroup: 'top8', topStyle: '', badgeStyle: 'b-primary', badgeTxt: '🎯 決賽前八主力',
-        quote: '你的 14.63s 放在近兩屆都能穩進女甲 100m 決賽！全力衝刺突破 14.3 秒搶前六高分，更要準備好 1/26 決賽日！',
-        alert: '請假提醒：你極大機會晉身 1/26 (二) 10:15 女甲 100m 決賽，老師將會協助補辦該日上午請假安排。',
-        events: [
+        id:'shing_cy', no:16, name:'成鎮揚', cls:'5W', num:'27', grade:'Boys A', gradeZh:'男甲',
+        tierGroup:'top8', topStyle:'top-hot', badgeStyle:'b-primary', badgeTxt:'🎯 1500m PB 4:59＋5000m 衝前八！',
+        quote:'大躍進！1500m 已突破 5 分鐘大關（4:59.00），近期 4.6km 更跑出 17:27（3\'48"/km）勇奪男甲全校最速！雙項全力衝擊決賽及 5000m 前八甚至三甲！',
+        events:[
           {
-            name: '女甲 100m', type: 'sprint', pb: 14.63, pbSrc: '25-26 校內女乙第1名',
-            b25: { gold: 13.03, silver: 13.74, bronze: 13.82, top8: 14.56, qual: 14.79, std: 15.70, n: 27 },
-            b24: { gold: 13.45, bronze: 14.06 },
-            steps: [
-              { k: '階段 1｜晉級決賽', v: '≤ 14.79s', sub: '現 14.63s 穩入複賽前 8', style: '' },
-              { k: '階段 2｜核心搶前六', v: '≤ 14.30s', sub: '穩進決賽前八得分（距第8僅 0.07s）', style: 'step-core' },
-              { k: '階段 3｜衝破 14 秒', v: '≤ 13.82s', sub: '25-26 銅牌線（24-25 銅 14.06s）', style: '' }
+            name:'男甲 5000m（直接決賽・重點衝前八／牌！）', type:'distance', pb:null, est:1140.0, pbDisplay:'4.6km 17:27 (3\'48"/km)', pbSrc:'27/12/2026 4.6km 17:27｜XC 5.5km 24:17 男甲第一',
+            b25:{gold:1022.94,silver:1091.11,bronze:1095.23,top8:1127.54,std:1305.00,n:21}, b24:{gold:1081.97,bronze:1138.37},
+            steps:[
+              {k:'階段 1｜穩奪標準分', v:'≤ 21:45', sub:'配速 4\'21"/km（現大幅領先！）', style:''},
+              {k:'階段 2｜核心衝前八', v:'≤ 18:47 – 19:00', sub:'配速 3\'45"–3\'48"/km（達 24-25 銅牌 18:58！）', style:'step-core'},
+              {k:'階段 3｜衝擊 25-26 銅', v:'≤ 18:15', sub:'配速 3\'39"/km（每圈 1:27.6）', style:''}
             ],
-            tips: '實戰重點：聽槍起跑反應要果斷，前 30m 保持低重心加速，後段切忌聳肩緊繃，保持步頻直到過線後 5 米才減速。'
-          }
-        ],
-        sched: [
-          { date: '1/18 (一)', time: '12:15', event: '女甲 100m', round: '初賽', leave: '10:05 早退（第4–9堂請假）' },
-          { date: '1/21 (四)', time: '09:25', event: '女甲 100m', round: '複賽', leave: '學校假期' },
-          { date: '1/26 (二)', time: '10:15', event: '女甲 100m', round: '決賽（晉級）', leave: '⚠️ 待補辦上午請假' }
-        ]
-      },
-      {
-        id: 'yuen_wk', no: 13, name: '袁穎蕎', cls: '5T', num: '18', grade: 'Girls A', gradeZh: '女甲',
-        tierGroup: 'top8', topStyle: '', badgeStyle: 'b-primary', badgeTxt: '🎯 決賽前八主力',
-        quote: '你的 31.99s 在 25–26 已足夠打入女甲 200m 決賽第 7 名！練好彎道加速與入直路銜接，力爭跑進 30 秒內搶高分！',
-        alert: '賽程提醒：1/18 14:30 為初賽；如順利晉級，須預留 1/21 (四) 13:15 複賽（假期）及 1/26 (二) 11:45 決賽出賽！',
-        events: [
-          {
-            name: '女甲 200m', type: 'sprint', pb: 31.99, pbSrc: '25-26 校內女乙第1名',
-            b25: { gold: 27.60, silver: 29.14, bronze: 29.36, top8: 32.02, qual: 32.11, std: 34.00, n: 20 },
-            b24: { gold: 27.77, bronze: 28.73 },
-            steps: [
-              { k: '階段 1｜穩取標準分', v: '≤ 34.00s', sub: '輕鬆為校取分', style: '' },
-              { k: '階段 2｜核心晉決賽', v: '≤ 31.00s', sub: '穩跨 32.11s 晉級線爭前六', style: 'step-core' },
-              { k: '階段 3｜衝擊三甲', v: '≤ 29.36s', sub: '25-26 銅牌門檻', style: '' }
-            ],
-            tips: '實戰重點：彎道前 100m 貼近內線快頻起跑，出彎進直路時加大擺臂幅度維持速度，最後 50m 保持核心穩定。'
-          }
-        ],
-        sched: [
-          { date: '1/18 (一)', time: '14:30', event: '女甲 200m', round: '初賽', leave: '10:05 早退（第4–9堂請假）' },
-          { date: '1/21 (四)', time: '13:15', event: '女甲 200m', round: '複賽（晉級）', leave: '學校假期' },
-          { date: '1/26 (二)', time: '11:45', event: '女甲 200m', round: '決賽（晉級）', leave: '如晉級由老師安排請假' }
-        ]
-      },
-      {
-        id: 'wong_hy', no: 10, name: '王欣恩', cls: '5P', num: '17', grade: 'Girls A', gradeZh: '女甲',
-        tierGroup: 'top8', topStyle: '', badgeStyle: 'b-primary', badgeTxt: '🎯 決賽前八主力',
-        quote: '女甲 800m 參賽人數精簡，你的 3:09.06 兩屆都能穩入決賽並為校得分！向 3 分鐘大關進發，力搶前六！',
-        events: [
-          {
-            name: '女甲 800m', type: 'distance', pb: 189.06, pbSrc: '25-26 校內女甲第1名',
-            b25: { gold: 171.55, silver: 173.21, bronze: 175.65, top8: 202.61, qual: 221.50, std: 202.00, n: 13 },
-            b24: { gold: 166.16, bronze: 173.74 },
-            steps: [
-              { k: '階段 1｜晉級決賽', v: '≤ 3:09.22', sub: '現 3:09.06 兩屆皆晉決賽', style: '' },
-              { k: '階段 2｜核心破 3 分', v: '≤ 3:00.00', sub: '每圈 1:30｜穩取前六高分', style: 'step-core' },
-              { k: '階段 3｜挑戰銅牌', v: '≤ 2:55.65', sub: '25-26 銅牌線（每圈 1:27.8）', style: '' }
-            ],
-            tips: '圈速攻略（2 圈）：初賽穩跑 3:08 晉級；決賽第 1 圈壓在 1:28–1:29，最後 250m 積極超車衝破 3 分鐘大關！'
-          }
-        ],
-        sched: [
-          { date: '1/21 (四)', time: '09:45', event: '女甲 800m', round: '初賽', leave: '學校假期' },
-          { date: '1/26 (二)', time: '11:00', event: '女甲 800m', round: '決賽', leave: '上午請假，13:40 回校' }
-        ]
-      },
-      {
-        id: 'hung_cy', no: 14, name: '洪靜盈', cls: '5W', num: '5', grade: 'Girls A', gradeZh: '女甲',
-        tierGroup: 'top8', topStyle: '', badgeStyle: 'b-primary', badgeTxt: '🎯 前八得分主力',
-        quote: '女甲鐵餅維持 1kg 不用適應增重，15.55m 在 25–26 已能打入前八加投三擲！把旋轉與出手平面做好，向 18 米以上邁進！',
-        events: [
-          {
-            name: '女甲鐵餅（1kg｜重量不變）', type: 'field', pb: 15.55, pbSrc: '25-26 校內女乙第1名 (1kg)',
-            b25: { gold: 19.48, silver: 19.20, bronze: 18.84, top8: 15.34, std: 14.50, n: 23 },
-            b24: { gold: 23.72, bronze: 23.65 },
-            steps: [
-              { k: '階段 1｜穩進前八', v: '≥ 15.34m', sub: '現 15.55m 穩取前八加投三擲', style: '' },
-              { k: '階段 2｜核心突破', v: '≥ 17.50m', sub: '力爭前五為校搶高分', style: 'step-core' },
-              { k: '階段 3｜衝擊銅牌', v: '≥ 18.84m', sub: '25-26 銅牌線（差 3.29m）', style: '' }
-            ],
-            tips: '實戰重點：首擲確保平穩落入有效扇區鎖定 15.5m+；出手時以食指最後撥轉令鐵餅平飛，切忌過早抬頭。'
-          }
-        ],
-        sched: [
-          { date: '1/21 (四)', time: '08:30', event: '女甲鐵餅', round: '決賽', leave: '學校假期' }
-        ]
-      },
-      {
-        id: 'li_ch', no: 18, name: '李卓謙', cls: '2T', num: '27', grade: 'Boys C', gradeZh: '男丙',
-        tierGroup: 'other', topStyle: 'top-hot', badgeStyle: 'b-warning', badgeTxt: '⚡ 差 0.30 秒殺入決賽！',
-        quote: '中二就能跑出 1:05.02，只差 0.30 秒即可打入學界決賽（24–25 已經是決賽第 8 名）！練好後程耐力，今年目標直闖決賽！',
-        events: [
-          {
-            name: '男丙 400m', type: 'distance', pb: 65.02, pbSrc: '25-26 校內男丙第2名',
-            b25: { gold: 58.78, silver: 59.20, bronze: 59.83, top8: 64.92, qual: 64.72, std: 72.00, n: 39 },
-            b24: { gold: 59.94, bronze: 60.48 },
-            steps: [
-              { k: '階段 1｜穩進複賽', v: '≤ 1:09.10', sub: '現 1:05.02 輕鬆達標晉複賽', style: '' },
-              { k: '階段 2｜核心入決賽', v: '≤ 1:04.50', sub: '只差 0.30 秒即進決賽前八！', style: 'step-core' },
-              { k: '階段 3｜破 1 分鐘衝牌', v: '≤ 59.83s', sub: '25-26 銅牌門檻', style: '' }
-            ],
-            tips: '分段攻略：前 200m 控在 30.5–31.0s（切忌起跑衝太快導致後程乳酸爆煲），過 250m 後維持抬腿與擺臂衝刺最後 100m！'
-          }
-        ],
-        sched: [
-          { date: '1/18 (一)', time: '09:30', event: '男丙 400m', round: '初賽', leave: '上午請假，13:40 回校' },
-          { date: '1/21 (四)', time: '08:45', event: '男丙 400m', round: '複賽', leave: '學校假期' },
-          { date: '1/26 (二)', time: '09:45', event: '男丙 400m', round: '決賽（晉級）', leave: '上午請假，13:40 回校' }
-        ]
-      },
-      {
-        id: 'wong_tw', no: 5, name: '黃梓煒', cls: '4K', num: '27', grade: 'Boys A', gradeZh: '男甲',
-        tierGroup: 'other', topStyle: '', badgeStyle: 'b-muted', badgeTxt: '📈 達標衝前八（核組/增重）',
-        quote: '校內 22.77m 具備相當不錯的發力基礎！確認最終組別及適應 1.5kg 鐵餅後，先穩守標準分，全力向 25 米前八線進發！',
-        alert: '雙重核實提醒：① 男甲鐵餅重量由 1.0kg 增重至 1.5kg，須提早練習；② 比賽日期（1/18 11:30 實為男乙，男甲為 1/21 或 1/26）正待老師核實！',
-        events: [
-          {
-            name: '男甲鐵餅（1.5kg｜由 1.0kg 升組）', type: 'field', pb: 22.77, pbSrc: '25-26 校內男乙第1名 (1.0kg)',
-            b25: { gold: 33.50, silver: 30.75, bronze: 30.31, top8: 24.80, std: 18.50, n: 35 },
-            b24: { gold: 36.01, bronze: 29.95 },
-            steps: [
-              { k: '階段 1｜穩取標準分', v: '≥ 18.50m', sub: '1.5kg 首要目標為校取分', style: '' },
-              { k: '階段 2｜核心衝前八', v: '≥ 24.80m', sub: '25-26 第 8 名加投線', style: 'step-core' },
-              { k: '階段 3｜挑戰 30 米', v: '≥ 30.31m', sub: '25-26 銅牌線（若屬男乙則 28.26m）', style: '' }
-            ],
-            tips: '實戰重點：1.5kg 鐵餅慣性較大，強化核心扭轉與最後左腳支撐煞停；先以半轉／原地穩拿 18.5m+ 標準分再全力放開擲。'
-          }
-        ],
-        sched: [
-          { date: '待確認 (1/18 / 1/21 / 1/26)', time: '待確認', event: '鐵餅', round: '決賽', leave: '⚠️ 待老師核實男甲/男乙組別及日期' }
-        ]
-      },
-      {
-        id: 'cheung_hn', no: 17, name: '張學能', cls: '4T', num: '16', grade: 'Boys A', gradeZh: '男甲',
-        tierGroup: 'other', topStyle: '', badgeStyle: 'b-primary', badgeTxt: '🏃 1500m＋5000m 長跑雙項',
-        quote: '1500m 5:11.01 已穩達標準分！雙戰 1500m 及 5000m，只要掌握穩定圈速節奏，絕對有機會衝進 1500m 決賽及 5000m 前八！',
-        events: [
-          {
-            name: '男甲 1500m', type: 'distance', pb: 311.01, pbSrc: '25-26 校內男乙第1名',
-            b25: { gold: 258.02, silver: 267.94, bronze: 277.15, top8: 286.13, qual: 293.24, std: 330.00, n: 36 },
-            b24: { gold: 281.91, bronze: 286.26 },
-            steps: [
-              { k: '階段 1｜穩取標準分', v: '≤ 5:30.00', sub: '現 5:11 輕鬆達標（每圈 1:28）', style: '' },
-              { k: '階段 2｜核心破 5 分', v: '≤ 4:58.00', sub: '衝擊前 12 決賽線（4:53–5:03）', style: 'step-core' },
-              { k: '階段 3｜衝擊三甲', v: '≤ 4:37.15', sub: '25-26 銅牌線（每圈 1:14）', style: '' }
-            ],
-            tips: '圈速攻略：要破 5 分鐘晉決賽，每圈 400m 須穩守 1:18–1:20，切忌第 1 圈盲目跟快導致中段掉速。'
+            tips:'圈速攻略（12.5 圈）：按 4.6km 17:27 的實戰配速（每圈 1:30–1:31）穩守前 8 圈，最後 4 圈全力加速即可衝進 18:45 搶前八高分！'
           },
           {
-            name: '男甲 5000m（直接決賽・12.5 圈）', type: 'distance', pb: null, pbSrc: '越野跑隊（待場地實測）',
-            b25: { gold: 1022.94, silver: 1091.11, bronze: 1095.23, top8: 1127.54, std: 1305.00, n: 21 },
-            b24: { gold: 1081.97, bronze: 1138.37 },
-            steps: [
-              { k: '階段 1｜穩奪標準分', v: '≤ 21:45', sub: '每公里 4\'21"（每圈 1:44）', style: '' },
-              { k: '階段 2｜核心衝前八', v: '≤ 19:30', sub: '每公里 3\'54"（前八 18:47–19:54）', style: 'step-core' },
-              { k: '階段 3｜挑戰頒獎台', v: '≤ 18:15', sub: '每公里 3\'39"（24-25 銅 18:58）', style: '' }
+            name:'男甲 1500m', type:'distance', pb:299.00, est:null, pbSrc:'16/1/2026 個人最佳 PB 4:59.00',
+            b25:{gold:258.02,silver:267.94,bronze:277.15,top8:286.13,std:330.00,n:36}, b24:{gold:281.91,bronze:286.26},
+            steps:[
+              {k:'階段 1｜穩奪標準分', v:'≤ 5:30.00', sub:'現 PB 4:59.00 領先標準 31 秒！', style:''},
+              {k:'階段 2｜核心闖決賽', v:'≤ 4:53.00', sub:'僅差 25-26 決賽線 5.76s（24-25 初賽第7！）', style:'step-core'},
+              {k:'階段 3｜決賽衝前八', v:'≤ 4:46.13', sub:'每圈 1:16.3｜決賽前八得分', style:''}
             ],
-            tips: '實戰重點：僅 21–24 人直接決賽！首 2km 嚴守配速錶切忌透支，後 3km 靠越野耐力逐個反超！'
+            tips:'圈速攻略：每圈比 PB 快 1.5 秒（穩守每圈 1:18）即可跑入 4:52 強勢殺入 12 人決賽！'
           }
         ],
-        sched: [
-          { date: '1/18 (一)', time: '15:00', event: '男甲 1500m', round: '初賽', leave: '12:30 早退（下午請假）' },
-          { date: '1/21 (四)', time: '13:30', event: '男甲 1500m', round: '決賽（晉級）', leave: '學校假期' },
-          { date: '1/26 (二)', time: '10:30', event: '男甲 5000m', round: '決賽', leave: '上午請假，13:40 回校' }
+        sched:[
+          {date:'1/18 (一)', time:'15:00', event:'男甲 1500m', round:'初賽', leave:'12:30 早退（下午請假）'},
+          {date:'1/21 (四)', time:'13:30', event:'男甲 1500m', round:'決賽（晉級）', leave:'學校假期'},
+          {date:'1/26 (二)', time:'10:30', event:'男甲 5000m', round:'決賽', leave:'上午請假，13:40 回校（🎯 重點衝前八！）'}
         ]
       },
       {
-        id: 'shing_cy', no: 16, name: '成鎮揚', cls: '5W', num: '27', grade: 'Boys A', gradeZh: '男甲',
-        tierGroup: 'other', topStyle: '', badgeStyle: 'b-primary', badgeTxt: '📈 差 5.3 秒破標＋5000m',
-        quote: '1500m 距離學界標準分（5:30.00）只差 5.34 秒——每圈快 1.5 秒就能成功為校得分！5000m 更可與隊友張學能互相領跑！',
-        events: [
+        id:'yeung_tj', no:19, name:'楊梓靖', cls:'5T', num:'17', grade:'Girls A', gradeZh:'女甲',
+        tierGroup:'top8', topStyle:'', badgeStyle:'b-primary', badgeTxt:'🎯 決賽前八主力',
+        quote:'你的 14.63s 放在近兩屆都能穩進女甲 100m 決賽！全力衝刺突破 14.3 秒搶前六高分，1/26 決賽見！',
+        events:[{
+          name:'女甲 100m', type:'sprint', pb:14.63, est:null, pbSrc:'25-26 校內女乙第1名',
+          b25:{gold:13.03,silver:13.74,bronze:13.82,top8:14.56,std:15.70,n:27}, b24:{gold:13.45,bronze:14.06},
+          steps:[
+            {k:'階段 1｜晉級決賽', v:'≤ 14.79s', sub:'現 14.63s 穩入複賽前 8', style:''},
+            {k:'階段 2｜核心搶前六', v:'≤ 14.30s', sub:'穩進決賽前八得分（距第8僅 0.07s）', style:'step-core'},
+            {k:'階段 3｜衝破 14 秒', v:'≤ 13.82s', sub:'25-26 銅牌線（24-25 銅 14.06s）', style:''}
+          ],
+          tips:'聽槍起跑反應要果斷，前 30m 保持低重心加速，後段放鬆不聳肩，過線後 5 米才減速。'
+        }],
+        sched:[
+          {date:'1/18 (一)', time:'12:15', event:'女甲 100m', round:'初賽', leave:'10:05 早退（第4–9堂請假）'},
+          {date:'1/21 (四)', time:'09:25', event:'女甲 100m', round:'複賽', leave:'學校假期'},
+          {date:'1/26 (二)', time:'10:15', event:'女甲 100m', round:'決賽（晉級）', leave:'上午請假，13:40 回校'}
+        ]
+      },
+      {
+        id:'yuen_wk', no:13, name:'袁穎蕎', cls:'5T', num:'18', grade:'Girls A', gradeZh:'女甲',
+        tierGroup:'top8', topStyle:'', badgeStyle:'b-primary', badgeTxt:'🎯 決賽前八主力',
+        quote:'你的 31.99s 在 25–26 已足夠打入女甲 200m 決賽第 7 名！練好彎道加速與入直路銜接，力爭跑進 31 秒內搶高分！',
+        events:[{
+          name:'女甲 200m', type:'sprint', pb:31.99, est:null, pbSrc:'25-26 校內女乙第1名（XC 4.2km 22:57）',
+          b25:{gold:27.60,silver:29.14,bronze:29.36,top8:32.02,std:34.00,n:20}, b24:{gold:27.77,bronze:28.73},
+          steps:[
+            {k:'階段 1｜穩取標準分', v:'≤ 34.00s', sub:'輕鬆為校取分', style:''},
+            {k:'階段 2｜核心晉決賽', v:'≤ 31.00s', sub:'穩跨 32.11s 晉級線爭前六', style:'step-core'},
+            {k:'階段 3｜衝擊三甲', v:'≤ 29.36s', sub:'25-26 銅牌門檻', style:''}
+          ],
+          tips:'彎道前 100m 貼近內線快頻起跑，出彎進直路加大擺臂幅度維持速度，最後 50m 保持核心穩定。'
+        }],
+        sched:[
+          {date:'1/18 (一)', time:'14:30', event:'女甲 200m', round:'初賽', leave:'10:05 早退（第4–9堂請假）'},
+          {date:'1/21 (四)', time:'13:15', event:'女甲 200m', round:'複賽（晉級）', leave:'學校假期'},
+          {date:'1/26 (二)', time:'11:45', event:'女甲 200m', round:'決賽（晉級）', leave:'上午請假，13:40 回校'}
+        ]
+      },
+      {
+        id:'wong_hy', no:10, name:'王欣恩', cls:'5P', num:'17', grade:'Girls A', gradeZh:'女甲',
+        tierGroup:'top8', topStyle:'', badgeStyle:'b-primary', badgeTxt:'🎯 決賽前八主力',
+        quote:'女甲 800m 參賽人數精簡，你的 3:09.06 兩屆都能穩入決賽並為校得分！向 3 分鐘大關進發，力搶前六！',
+        events:[{
+          name:'女甲 800m', type:'distance', pb:189.06, est:null, pbSrc:'16/1/2026 PB｜XC 4.2km 22:08',
+          b25:{gold:171.55,silver:173.21,bronze:175.65,top8:202.61,std:202.00,n:13}, b24:{gold:166.16,bronze:173.74},
+          steps:[
+            {k:'階段 1｜晉級決賽', v:'≤ 3:09.22', sub:'現 3:09.06 兩屆皆晉決賽', style:''},
+            {k:'階段 2｜核心破 3 分', v:'≤ 3:00.00', sub:'每圈 1:30｜穩取前六高分', style:'step-core'},
+            {k:'階段 3｜挑戰銅牌', v:'≤ 2:55.65', sub:'25-26 銅牌線（每圈 1:27.8）', style:''}
+          ],
+          tips:'初賽穩跑 3:08 晉級；決賽第 1 圈壓在 1:28–1:29，最後 250m 積極超車衝破 3 分鐘大關！'
+        }],
+        sched:[
+          {date:'1/21 (四)', time:'09:45', event:'女甲 800m', round:'初賽', leave:'學校假期'},
+          {date:'1/26 (二)', time:'11:00', event:'女甲 800m', round:'決賽', leave:'上午請假，13:40 回校'}
+        ]
+      },
+      {
+        id:'hung_cy', no:14, name:'洪靜盈', cls:'5W', num:'5', grade:'Girls A', gradeZh:'女甲',
+        tierGroup:'top8', topStyle:'', badgeStyle:'b-primary', badgeTxt:'🎯 前八得分主力',
+        quote:'女甲鐵餅維持 1kg 不用適應增重，15.55m 在 25–26 已能打入前八加投三擲！把旋轉與出手平面做好，向 18 米以上邁進！',
+        events:[{
+          name:'女甲鐵餅（1kg｜重量不變）', type:'field', pb:15.55, est:null, pbSrc:'25-26 校內女乙第1名 (1kg)',
+          b25:{gold:19.48,silver:19.20,bronze:18.84,top8:15.34,std:14.50,n:23}, b24:{gold:23.72,bronze:23.65},
+          steps:[
+            {k:'階段 1｜穩進前八', v:'≥ 15.34m', sub:'現 15.55m 穩取前八加投三擲', style:''},
+            {k:'階段 2｜核心突破', v:'≥ 17.50m', sub:'力爭前五為校搶高分', style:'step-core'},
+            {k:'階段 3｜衝擊銅牌', v:'≥ 18.84m', sub:'25-26 銅牌線（差 3.29m）', style:''}
+          ],
+          tips:'首擲確保平穩落入有效扇區鎖定 15.5m+；出手時以食指最後撥轉令鐵餅平飛，切忌過早抬頭。'
+        }],
+        sched:[{date:'1/21 (四)', time:'08:30', event:'女甲鐵餅', round:'決賽', leave:'學校假期'}]
+      },
+      {
+        id:'li_ch', no:18, name:'李卓謙', cls:'2T', num:'27', grade:'Boys C', gradeZh:'男丙',
+        tierGroup:'other', topStyle:'top-hot', badgeStyle:'b-warning', badgeTxt:'⚡ 差 0.30 秒殺入決賽！',
+        quote:'中二跑出 1:05.02 只差 0.30 秒即入決賽，而且你 4.2km 越野跑出 16:27（3\'55"/km）耐力超強！今年目標強勢直闖決賽！',
+        events:[{
+          name:'男丙 400m', type:'distance', pb:65.02, est:null, pbSrc:'16/1/2026 PB｜XC 4.2km 16:27.86 (3\'55"/km)',
+          b25:{gold:58.78,silver:59.20,bronze:59.83,top8:64.92,std:72.00,n:39}, b24:{gold:59.94,bronze:60.48},
+          steps:[
+            {k:'階段 1｜穩進複賽', v:'≤ 1:09.10', sub:'現 1:05.02 輕鬆達標晉複賽', style:''},
+            {k:'階段 2｜核心入決賽', v:'≤ 1:04.50', sub:'只差 0.30 秒進決賽前八！', style:'step-core'},
+            {k:'階段 3｜破 1 分衝牌', v:'≤ 59.83s', sub:'25-26 銅牌門檻', style:''}
+          ],
+          tips:'前 200m 控在 30.5–31.0s，過 250m 後憑你強勁的越野耐力底子全力衝刺最後 100m，必破 1:04！'
+        }],
+        sched:[
+          {date:'1/18 (一)', time:'09:30', event:'男丙 400m', round:'初賽', leave:'上午請假，13:40 回校'},
+          {date:'1/21 (四)', time:'08:45', event:'男丙 400m', round:'複賽', leave:'學校假期'},
+          {date:'1/26 (二)', time:'09:45', event:'男丙 400m', round:'決賽（晉級）', leave:'上午請假，13:40 回校'}
+        ]
+      },
+      {
+        id:'cheung_hn', no:17, name:'張學能', cls:'4T', num:'16', grade:'Boys A', gradeZh:'男甲',
+        tierGroup:'other', topStyle:'', badgeStyle:'b-primary', badgeTxt:'🏃 4.6km 17:43｜5000m 衝前八！',
+        quote:'12 月底 4.6km 跑出 17:43（3\'51"/km）狀態火熱！5000m 大幅超越標準分並直衝前八，1500m 亦有力衝破 5 分鐘大關！',
+        events:[
           {
-            name: '男甲 1500m', type: 'distance', pb: 335.34, pbSrc: '25-26 校內男乙第5名',
-            b25: { gold: 258.02, silver: 267.94, bronze: 277.15, top8: 286.13, qual: 293.24, std: 330.00, n: 36 },
-            b24: { gold: 281.91, bronze: 286.26 },
-            steps: [
-              { k: '階段 1｜核心破標準分', v: '≤ 5:30.00', sub: '僅差 5.34 秒！（每圈 1:28）', style: 'step-core' },
-              { k: '階段 2｜大幅刷新 PB', v: '≤ 5:15.00', sub: '每圈 1:24｜衝擊前 20 名', style: '' },
-              { k: '階段 3｜挑戰決賽線', v: '≤ 4:53.24', sub: '初賽前 12 晉決賽', style: '' }
+            name:'男甲 5000m（直接決賽・重點衝前八！）', type:'distance', pb:null, est:1158.0, pbDisplay:'4.6km 17:43 (3\'51"/km)', pbSrc:'27/12/2026 4.6km 17:43｜XC 5.5km 25:51',
+            b25:{gold:1022.94,silver:1091.11,bronze:1095.23,top8:1127.54,std:1305.00,n:21}, b24:{gold:1081.97,bronze:1138.37},
+            steps:[
+              {k:'階段 1｜穩奪標準分', v:'≤ 21:45', sub:'配速 4\'21"/km（現大幅領先逾 2 分鐘！）', style:''},
+              {k:'階段 2｜核心衝前八', v:'≤ 19:00 – 19:20', sub:'配速 3\'48"–3\'52"/km（24-25 第 4 名！）', style:'step-core'},
+              {k:'階段 3｜挑戰 25-26 前八', v:'≤ 18:47', sub:'配速 3\'45"/km（與成鎮揚互助領跑）', style:''}
             ],
-            tips: '圈速攻略：緊盯每圈 400m ≤ 1:27（首 300m 65 秒、過 700m 2:32、過 1100m 3:59），末圈放盡衝刺必破 5:30！'
+            tips:'僅 21–24 人直接決賽！與隊友成鎮揚首 3km 互相領跑穩守 1:32/圈，末 2km 逐個超車衝擊前八！'
           },
           {
-            name: '男甲 5000m（直接決賽・12.5 圈）', type: 'distance', pb: null, pbSrc: '越野跑隊（待場地實測）',
-            b25: { gold: 1022.94, silver: 1091.11, bronze: 1095.23, top8: 1127.54, std: 1305.00, n: 21 },
-            b24: { gold: 1081.97, bronze: 1138.37 },
-            steps: [
-              { k: '階段 1｜核心穩奪標', v: '≤ 21:45', sub: '每公里 4\'21"（每圈 1:44）', style: 'step-core' },
-              { k: '階段 2｜突破 20 分', v: '≤ 19:54', sub: '24-25 第 8 名線（每公里 3\'58"）', style: '' },
-              { k: '階段 3｜衝擊前八／牌', v: '≤ 18:47', sub: '25-26 第 8 名（銅牌 18:15）', style: '' }
+            name:'男甲 1500m', type:'distance', pb:311.01, est:null, pbSrc:'16/1/2026 PB 5:11.01',
+            b25:{gold:258.02,silver:267.94,bronze:277.15,top8:286.13,std:330.00,n:36}, b24:{gold:281.91,bronze:286.26},
+            steps:[
+              {k:'階段 1｜穩取標準分', v:'≤ 5:30.00', sub:'現 5:11 輕鬆達標', style:''},
+              {k:'階段 2｜核心破 5 分', v:'≤ 4:58.00', sub:'每圈 1:19.5｜衝擊前 12 決賽線', style:'step-core'},
+              {k:'階段 3｜衝擊 25-26 決賽', v:'≤ 4:53.24', sub:'每圈 1:18.2｜初賽前 12 晉決賽', style:''}
             ],
-            tips: '實戰重點：每圈平穩控制在 1:40–1:43 即可穩拿標準分，比賽中保持呼吸節奏（兩步一吸、兩步一呼）不亂速。'
+            tips:'配合近期 4.6km 17:43 的耐力提升，初賽穩守每圈 1:19–1:20 即可大破 PB 並衝擊決賽席位！'
           }
         ],
-        sched: [
-          { date: '1/18 (一)', time: '15:00', event: '男甲 1500m', round: '初賽', leave: '12:30 早退（下午請假）' },
-          { date: '1/21 (四)', time: '13:30', event: '男甲 1500m', round: '決賽（晉級）', leave: '學校假期' },
-          { date: '1/26 (二)', time: '10:30', event: '男甲 5000m', round: '決賽', leave: '上午請假，13:40 回校' }
+        sched:[
+          {date:'1/18 (一)', time:'15:00', event:'男甲 1500m', round:'初賽', leave:'12:30 早退（下午請假）'},
+          {date:'1/21 (四)', time:'13:30', event:'男甲 1500m', round:'決賽（晉級）', leave:'學校假期'},
+          {date:'1/26 (二)', time:'10:30', event:'男甲 5000m', round:'決賽', leave:'上午請假，13:40 回校'}
         ]
       },
       {
-        id: 'yeung_ar', no: 11, name: '楊安茹', cls: '5P', num: '18', grade: 'Girls A', gradeZh: '女甲',
-        tierGroup: 'other', topStyle: '', badgeStyle: 'b-primary', badgeTxt: '🏃 越野跑隊衝牌黑馬',
-        quote: '女甲 1500m 只有 15–19 人直接決賽，是性價比極高的衝分／衝牌項目！兼具 400m 速度與越野耐力，放膽去拼！',
-        events: [
-          {
-            name: '女甲 1500m（直接決賽）', type: 'distance', pb: null, pbSrc: '越野跑隊（校內 400m 冠軍 1:20.67）',
-            b25: { gold: 360.85, silver: 360.93, bronze: 382.33, top8: 404.52, std: 428.00, n: 15 },
-            b24: { gold: 364.02, bronze: 370.25 },
-            steps: [
-              { k: '階段 1｜穩奪標準分', v: '≤ 7:08.00', sub: '每圈 1:54', style: '' },
-              { k: '階段 2｜核心搶前八', v: '≤ 6:40.00', sub: '每圈 1:46.7｜穩進前八得分', style: 'step-core' },
-              { k: '階段 3｜黑馬衝獎牌', v: '≤ 6:22.00', sub: '25-26 銅牌線（每圈 1:41.9！）', style: '' }
-            ],
-            tips: '圈速攻略：若賽前測試能跑出 6:25 左右，實戰只要緊跟第二集團並發揮你 400m 末段速度優勢，絕對有力爆冷搶銅牌！'
-          }
-        ],
-        sched: [
-          { date: '1/26 (二)', time: '13:30', event: '女甲 1500m', round: '決賽', leave: '10:05 早退（第4–9堂請假）' }
-        ]
+        id:'yeung_ar', no:11, name:'楊安茹', cls:'5P', num:'18', grade:'Girls A', gradeZh:'女甲',
+        tierGroup:'other', topStyle:'', badgeStyle:'b-primary', badgeTxt:'🎯 越野女將衝前八（XC 21:29）',
+        quote:'女甲 1500m 只有 15–19 人直接決賽！結合你 4.2km 越野 21:29 的耐力及 400m 速度，穩奪標準分並全力衝擊 6:44 前八線！',
+        events:[{
+          name:'女甲 1500m（直接決賽）', type:'distance', pb:null, est:405.0, pbDisplay:'XC 4.2km 21:29 (5\'07"/km)', pbSrc:'17/11/2026 4.2km 21:29｜400m 1:20.67',
+          b25:{gold:360.85,silver:360.93,bronze:382.33,top8:404.52,std:428.00,n:15}, b24:{gold:364.02,bronze:370.25},
+          steps:[
+            {k:'階段 1｜穩奪標準分', v:'≤ 7:08.00', sub:'每圈 1:54（越野實力穩達標！）', style:''},
+            {k:'階段 2｜核心搶前八', v:'≤ 6:44.00', sub:'每圈 1:47.7｜搶進前八為校得分', style:'step-core'},
+            {k:'階段 3｜衝擊獎牌區', v:'≤ 6:22.00', sub:'25-26 銅牌線（每圈 1:41.9）', style:''}
+          ],
+          tips:'實戰緊跟 6:40 集團，最後一圈發揮你 400m（1:20.67）的末段速度優勢加速超車，強勢搶前八得分！'
+        }],
+        sched:[{date:'1/26 (二)', time:'13:30', event:'女甲 1500m', round:'決賽', leave:'10:05 早退（第4–9堂請假）'}]
       },
       {
-        id: 'leung_hc', no: 1, name: '梁鎧駿', cls: '2W', num: '27', grade: 'Boys C', gradeZh: '男丙',
-        tierGroup: 'other', topStyle: '', badgeStyle: 'b-primary', badgeTxt: '🏃 男丙越野亞軍隊黑馬',
-        quote: '作為 2026 D3A3 越野男子丙組亞軍隊成員，你具備極強耐力底子！初賽穩進 5:40 闖關，決賽放膽衝破 5:20 挑戰領獎台！',
-        events: [
-          {
-            name: '男丙 1500m', type: 'distance', pb: null, pbSrc: '2026 D3A3 越野男子丙組亞軍隊',
-            b25: { gold: 316.65, silver: 318.09, bronze: 318.68, top8: 333.64, qual: 345.18, std: 358.00, n: 28 },
-            b24: { gold: 294.75, bronze: 306.63 },
-            steps: [
-              { k: '階段 1｜穩進決賽', v: '≤ 5:45.00', sub: '初賽前 12 晉決賽（每圈 1:32）', style: '' },
-              { k: '階段 2｜核心搶前八', v: '≤ 5:33.00', sub: '每圈 1:28.8｜決賽前八得分', style: 'step-core' },
-              { k: '階段 3｜黑馬奪獎牌', v: '≤ 5:18.00', sub: '25-26 銅牌 5:18.68（每圈 1:24.8）', style: '' }
-            ],
-            tips: '圈速攻略：1/18 初賽穩跑每圈 1:30 確保晉級；1/21 決賽首 3 圈跟緊領先集團（每圈 1:25），最後 300m 全力衝刺！'
-          }
-        ],
-        sched: [
-          { date: '1/18 (一)', time: '15:00', event: '男丙 1500m', round: '初賽', leave: '12:30 早退（下午請假）' },
-          { date: '1/21 (四)', time: '13:30', event: '男丙 1500m', round: '決賽（晉級）', leave: '學校假期' }
-        ]
+        id:'wong_tw', no:5, name:'黃梓煒', cls:'4K', num:'27', grade:'Boys A', gradeZh:'男甲',
+        tierGroup:'other', topStyle:'', badgeStyle:'b-muted', badgeTxt:'📈 男甲達標衝前八（1.5kg）',
+        quote:'已確認參戰男甲（Boys A）鐵餅（1/26 08:30）！校內 22.77m 發力基礎良好，提早熟習 1.5kg 鐵餅後穩守標準分並向 25 米前八線進發！',
+        alert:'器材重點提醒：男乙鐵餅為 1.0kg，升男甲後須改擲 1.5kg，請務必於賽前以 1.5kg 正式實測適應！',
+        events:[{
+          name:'男甲鐵餅（1.5kg｜由 1.0kg 升組）', type:'field', pb:22.77, est:null, pbSrc:'25-26 校內男乙第1名 (1.0kg)',
+          b25:{gold:33.50,silver:30.75,bronze:30.31,top8:24.80,std:18.50,n:35}, b24:{gold:36.01,bronze:29.95},
+          steps:[
+            {k:'階段 1｜穩取標準分', v:'≥ 18.50m', sub:'1.5kg 首要目標為校取分', style:''},
+            {k:'階段 2｜核心衝前八', v:'≥ 24.80m', sub:'25-26 第 8 名加投線', style:'step-core'},
+            {k:'階段 3｜挑戰 30 米', v:'≥ 30.31m', sub:'25-26 銅牌線', style:''}
+          ],
+          tips:'1.5kg 鐵餅慣性較大，強化核心扭轉與最後左腳支撐煞停；先以穩健節奏保住 18.5m+ 標準分再全力放開擲。'
+        }],
+        sched:[{date:'1/26 (二)', time:'08:30', event:'男甲鐵餅', round:'決賽', leave:'上午請假，13:40 回校'}]
       }
     ];
 
     let currentStudentId = 'all';
-
     function fmtMark(v, t) {
-      if (v === null || v === undefined || isNaN(v)) return '尚無校內紀錄';
+      if (v === null || v === undefined || isNaN(v)) return '尚無場地紀錄';
       if (t === 'field') return v.toFixed(2) + 'm';
       if (t === 'sprint' || v < 60) return v.toFixed(2) + 's';
       const m = Math.floor(v / 60), s = v - m * 60;
       return `${m}:${s < 10 ? '0' : ''}${s.toFixed(2)}`;
     }
-
     function computeRuler(ev) {
-      const b = ev.b25;
+      const b = ev.b25, mark = ev.pb !== null ? ev.pb : ev.est;
       const vals = [b.std, b.top8, b.bronze, b.gold];
-      if (ev.pb !== null) vals.push(ev.pb);
+      if (mark !== null && mark !== undefined) vals.push(mark);
       if (ev.type === 'field') {
         const lo = Math.min(...vals), hi = Math.max(...vals), span = Math.max(hi - lo, 0.2);
         const minV = lo - span * 0.12, maxV = hi + span * 0.12;
         const pct = v => Math.max(3, Math.min(97, ((v - minV) / (maxV - minV)) * 100));
-        return { std: pct(b.std), top8: pct(b.top8), bronze: pct(b.bronze), gold: pct(b.gold), pb: ev.pb !== null ? pct(ev.pb) : null };
+        return { std: pct(b.std), top8: pct(b.top8), bronze: pct(b.bronze), gold: pct(b.gold), pb: ev.pb !== null ? pct(ev.pb) : null, est: (ev.pb === null && ev.est) ? pct(ev.est) : null };
       }
       const slow = Math.max(...vals), fast = Math.min(...vals), span = Math.max(slow - fast, 0.5);
       const lV = slow + span * 0.12, rV = fast - span * 0.12;
       const pct = v => Math.max(3, Math.min(97, ((lV - v) / (lV - rV)) * 100));
-      return { std: pct(b.std), top8: pct(b.top8), bronze: pct(b.bronze), gold: pct(b.gold), pb: ev.pb !== null ? pct(ev.pb) : null };
+      return { std: pct(b.std), top8: pct(b.top8), bronze: pct(b.bronze), gold: pct(b.gold), pb: ev.pb !== null ? pct(ev.pb) : null, est: (ev.pb === null && ev.est) ? pct(ev.est) : null };
     }
-
     function initSelect() {
       const sel = document.getElementById('studentSelect');
       sel.innerHTML = `<option value="all">顯示全部 19 位同學（總覽／批量列印）</option>` +
-        STUDENTS.map(s => `<option value="${s.id}">#${s.no} ${s.name} (${s.cls} ${s.num}) — ${s.gradeZh} ${s.events.map(e => e.name.split('（')[0].replace(s.gradeZh, '')).join(' / ')}</option>`).join('');
-
+        STUDENTS.map(s => `<option value="${s.id}">#${s.no} ${s.name} (${s.cls} ${s.num}) — ${s.gradeZh} ${s.events.map(e => e.name.split('（')[0].replace(s.gradeZh,'')).join(' / ')}</option>`).join('');
       const params = new URLSearchParams(window.location.search);
       const reqId = params.get('s') || (window.location.hash ? window.location.hash.slice(1) : '');
-      if (reqId && STUDENTS.some(s => s.id === reqId)) {
-        currentStudentId = reqId;
-        sel.value = reqId;
-      }
+      if (reqId && STUDENTS.some(s => s.id === reqId)) { currentStudentId = reqId; sel.value = reqId; }
       updateSingleControls();
     }
-
     function selectStudent(id) {
       currentStudentId = id;
       document.getElementById('studentSelect').value = id;
-      const url = new URL(window.location.href);
-      if (id === 'all') { url.searchParams.delete('s'); url.hash = ''; }
-      else { url.searchParams.set('s', id); }
-      try { window.history.replaceState({}, '', url); } catch (e) {}
-      updateSingleControls();
-      render();
+      try {
+        const url = new URL(window.location.href);
+        if (id === 'all') { url.searchParams.delete('s'); url.hash = ''; } else { url.searchParams.set('s', id); }
+        window.history.replaceState({}, '', url);
+      } catch (e) {}
+      updateSingleControls(); render();
     }
-
     function updateSingleControls() {
       const single = currentStudentId !== 'all';
       document.getElementById('btnShowAll').style.display = single ? 'inline-flex' : 'none';
@@ -818,63 +598,38 @@
       document.getElementById('sortSelect').style.display = single ? 'none' : '';
       document.getElementById('searchBox').style.display = single ? 'none' : '';
     }
-
     function setPrintMode(mode) {
       document.body.classList.toggle('print-one-per-page', mode === 'one');
       document.body.classList.toggle('print-compact', mode === 'compact');
       document.getElementById('btnPrint1').classList.toggle('btn-active', mode === 'one');
       document.getElementById('btnPrint2').classList.toggle('btn-active', mode === 'compact');
     }
-
     function showToast(msg) {
       const t = document.getElementById('toast');
-      t.textContent = msg;
-      t.classList.add('show');
+      t.textContent = msg; t.classList.add('show');
       setTimeout(() => t.classList.remove('show'), 2200);
     }
-
     function copyStudentLink(id) {
-      const base = window.location.href.split('?')[0].split('#')[0];
-      const target = `${base}?s=${id}`;
+      const target = window.location.href.split('?')[0].split('#')[0] + '?s=' + id;
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(target).then(() => showToast('已複製學生專屬連結！')).catch(() => showToast(target));
-      } else {
-        showToast('網址：?s=' + id);
-      }
+      } else { showToast(target); }
     }
-
-    function printSingleCard(id) {
-      selectStudent(id);
-      setTimeout(() => window.print(), 120);
-    }
-
+    function printSingleCard(id) { selectStudent(id); setTimeout(() => window.print(), 120); }
     function render() {
       let list = [...STUDENTS];
-      if (currentStudentId !== 'all') {
-        list = list.filter(s => s.id === currentStudentId);
-      } else {
+      if (currentStudentId !== 'all') { list = list.filter(s => s.id === currentStudentId); }
+      else {
         const tf = document.getElementById('tierFilter').value;
         const q = (document.getElementById('searchBox').value || '').trim().toLowerCase();
         const sortBy = document.getElementById('sortSelect').value;
-
-        list = list.filter(s => {
-          if (tf !== 'all' && s.tierGroup !== tf) return false;
-          if (q && !`${s.name} ${s.cls} ${s.num} ${s.gradeZh} ${s.events.map(e => e.name).join(' ')}`.toLowerCase().includes(q)) return false;
-          return true;
-        });
-
+        list = list.filter(s => (tf === 'all' || s.tierGroup === tf) && (!q || `${s.name} ${s.cls} ${s.num} ${s.gradeZh} ${s.events.map(e => e.name).join(' ')}`.toLowerCase().includes(q)));
         if (sortBy === 'no') list.sort((a, b) => a.no - b.no);
         else if (sortBy === 'class') list.sort((a, b) => `${a.cls}-${a.num.padStart(2,'0')}`.localeCompare(`${b.cls}-${b.num.padStart(2,'0')}`));
       }
-
       document.getElementById('countLbl').textContent = `顯示 ${list.length} / 19 張目標卡`;
       const root = document.getElementById('cardsRoot');
-
-      if (!list.length) {
-        root.innerHTML = `<div class="toolbar" style="text-align:center; padding:36px;"><span class="muted">找不到符合條件的同學</span></div>`;
-        return;
-      }
-
+      if (!list.length) { root.innerHTML = `<div class="toolbar" style="text-align:center; padding:36px;"><span class="muted">找不到符合條件的同學</span></div>`; return; }
       root.innerHTML = list.map(s => `
         <article class="target-card">
           <div class="card-top ${s.topStyle}">
@@ -893,29 +648,20 @@
               <button type="button" class="btn btn-primary" onclick="printSingleCard('${s.id}')">🖨️ 列印此卡</button>
             </div>
           </div>
-
           <div class="card-body">
             ${s.alert ? `<div class="alert-strip">⚠️ ${s.alert}</div>` : ''}
-
             ${s.events.map(ev => {
               const pos = computeRuler(ev);
+              const pbTxt = ev.pb !== null ? fmtMark(ev.pb, ev.type) : (ev.pbDisplay || '待實測');
               return `
                 <div class="event-box">
                   <div class="event-head">
                     <div class="event-name">🏅 ${ev.name}</div>
-                    <div class="text-xs muted">校內紀錄：<strong class="mono" style="color:var(--fg); font-size:13px;">${fmtMark(ev.pb, ev.type)}</strong>（${ev.pbSrc}）</div>
+                    <div class="text-xs muted">個人紀錄：<strong class="mono" style="color:var(--fg); font-size:13px;">${pbTxt}</strong>（${ev.pbSrc}）</div>
                   </div>
-
                   <div class="ladder">
-                    ${ev.steps.map(st => `
-                      <div class="step ${st.style}">
-                        <div class="step-kicker">${st.k}</div>
-                        <div class="step-val mono">${st.v}</div>
-                        <div class="step-sub">${st.sub}</div>
-                      </div>
-                    `).join('')}
+                    ${ev.steps.map(st => `<div class="step ${st.style}"><div class="step-kicker">${st.k}</div><div class="step-val mono">${st.v}</div><div class="step-sub">${st.sub}</div></div>`).join('')}
                   </div>
-
                   <div>
                     <div class="ruler-wrap">
                       <div class="ruler-rail"><div class="ruler-medal" style="left:${pos.bronze}%; right:0;"></div></div>
@@ -923,7 +669,8 @@
                       <div class="tick" style="left:${pos.top8}%; top:7px; height:14px; background:var(--top8);"></div>
                       <div class="tick" style="left:${pos.bronze}%; top:5px; height:18px; background:var(--warning);"></div>
                       <div class="tick" style="left:${pos.gold}%; top:5px; height:18px; background:var(--success);"></div>
-                      ${pos.pb !== null ? `<div class="pin" style="left:${pos.pb}%;" title="現時校內成績 ${fmtMark(ev.pb, ev.type)}"></div>` : ''}
+                      ${pos.pb !== null ? `<div class="pin" style="left:${pos.pb}%;" title="正式紀錄 ${fmtMark(ev.pb, ev.type)}"></div>` : ''}
+                      ${pos.est !== null ? `<div class="pin-est" style="left:${pos.est}%;" title="越野換算推算 ~${fmtMark(ev.est, ev.type)}"></div>` : ''}
                     </div>
                     <div class="ruler-lbls mono">
                       <span>標準分 ${fmtMark(ev.b25.std, ev.type)}</span>
@@ -932,7 +679,6 @@
                       <span style="color:var(--success); font-weight:700;">🥇金 ${fmtMark(ev.b25.gold, ev.type)}</span>
                     </div>
                   </div>
-
                   <div class="tip-strip">
                     <div><strong>💡 備戰攻略：</strong>${ev.tips}</div>
                     <div class="muted mono">兩屆參考｜25–26 (${ev.b25.n}人)：🥇${fmtMark(ev.b25.gold, ev.type)} · 🥈${fmtMark(ev.b25.silver, ev.type)} · 🥉${fmtMark(ev.b25.bronze, ev.type)} ｜ 24–25：🥇${fmtMark(ev.b24.gold, ev.type)} · 🥉${fmtMark(ev.b24.bronze, ev.type)}</div>
@@ -940,47 +686,23 @@
                 </div>
               `;
             }).join('')}
-
             <div>
               <div class="text-xs bold muted" style="margin-bottom:6px;">📅 個人比賽時間表（地點：灣仔運動場｜請提前 45–60 分鐘到場熱身及檢錄）</div>
               <table class="sched-table">
-                <thead>
-                  <tr><th>日期</th><th>時間</th><th>項目及輪次</th><th>學校請假／行程備註</th></tr>
-                </thead>
-                <tbody>
-                  ${s.sched.map(r => `
-                    <tr>
-                      <td class="mono bold" style="white-space:nowrap;">${r.date}</td>
-                      <td class="mono" style="white-space:nowrap;">${r.time}</td>
-                      <td class="semibold">${r.event}（${r.round}）</td>
-                      <td class="muted">${r.leave}</td>
-                    </tr>
-                  `).join('')}
-                </tbody>
+                <thead><tr><th>日期</th><th>時間</th><th>項目及輪次</th><th>學校請假／行程備註</th></tr></thead>
+                <tbody>${s.sched.map(r => `<tr><td class="mono bold" style="white-space:nowrap;">${r.date}</td><td class="mono" style="white-space:nowrap;">${r.time}</td><td class="semibold">${r.event}（${r.round}）</td><td class="muted">${r.leave}</td></tr>`).join('')}</tbody>
               </table>
             </div>
-
             <div class="track-grid">
-              <div>
-                <div class="bold muted">賽前校內測試成績</div>
-                <div class="blank-line"></div>
-              </div>
-              <div>
-                <div class="bold muted">學界實戰成績／名次</div>
-                <div class="blank-line"></div>
-              </div>
-              <div>
-                <div class="bold muted">💬 教練寄語</div>
-                <div class="coach-note" style="margin-top:3px;">${s.quote}</div>
-              </div>
+              <div><div class="bold muted">賽前校內測試成績</div><div class="blank-line"></div></div>
+              <div><div class="bold muted">學界實戰成績／名次</div><div class="blank-line"></div></div>
+              <div><div class="bold muted">💬 教練寄語</div><div class="coach-note" style="margin-top:3px;">${s.quote}</div></div>
             </div>
           </div>
         </article>
       `).join('');
     }
-
-    initSelect();
-    render();
+    initSelect(); render();
   </script>
 </body>
 </html>
